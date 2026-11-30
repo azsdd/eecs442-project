@@ -1,0 +1,649 @@
+model,checkpoint,id,file,source,item_type,bin,pred,pred_item,p_recycling,p_compost,p_landfill
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.00016168876027222723,0.9997484087944031,8.988210174720734e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,,5.591311855823733e-05,0.9996227025985718,0.00032141152769327164
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,,9.323511039838195e-05,0.1114625483751297,0.8884442448616028
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,,6.882741581648588e-05,0.9998270869255066,0.0001042177973431535
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.015453003346920013,0.9687444567680359,0.01580251380801201
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,compost,,2.2259251636569388e-05,0.9997649788856506,0.00021274217579048127
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.002034563571214676,0.9913100004196167,0.006655390840023756
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0006159420008771122,0.9966733455657959,0.002710695145651698
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0012448803754523396,0.9979974627494812,0.0007576360949315131
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.015079708769917488,0.9826685190200806,0.0022517316974699497
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.00043866137275472283,0.9989888072013855,0.0005725955707021058
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0009475918486714363,0.9983804225921631,0.0006719375960528851
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0018903788877651095,0.997901201248169,0.00020841746299993247
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0013470012927427888,0.9966442584991455,0.0020087475422769785
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.005242968909442425,0.9568962454795837,0.037860870361328125
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0012217878829687834,0.9985494017601013,0.00022876430011820048
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,,1.9090468413196504e-05,0.9999125003814697,6.83676844346337e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0006461833254434168,0.9992547631263733,9.893078822642565e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.5720901489257812,0.06319616734981537,0.3647136390209198
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9527495503425598,0.003336661495268345,0.04391377046704292
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.5366060733795166,0.11585687845945358,0.347537100315094
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9471203684806824,0.004680092912167311,0.048199571669101715
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,,0.04311131313443184,1.3130807019479107e-05,0.9568755030632019
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,landfill,,0.1031188815832138,0.24970534443855286,0.6471757292747498
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,landfill,,0.08147763460874557,0.03551379591226578,0.883008599281311
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9642614722251892,0.0018826145678758621,0.03385593369603157
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,compost,,0.4113695025444031,0.5024670958518982,0.0861634686589241
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.8141570091247559,0.022080179303884506,0.16376279294490814
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.8610160946846008,0.0717163160443306,0.06726758927106857
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.6612752676010132,0.003987142816185951,0.3347375988960266
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,recycling,,0.5763030052185059,0.06596281379461288,0.35773417353630066
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,,0.242176815867424,0.3630019426345825,0.3948212265968323
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,recycling,,0.8097326159477234,0.0003636317269410938,0.18990375101566315
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,,0.6994115710258484,0.04451662302017212,0.2560717761516571
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,,0.11607207357883453,0.43992775678634644,0.4440002143383026
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,recycling,,0.9882340431213379,0.00113569269888103,0.010630247183144093
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,compost,,0.013457569293677807,0.9750221371650696,0.011520297266542912
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,compost,,0.01162312924861908,0.9502404928207397,0.0381363146007061
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.7016558647155762,0.020403491333127022,0.27794063091278076
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.5565532445907593,0.00039633765118196607,0.4430503845214844
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.7880390286445618,0.03056550957262516,0.18139545619487762
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,compost,,0.004109668545424938,0.8520606756210327,0.14382965862751007
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0026379923801869154,0.7160303592681885,0.2813316583633423
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0026757747400552034,0.994253933429718,0.0030702915973961353
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9993000030517578,0.00010505803948035464,0.0005949045880697668
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.48605403304100037,0.2454620599746704,0.26848384737968445
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.8732640147209167,0.002598406746983528,0.12413765490055084
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,landfill,,0.36376363039016724,0.005369165446609259,0.6308671832084656
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,,0.004425207152962685,0.0007705838652327657,0.9948042035102844
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.7728247046470642,6.810806371504441e-05,0.2271072119474411
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0003272370377089828,0.997616171836853,0.002056595403701067
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,compost,,0.06908036768436432,0.7562979459762573,0.17462164163589478
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,,0.22898826003074646,0.005820768419653177,0.7651909589767456
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s0,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,,0.14597070217132568,0.0013121826341375709,0.8527171015739441
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.016639983281493187,0.9833088517189026,5.111379869049415e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,,8.855330634105485e-06,0.9989782571792603,0.001012985361739993
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,,0.0002735926827881485,0.19554324448108673,0.8041831254959106
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,,3.777088568313047e-05,0.9993091821670532,0.0006529947277158499
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,recycling,,0.623690664768219,0.36392325162887573,0.012386038899421692
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,compost,,4.456281749298796e-05,0.9997685551643372,0.00018688681302592158
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0011165631003677845,0.9585853219032288,0.040298134088516235
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0008950824849307537,0.9986667633056641,0.0004381104954518378
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.00039729621494188905,0.9978967905044556,0.0017058312660083175
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.007418324239552021,0.9913305044174194,0.001251074718311429
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0015744160627946258,0.995944082736969,0.002481458941474557
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.002225154545158148,0.9952215552330017,0.002553187310695648
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.01170557364821434,0.9873650670051575,0.000929354690015316
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.001674638711847365,0.9957791566848755,0.00254624942317605
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.011016478762030602,0.9278787970542908,0.061104755848646164
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.04304584860801697,0.9565079212188721,0.00044613549835048616
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,,3.014642516063759e-06,0.999915361404419,8.165882172761485e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.019560348242521286,0.9804118871688843,2.7848862373502925e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9024884104728699,0.0832638368010521,0.014247757382690907
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9989626407623291,0.0004991484456695616,0.000538179068826139
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9925453066825867,0.00557937053963542,0.0018753028707578778
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9992464780807495,0.00046741883852519095,0.00028612330788746476
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,,0.30783897638320923,8.672252988617402e-06,0.6921523213386536
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,compost,,0.13867570459842682,0.6185480952262878,0.24277620017528534
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.5905906558036804,0.008479220792651176,0.40093013644218445
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9036861658096313,0.0012201204663142562,0.09509368985891342
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.572028398513794,0.39969655871391296,0.02827509120106697
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.998551070690155,0.0008442374528385699,0.0006046544876880944
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9902874231338501,0.004123610910028219,0.005588939879089594
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9463059902191162,0.002004976151511073,0.05168909952044487
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,compost,,0.25709572434425354,0.6144435405731201,0.12846074998378754
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,recycling,,0.9156967401504517,0.019256258383393288,0.06504695862531662
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,recycling,,0.999822199344635,5.648358865073533e-07,0.00017725638463161886
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,,0.9190140962600708,0.009557465091347694,0.07142842561006546
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,,0.12531033158302307,0.14582504332065582,0.7288646101951599
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,recycling,,0.9998915195465088,3.5866323742084205e-05,7.255360833369195e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,compost,,0.01948545314371586,0.973275363445282,0.007239206228405237
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0025016446597874165,0.997266411781311,0.0002319401246495545
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9919350147247314,0.0009583692299202085,0.007106561213731766
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9874838590621948,4.485748286242597e-05,0.012471326626837254
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9993250370025635,0.00021901492436882108,0.0004559916560538113
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,compost,,0.013423248194158077,0.9763526320457458,0.010224021039903164
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0004884472000412643,0.981464684009552,0.018046800047159195
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0015855723759159446,0.9977802634239197,0.0006341850385069847
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9732864499092102,2.1217883841018192e-05,0.026692358776926994
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,,0.10178764164447784,0.07105966657400131,0.8271527290344238
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.8660876750946045,0.004781526047736406,0.12913084030151367
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9955163598060608,0.000365153857273981,0.004118453711271286
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,,5.079332913737744e-05,0.0003530444810166955,0.9995961785316467
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9978413581848145,3.700492001712519e-08,0.0021586697548627853
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,compost,,1.8583423297968693e-05,0.9999383687973022,4.303146488382481e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,compost,,0.21043680608272552,0.623189389705658,0.16637377440929413
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9901800155639648,0.00130362284835428,0.008516354486346245
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s1,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,,0.16327378153800964,0.004821157082915306,0.8319050669670105
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0027494942769408226,0.99718177318573,6.86760904500261e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0001052610605256632,0.9996740818023682,0.00022073231230024248
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.01370222121477127,0.9090991616249084,0.07719862461090088
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0003011291555594653,0.9994469285011292,0.00025199042283929884
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.009142674505710602,0.9868695139884949,0.003987743053585291
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0011582020670175552,0.9985383749008179,0.0003034441324416548
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.001193875097669661,0.9982303977012634,0.0005757056642323732
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.011132396757602692,0.9863712191581726,0.002496365224942565
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0007437535678036511,0.998676598072052,0.0005796683253720403
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.11600074172019958,0.8811084628105164,0.0028908553067594767
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.0012614402221515775,0.9981166124343872,0.0006219851784408092
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.008511069230735302,0.9881476759910583,0.0033412775956094265
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.005175866186618805,0.9941748976707458,0.0006492668180726469
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.021433692425489426,0.9773427248001099,0.0012235345784574747
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.007270622532814741,0.9888502955436707,0.0038790463004261255
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.12174490094184875,0.8764970302581787,0.0017580650746822357
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,,3.003821984748356e-05,0.9999333620071411,3.6556419217959046e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,,0.006982983555644751,0.9928754568099976,0.00014152399671729654
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,compost,,0.10963950306177139,0.8560088872909546,0.03435160592198372
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.8891264200210571,0.05146972835063934,0.05940382927656174
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.6247949004173279,0.31998124718666077,0.055223822593688965
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9425562024116516,0.006772355176508427,0.05067143589258194
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,,0.07580406963825226,2.3453225367120467e-05,0.9241724610328674
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,compost,,0.005779825616627932,0.9856055378913879,0.00861466396600008
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.5292839407920837,0.04809492453932762,0.4226211607456207
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.9152548313140869,0.014048286713659763,0.0706968680024147
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,compost,,0.10682179033756256,0.7923105955123901,0.10086768120527267
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,compost,,0.16523435711860657,0.6883028149604797,0.1464628428220749
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.7274129986763,0.1482933759689331,0.12429365515708923
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,,0.5745155215263367,0.11534502357244492,0.3101395070552826
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,recycling,,0.4764702320098877,0.43355700373649597,0.08997272700071335
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,recycling,,0.379427433013916,0.31322306394577026,0.30734947323799133
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,recycling,,0.9383565187454224,0.0001351775717921555,0.06150830537080765
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,,0.658013641834259,0.21853730082511902,0.12344911694526672
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,compost,,0.15170073509216309,0.5743952393531799,0.27390408515930176
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,recycling,,0.9254405498504639,0.03711821511387825,0.03744125738739967
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,compost,,0.003999791573733091,0.9916427135467529,0.004357532598078251
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0013530523283407092,0.9977845549583435,0.0008624360198155046
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9880548119544983,0.0007051560096442699,0.01124005950987339
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9540833234786987,9.848573245108128e-05,0.045818112790584564
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.967889130115509,0.008297792635858059,0.023813067004084587
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,compost,,0.021029558032751083,0.9544615745544434,0.024508940055966377
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0021949047222733498,0.962124228477478,0.03568091616034508
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,compost,,0.0029026351403445005,0.996039867401123,0.0010574624175205827
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9963132739067078,0.00012367266754154116,0.0035630499478429556
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,compost,,0.11133938282728195,0.8305146098136902,0.05814601853489876
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.9442710876464844,0.003808442037552595,0.051920510828495026
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.7921420931816101,0.001126362825743854,0.20673154294490814
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,,0.3511700928211212,0.0010576779022812843,0.6477722525596619
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.846001386642456,2.990751454490237e-06,0.15399561822414398
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,compost,,5.150564174982719e-05,0.999853253364563,9.526364010525867e-05
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,compost,,0.05478614941239357,0.9064517617225647,0.038762181997299194
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.7126607298851013,0.10200067609548569,0.18533863127231598
+dinov2,dinov2_small_lastblock_brightrot_f1.0_s2,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,recycling,,0.6507244110107422,0.00421253964304924,0.3450630009174347
+dino_public,dinov2_small_fine_public_s0,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.6741142250830308,0.28244724217802286,0.04343856240666355
+dino_public,dinov2_small_fine_public_s0,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0023962495292515484,0.9842211289342231,0.013382568450310828
+dino_public,dinov2_small_fine_public_s0,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,Cardboard,0.31007780951489394,0.13500061310014644,0.5549216210492887
+dino_public,dinov2_small_fine_public_s0,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,4.7178334511954745e-05,0.9997242865221381,0.00022850073628433165
+dino_public,dinov2_small_fine_public_s0,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.6377798168159643,0.2624286971986294,0.09979147020931123
+dino_public,dinov2_small_fine_public_s0,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.00042802891643045626,0.14291120576962157,0.8566608416822135
+dino_public,dinov2_small_fine_public_s0,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0001698473306738224,0.9997310374433823,9.910142307489878e-05
+dino_public,dinov2_small_fine_public_s0,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,recycling,Plastic (rigid),0.7634930651984178,0.11174377505085431,0.12476307129691122
+dino_public,dinov2_small_fine_public_s0,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0015089833611057202,0.9953153287849545,0.0031756947341818886
+dino_public,dinov2_small_fine_public_s0,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.9894512455952622,0.007049342647235335,0.003499414775120613
+dino_public,dinov2_small_fine_public_s0,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0007182254694271251,0.9866177552758018,0.01266399581800215
+dino_public,dinov2_small_fine_public_s0,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,landfill,Textile Trash,0.2622896140674129,0.3232207997934893,0.41448969855264295
+dino_public,dinov2_small_fine_public_s0,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.005179419285127551,0.9938362326539618,0.0009843004320373439
+dino_public,dinov2_small_fine_public_s0,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.007088664719308468,0.9918288851076795,0.0010825741331643712
+dino_public,dinov2_small_fine_public_s0,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.12188342757981019,0.8704782102358877,0.007638401264557615
+dino_public,dinov2_small_fine_public_s0,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.3185192267410457,0.39600581288686953,0.2854749448085272
+dino_public,dinov2_small_fine_public_s0,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.00034360039751391014,0.9991186876673055,0.0005376168344923826
+dino_public,dinov2_small_fine_public_s0,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.27897424378897995,0.5476793311536312,0.17334650312841404
+dino_public,dinov2_small_fine_public_s0,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8201337991336004,1.1409565104258945e-05,0.17985480770516915
+dino_public,dinov2_small_fine_public_s0,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999385261111957,1.7240799010664887e-07,6.140525140896358e-05
+dino_public,dinov2_small_fine_public_s0,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999797327530714,3.483207191012916e-07,1.986197393853028e-05
+dino_public,dinov2_small_fine_public_s0,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.998023664301204,2.3476467040303706e-06,0.001973996467891509
+dino_public,dinov2_small_fine_public_s0,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Glass,0.06425026920624077,0.0005173547060621786,0.9352324457322538
+dino_public,dinov2_small_fine_public_s0,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7528354665955987,0.000124757186995339,0.24703969344721166
+dino_public,dinov2_small_fine_public_s0,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.99706709567152,0.002561500774490355,0.00037151339576713127
+dino_public,dinov2_small_fine_public_s0,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9725267868620904,0.0007042682068458817,0.026769013519697182
+dino_public,dinov2_small_fine_public_s0,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999994695709268,9.762002406432657e-08,3.826227880227018e-07
+dino_public,dinov2_small_fine_public_s0,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9992035922594669,5.418188578687477e-06,0.0007909948209559037
+dino_public,dinov2_small_fine_public_s0,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999994832431597,1.0189772492452676e-07,3.3677954329880687e-07
+dino_public,dinov2_small_fine_public_s0,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999305572453605,3.987713199649079e-07,6.900180346303131e-05
+dino_public,dinov2_small_fine_public_s0,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.12692030582547886,0.002670110887265764,0.8704096494766418
+dino_public,dinov2_small_fine_public_s0,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.019902102274500066,0.03383853461127728,0.946259357566305
+dino_public,dinov2_small_fine_public_s0,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.7509941606549546,0.0003779715989367105,0.24862801428480452
+dino_public,dinov2_small_fine_public_s0,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.9678179548736807,0.00028479167667683214,0.03189739867525532
+dino_public,dinov2_small_fine_public_s0,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),1.269402855983738e-06,1.6134066527229152e-06,0.9999969541097045
+dino_public,dinov2_small_fine_public_s0,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),2.4729765486508626e-06,1.3249556030103804e-07,0.9999973924422658
+dino_public,dinov2_small_fine_public_s0,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.306148992214929e-06,2.087504162773257e-05,0.9999769145447415
+dino_public,dinov2_small_fine_public_s0,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),4.075069357134531e-05,0.02630899910497453,0.9736502190017857
+dino_public,dinov2_small_fine_public_s0,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9772583548914611,2.5319106953247683e-05,0.022716285635954847
+dino_public,dinov2_small_fine_public_s0,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9737350195646286,0.01253659010399133,0.013728402846027166
+dino_public,dinov2_small_fine_public_s0,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0044998190376190905,8.860698122958865e-05,0.9954114638890559
+dino_public,dinov2_small_fine_public_s0,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),6.26913871273338e-05,3.168330252378837e-06,0.9999341882465109
+dino_public,dinov2_small_fine_public_s0,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),5.416817961702552e-08,7.103816557219034e-07,0.9999992891110147
+dino_public,dinov2_small_fine_public_s0,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0001927566099766409,0.029205983018982806,0.9706012782840849
+dino_public,dinov2_small_fine_public_s0,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9994186206959057,0.0004168956116075151,0.0001644882179760998
+dino_public,dinov2_small_fine_public_s0,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.028906091403428036,0.02998300502076745,0.9411109561715421
+dino_public,dinov2_small_fine_public_s0,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.04998051933944225,0.021844149567186832,0.9281752514652908
+dino_public,dinov2_small_fine_public_s0,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.46627923456253484,0.0021240778260107618,0.5315966430607659
+dino_public,dinov2_small_fine_public_s0,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.6288786710560998e-06,8.860058645088209e-08,0.9999982457097184
+dino_public,dinov2_small_fine_public_s0,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.009998043725772732,2.1926725821685977e-06,0.9899998012788274
+dino_public,dinov2_small_fine_public_s0,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00396268975350722,0.03412723168730736,0.9619101139396662
+dino_public,dinov2_small_fine_public_s0,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9809302573328615,0.010422898082993015,0.00864694680831235
+dino_public,dinov2_small_fine_public_s0,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.04351846188524178,6.111432782063275e-06,0.9564754237122273
+dino_public,dinov2_small_fine_public_s0,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0005242754311893805,1.4019020557753947e-05,0.9994616696345417
+dino_public,dinov2_small_fine_public_s1,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.9757784663001985,0.020160351181402802,0.00406112520431634
+dino_public,dinov2_small_fine_public_s1,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.004550406001975427,0.7572721214664853,0.2381774889799999
+dino_public,dinov2_small_fine_public_s1,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.1323510236054073,0.019360500929906266,0.8482884911354631
+dino_public,dinov2_small_fine_public_s1,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0018245730292356654,0.9976157281631686,0.0005597794840923598
+dino_public,dinov2_small_fine_public_s1,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.7111537512106452,0.09801063314080238,0.1908356467329213
+dino_public,dinov2_small_fine_public_s1,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,4.521598051684256e-05,0.00011527555062684769,0.9998395648471066
+dino_public,dinov2_small_fine_public_s1,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.00035746418062188035,0.9994473967664135,0.00019512299058987992
+dino_public,dinov2_small_fine_public_s1,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.09092055737892224,0.48691265704110265,0.4221667815145338
+dino_public,dinov2_small_fine_public_s1,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.24993502267938084,0.7394167758011463,0.01064819606472156
+dino_public,dinov2_small_fine_public_s1,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.9849955412957137,5.633563780804707e-06,0.014998860192322105
+dino_public,dinov2_small_fine_public_s1,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.18949174397926072,0.7854510608194687,0.02505722947535105
+dino_public,dinov2_small_fine_public_s1,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,landfill,Textile Trash,0.0227632962341886,0.2993825748562813,0.6778541762178065
+dino_public,dinov2_small_fine_public_s1,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.8695988609794085,0.1298738977618541,0.000527208426319703
+dino_public,dinov2_small_fine_public_s1,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.8054809488856876,0.09409176914414275,0.10042729622639968
+dino_public,dinov2_small_fine_public_s1,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.005201277968998497,0.9848474754253402,0.009951189415005501
+dino_public,dinov2_small_fine_public_s1,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.8190846650159074,0.07309227858422673,0.10782302286217771
+dino_public,dinov2_small_fine_public_s1,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,2.721558228713228e-05,0.9998343633769764,0.00013837140541994586
+dino_public,dinov2_small_fine_public_s1,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.4969284615899596,0.4843412861227989,0.01873032892763149
+dino_public,dinov2_small_fine_public_s1,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.5230830394957593,5.271492845082548e-05,0.4768642314261342
+dino_public,dinov2_small_fine_public_s1,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9997895180355414,1.8833430814879648e-08,0.00021042197161058596
+dino_public,dinov2_small_fine_public_s1,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999626858336286,8.732017123258551e-09,3.725554646350125e-05
+dino_public,dinov2_small_fine_public_s1,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999865449874707,3.4631041667007004e-08,1.3506641462649642e-05
+dino_public,dinov2_small_fine_public_s1,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Glass,0.13534924224950373,6.844230853175759e-07,0.86465013020279
+dino_public,dinov2_small_fine_public_s1,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.02183514240095974,0.000807960948463915,0.9773569056489424
+dino_public,dinov2_small_fine_public_s1,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7982072672523373,0.013003501992272959,0.18878922112003238
+dino_public,dinov2_small_fine_public_s1,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8893378244101768,0.00016444931867454216,0.11049768418286021
+dino_public,dinov2_small_fine_public_s1,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999994141099872,2.6063177394064496e-08,5.839370231797147e-07
+dino_public,dinov2_small_fine_public_s1,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9993419188013384,6.959418883401014e-07,0.0006574221563502292
+dino_public,dinov2_small_fine_public_s1,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999988551781311,9.269881973139604e-09,1.1428130313689648e-06
+dino_public,dinov2_small_fine_public_s1,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9996026773553268,8.975962373369839e-07,0.0003964193534784499
+dino_public,dinov2_small_fine_public_s1,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.018028516627964564,1.6520299595867982e-05,0.9819549365598732
+dino_public,dinov2_small_fine_public_s1,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.023134116228902712,0.0012694659817498177,0.9755964359994778
+dino_public,dinov2_small_fine_public_s1,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.5660630911588669,2.7479066716296074e-05,0.4339095065033689
+dino_public,dinov2_small_fine_public_s1,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.9690922807203606,0.0005235787793935742,0.030384107127247262
+dino_public,dinov2_small_fine_public_s1,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),7.010847074494231e-05,8.846954813179764e-07,0.9999288898014527
+dino_public,dinov2_small_fine_public_s1,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),2.692878315890823e-06,1.3453542224706183e-08,0.9999972584835275
+dino_public,dinov2_small_fine_public_s1,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),6.328776039671302e-05,0.00018518534852773882,0.9997514808881238
+dino_public,dinov2_small_fine_public_s1,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),6.321355966953934e-05,0.13546895983702215,0.8644679191019757
+dino_public,dinov2_small_fine_public_s1,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9966359064554098,2.2788908093929194e-08,0.0033641528354610983
+dino_public,dinov2_small_fine_public_s1,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Metal,0.952924482699018,0.0006685821135761216,0.046406951267272234
+dino_public,dinov2_small_fine_public_s1,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0029793838082596835,2.05173392366087e-07,0.9970203171536449
+dino_public,dinov2_small_fine_public_s1,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.2028444311695807e-05,6.466562165741152e-07,0.9999873610618822
+dino_public,dinov2_small_fine_public_s1,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00017642013070069858,3.4811591334005243e-06,0.9998202327594816
+dino_public,dinov2_small_fine_public_s1,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00048046619305353033,0.20616038656885394,0.7933591464512779
+dino_public,dinov2_small_fine_public_s1,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9998856270117358,7.620345506931248e-05,3.8127518582342645e-05
+dino_public,dinov2_small_fine_public_s1,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.7742974590972693,0.00708787445910275,0.21861477103971083
+dino_public,dinov2_small_fine_public_s1,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,landfill,Glass,0.11922458076151088,0.000643950181256514,0.8801314623997314
+dino_public,dinov2_small_fine_public_s1,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9386504512879128,1.1571661730158667e-05,0.06133791852698778
+dino_public,dinov2_small_fine_public_s1,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.0076757692943925e-05,7.674783399270633e-09,0.9999799742634949
+dino_public,dinov2_small_fine_public_s1,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.4240042385582683,7.972795934563237e-08,0.5759957112604752
+dino_public,dinov2_small_fine_public_s1,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.06044944108725758,0.04838083777576685,0.891169737889868
+dino_public,dinov2_small_fine_public_s1,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9965768094539698,0.00023418470533442814,0.0031889183208022587
+dino_public,dinov2_small_fine_public_s1,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.34339568061574255,3.8795683110492973e-07,0.6566039225739981
+dino_public,dinov2_small_fine_public_s1,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00015302591529575693,3.302674332905653e-07,0.9998466679838355
+dino_public,dinov2_small_fine_public_s2,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.2862280140216171,0.7091865548864007,0.004585425540426513
+dino_public,dinov2_small_fine_public_s2,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,5.119938508180155e-05,0.9993077666659929,0.0006409882374924791
+dino_public,dinov2_small_fine_public_s2,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.007347857262061552,0.09803455862947885,0.8946176580502652
+dino_public,dinov2_small_fine_public_s2,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,8.258166992902716e-06,0.9999675054988693,2.4306854925271182e-05
+dino_public,dinov2_small_fine_public_s2,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.04070574512422809,0.7684412305243313,0.19085300948427175
+dino_public,dinov2_small_fine_public_s2,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.00022034171054130525,0.16013593304069218,0.8396438087678177
+dino_public,dinov2_small_fine_public_s2,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,3.2390733675558e-05,0.9999589406879039,8.610171903455921e-06
+dino_public,dinov2_small_fine_public_s2,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.11095129141722282,0.8734703022055328,0.015578409991576336
+dino_public,dinov2_small_fine_public_s2,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0001984092232163448,0.9994644019139969,0.0003371297044623134
+dino_public,dinov2_small_fine_public_s2,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.5572764733858548,0.20855409824798699,0.23416955096854508
+dino_public,dinov2_small_fine_public_s2,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0002988510223076446,0.9986662669252837,0.0010349046278861351
+dino_public,dinov2_small_fine_public_s2,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.04444329191755969,0.8858519003260881,0.06970475986599922
+dino_public,dinov2_small_fine_public_s2,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0009640879734433838,0.9989171593409765,0.00011880559532073676
+dino_public,dinov2_small_fine_public_s2,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.001678040315027829,0.9958344737096922,0.0024875052281885246
+dino_public,dinov2_small_fine_public_s2,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0025829906843100048,0.996433286309184,0.0009836987255766871
+dino_public,dinov2_small_fine_public_s2,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.07620500638222438,0.8960367153340485,0.0277582656393065
+dino_public,dinov2_small_fine_public_s2,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,4.068753366670563e-06,0.9999810774883429,1.4826451527838458e-05
+dino_public,dinov2_small_fine_public_s2,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.06918318738462403,0.8968244008719921,0.033992397497058846
+dino_public,dinov2_small_fine_public_s2,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.6860503758471168,3.6302729313320015e-05,0.3139133080289582
+dino_public,dinov2_small_fine_public_s2,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9982695642064243,1.6220505614228387e-06,0.0017287481885730482
+dino_public,dinov2_small_fine_public_s2,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999140731186938,4.153354189462277e-07,8.55974520376582e-05
+dino_public,dinov2_small_fine_public_s2,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9993545812032473,3.94711683688459e-07,0.000645061778543593
+dino_public,dinov2_small_fine_public_s2,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.013095229951431975,5.280186314848834e-06,0.9868995858269045
+dino_public,dinov2_small_fine_public_s2,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.5984897601792909,0.0005204771741773584,0.4009897094041026
+dino_public,dinov2_small_fine_public_s2,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.999239317140308,0.0006410892099495413,0.0001195294556319837
+dino_public,dinov2_small_fine_public_s2,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9479268857903662,7.423946999551845e-05,0.05199875777179841
+dino_public,dinov2_small_fine_public_s2,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999983180134466,3.127278525028032e-07,1.4688556677633358e-06
+dino_public,dinov2_small_fine_public_s2,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9894334384235322,1.037017227645265e-05,0.010556296168680035
+dino_public,dinov2_small_fine_public_s2,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999986031878367,1.850246480472606e-07,1.3479483802937976e-06
+dino_public,dinov2_small_fine_public_s2,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999219705289715,3.6926922035718235e-06,7.44188354993014e-05
+dino_public,dinov2_small_fine_public_s2,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.11165834643179551,0.0009113941423493088,0.887430255032541
+dino_public,dinov2_small_fine_public_s2,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.006580419303645613,0.010274570158799179,0.9831449826197058
+dino_public,dinov2_small_fine_public_s2,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.38767328871472273,4.841305053560063e-05,0.6122782899610684
+dino_public,dinov2_small_fine_public_s2,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.298928830998193,0.001891884399810806,0.6991793603119731
+dino_public,dinov2_small_fine_public_s2,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),4.35704596468689e-06,1.7992263394717156e-06,0.9999937410482005
+dino_public,dinov2_small_fine_public_s2,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),2.564420369566278e-05,9.155361269108653e-08,0.9999742931740596
+dino_public,dinov2_small_fine_public_s2,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.6198281864721054e-05,1.9241123027313733e-05,0.9999645051289363
+dino_public,dinov2_small_fine_public_s2,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00034631901626269723,0.008851386454197474,0.9908022904758838
+dino_public,dinov2_small_fine_public_s2,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9282476157604833,7.06038798625741e-06,0.0717453674727837
+dino_public,dinov2_small_fine_public_s2,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9953904165886343,0.0009933037581504323,0.0036164135017315857
+dino_public,dinov2_small_fine_public_s2,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.006258065175472893,1.3553133308974452e-06,0.9937406554935286
+dino_public,dinov2_small_fine_public_s2,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0004456253607445504,6.78764445183333e-06,0.9995475617559184
+dino_public,dinov2_small_fine_public_s2,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.262447845624571e-06,4.911049586553418e-06,0.9999928052518513
+dino_public,dinov2_small_fine_public_s2,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00373749656137079,0.106900003454939,0.8893624262238804
+dino_public,dinov2_small_fine_public_s2,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9999392424865619,2.0199001170340125e-05,4.0488355224965744e-05
+dino_public,dinov2_small_fine_public_s2,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.02067333401646465,0.012987239751964808,0.9663394189992687
+dino_public,dinov2_small_fine_public_s2,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (rigid),0.4479075577110052,0.07384544424712658,0.4782470492646098
+dino_public,dinov2_small_fine_public_s2,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.15715098765213042,0.0012086714759789174,0.841640267339244
+dino_public,dinov2_small_fine_public_s2,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.6345629653358174e-05,2.508006000379037e-07,0.9999834241942884
+dino_public,dinov2_small_fine_public_s2,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.1185990949452389,6.555025962029504e-07,0.8814003746401795
+dino_public,dinov2_small_fine_public_s2,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.001919203588840901,0.04490686021745205,0.9531738602123596
+dino_public,dinov2_small_fine_public_s2,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.6694598676104988,0.10143495856937079,0.229105141907894
+dino_public,dinov2_small_fine_public_s2,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.05895229686677794,4.622203766757593e-05,0.9410015242659711
+dino_public,dinov2_small_fine_public_s2,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0006159656513347045,7.139779320652906e-06,0.9993769022540349
+dino_balanced,dinov2_small_fine_balanced_s0,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.8845214613838834,0.09264805383281782,0.02283051724499785
+dino_balanced,dinov2_small_fine_balanced_s0,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0008311237720652898,0.9730534968512075,0.02611529021933734
+dino_balanced,dinov2_small_fine_balanced_s0,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,Plastic (film),0.02363386867470585,0.0042826502750017426,0.9720835795087623
+dino_balanced,dinov2_small_fine_balanced_s0,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,5.485788234449451e-06,0.999973068317848,2.141498298602329e-05
+dino_balanced,dinov2_small_fine_balanced_s0,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.668678146422053,0.21853443840518594,0.11278745675372193
+dino_balanced,dinov2_small_fine_balanced_s0,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,4.46263238485442e-05,0.05492106310886413,0.9450344214631174
+dino_balanced,dinov2_small_fine_balanced_s0,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,3.638621482817024e-05,0.9999014887086304,6.210058754163583e-05
+dino_balanced,dinov2_small_fine_balanced_s0,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,recycling,Plastic (rigid),0.9280090523279796,0.014909530320437625,0.05708141058767069
+dino_balanced,dinov2_small_fine_balanced_s0,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0005662581691900925,0.9979515437256623,0.0014822175767363888
+dino_balanced,dinov2_small_fine_balanced_s0,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.9950365111898343,0.002330777696791131,0.0026326142607473457
+dino_balanced,dinov2_small_fine_balanced_s0,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,8.696445600264724e-05,0.998661219213659,0.0012518087031594405
+dino_balanced,dinov2_small_fine_balanced_s0,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,landfill,Textile Trash,0.26675662555499,0.11226082959910855,0.6209825335608912
+dino_balanced,dinov2_small_fine_balanced_s0,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.000421077330429398,0.9994665041361444,0.00011249364394672057
+dino_balanced,dinov2_small_fine_balanced_s0,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0033989942141097185,0.9951706377325991,0.0014303349022384282
+dino_balanced,dinov2_small_fine_balanced_s0,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.04066872260698878,0.9571478342495539,0.0021834004437550902
+dino_balanced,dinov2_small_fine_balanced_s0,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,recycling,Food Organics,0.4135784892423544,0.3214250060627819,0.26499651422061155
+dino_balanced,dinov2_small_fine_balanced_s0,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,9.475986654905455e-05,0.9993851514333301,0.0005200511332432711
+dino_balanced,dinov2_small_fine_balanced_s0,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.32969018902804237,0.5395745541900396,0.13073532000225896
+dino_balanced,dinov2_small_fine_balanced_s0,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.870374477047335,7.569999525003368e-07,0.12962482593537317
+dino_balanced,dinov2_small_fine_balanced_s0,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999689991197196,2.4750677063423154e-08,3.094483164223227e-05
+dino_balanced,dinov2_small_fine_balanced_s0,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),1.0000000127956243,4.5527071038348015e-09,4.652693948877022e-08
+dino_balanced,dinov2_small_fine_balanced_s0,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999028448498868,8.328775030907675e-09,9.71858227921909e-05
+dino_balanced,dinov2_small_fine_balanced_s0,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.009495206813880941,4.803642400474928e-05,0.990456672208893
+dino_balanced,dinov2_small_fine_balanced_s0,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9975274193191126,1.9168757994236785e-05,0.002453471062045298
+dino_balanced,dinov2_small_fine_balanced_s0,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9991406399436382,0.0008198380851839882,3.95735497555616e-05
+dino_balanced,dinov2_small_fine_balanced_s0,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9459164326131422,0.00010558903337098968,0.05397796637475949
+dino_balanced,dinov2_small_fine_balanced_s0,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),1.000000000028658,1.6391863422171582e-09,6.6344628794098685e-09
+dino_balanced,dinov2_small_fine_balanced_s0,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999817641140357,1.6598648314158915e-07,1.8103556336945478e-05
+dino_balanced,dinov2_small_fine_balanced_s0,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),1.0000000015932535,3.578416521432537e-10,6.513939528514689e-09
+dino_balanced,dinov2_small_fine_balanced_s0,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999994108654993,3.5623773375625944e-09,6.551895787507145e-07
+dino_balanced,dinov2_small_fine_balanced_s0,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,recycling,Metal,0.7339050602458883,0.0006687750465061981,0.26542614095433237
+dino_balanced,dinov2_small_fine_balanced_s0,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.004927447232887516,0.0014911189646227285,0.9935814647264749
+dino_balanced,dinov2_small_fine_balanced_s0,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,recycling,Metal,0.5731273989467809,4.3318490952515276e-05,0.42682928713597335
+dino_balanced,dinov2_small_fine_balanced_s0,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.9754713656039797,1.1821792668342823e-05,0.02451691767116415
+dino_balanced,dinov2_small_fine_balanced_s0,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),8.821672829760754e-09,1.8390876377338827e-08,1.0000000439226673
+dino_balanced,dinov2_small_fine_balanced_s0,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),4.143415841873811e-08,3.738340227654735e-10,1.0000000000312683
+dino_balanced,dinov2_small_fine_balanced_s0,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.8678464569314712e-08,4.389145331629152e-07,0.9999994686371877
+dino_balanced,dinov2_small_fine_balanced_s0,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),3.0922026550972426e-06,0.006178502528638989,0.9938184619121493
+dino_balanced,dinov2_small_fine_balanced_s0,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.7030649272396428,3.583771956527926e-06,0.29693156123763575
+dino_balanced,dinov2_small_fine_balanced_s0,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Cardboard,0.9844016481656581,0.0072345451335422695,0.008363818419411473
+dino_balanced,dinov2_small_fine_balanced_s0,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),3.679855505822616e-05,8.489049793336534e-06,0.9999547103334885
+dino_balanced,dinov2_small_fine_balanced_s0,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.003115522869199694,1.2946654386780665e-05,0.9968714855348347
+dino_balanced,dinov2_small_fine_balanced_s0,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),7.357887271345991e-12,6.480996538049677e-10,1.0000000000036762
+dino_balanced,dinov2_small_fine_balanced_s0,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00026987706223735586,0.02507966999655764,0.9746504612988951
+dino_balanced,dinov2_small_fine_balanced_s0,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9999699917982809,2.2281537117585515e-05,7.687712842319172e-06
+dino_balanced,dinov2_small_fine_balanced_s0,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0027340305930394493,0.002085746906232089,0.9951802777509968
+dino_balanced,dinov2_small_fine_balanced_s0,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.09911228286728146,0.003281897268607281,0.8976059564738534
+dino_balanced,dinov2_small_fine_balanced_s0,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.09129867981607731,0.00024288464248911623,0.9084585193259613
+dino_balanced,dinov2_small_fine_balanced_s0,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.0548849599389953e-08,7.462701420010226e-10,1.000000000131702
+dino_balanced,dinov2_small_fine_balanced_s0,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),5.2914692280303655e-05,9.544182333343088e-09,0.9999470411642619
+dino_balanced,dinov2_small_fine_balanced_s0,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0013268963348309626,0.03586150845512748,0.9628117246975307
+dino_balanced,dinov2_small_fine_balanced_s0,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9140361593047146,0.02377268705777169,0.06219116246370504
+dino_balanced,dinov2_small_fine_balanced_s0,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0289473922045147,4.044282135851063e-07,0.9710522046287596
+dino_balanced,dinov2_small_fine_balanced_s0,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.1906509282132447e-06,2.4548272488898737e-07,0.9999975618490772
+dino_balanced,dinov2_small_fine_balanced_s1,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.9242238432743761,0.04769508121535182,0.028081075327463623
+dino_balanced,dinov2_small_fine_balanced_s1,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.008111770152744668,0.8139399515057448,0.1779483479690498
+dino_balanced,dinov2_small_fine_balanced_s1,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,Plastic (film),0.01185341451378008,0.006321347726043314,0.981825333670713
+dino_balanced,dinov2_small_fine_balanced_s1,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.04849540458621959,0.9496848008420784,0.0018197711297034402
+dino_balanced,dinov2_small_fine_balanced_s1,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.6630039036635935,0.20843207836151123,0.1285639561538119
+dino_balanced,dinov2_small_fine_balanced_s1,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.019610357359084674,0.019050376722589135,0.9613392820092486
+dino_balanced,dinov2_small_fine_balanced_s1,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0003030901961533772,0.9992482081761409,0.00044866218195238616
+dino_balanced,dinov2_small_fine_balanced_s1,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,landfill,Textile Trash,0.023763211960613262,0.271193559281528,0.7050431235693395
+dino_balanced,dinov2_small_fine_balanced_s1,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.6077667319917097,0.38589094845519867,0.0063423604642594
+dino_balanced,dinov2_small_fine_balanced_s1,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.9992784070287044,0.00028299972609602264,0.00043851309763454083
+dino_balanced,dinov2_small_fine_balanced_s1,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.2567186610618819,0.6919713493698509,0.05130988701421302
+dino_balanced,dinov2_small_fine_balanced_s1,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,landfill,Textile Trash,0.007139014182030223,0.16065702587366104,0.8322040335624479
+dino_balanced,dinov2_small_fine_balanced_s1,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.9692598491630093,0.030670418989075188,6.974765346967615e-05
+dino_balanced,dinov2_small_fine_balanced_s1,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.3256658722598331,0.6700713506579632,0.004262711835963273
+dino_balanced,dinov2_small_fine_balanced_s1,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.004948628951979117,0.974884559342172,0.02016675239428878
+dino_balanced,dinov2_small_fine_balanced_s1,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.5182107217269731,0.1765683964767959,0.30522089861665336
+dino_balanced,dinov2_small_fine_balanced_s1,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,3.128465172874684e-05,0.9997859347804479,0.00018282092491972435
+dino_balanced,dinov2_small_fine_balanced_s1,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.18169628995019593,0.7830362170934677,0.03526751678145956
+dino_balanced,dinov2_small_fine_balanced_s1,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.08702537015992107,4.162427099885235e-06,0.9129704586400749
+dino_balanced,dinov2_small_fine_balanced_s1,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9719298929776414,2.7659060179985318e-06,0.02806740663877605
+dino_balanced,dinov2_small_fine_balanced_s1,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9799877751549023,2.9198180503627914e-07,0.020012053751495847
+dino_balanced,dinov2_small_fine_balanced_s1,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9998932630644688,1.4073969865530957e-07,0.00010651946096817966
+dino_balanced,dinov2_small_fine_balanced_s1,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.16167968398076482,3.3426585943630016e-07,0.8383200428324926
+dino_balanced,dinov2_small_fine_balanced_s1,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.009934286646043233,0.00022625943803689097,0.9898394744261191
+dino_balanced,dinov2_small_fine_balanced_s1,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.5457754503049728,0.008076670412712872,0.44614792698303063
+dino_balanced,dinov2_small_fine_balanced_s1,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.21522134609767818,0.0003531805078296202,0.7844254269747353
+dino_balanced,dinov2_small_fine_balanced_s1,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999313087275654,1.3300519032810598e-06,6.732352113658635e-05
+dino_balanced,dinov2_small_fine_balanced_s1,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8786224851250566,3.137316087364894e-06,0.12137432334350962
+dino_balanced,dinov2_small_fine_balanced_s1,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.999958225454435,1.315046009864318e-07,4.163733929351404e-05
+dino_balanced,dinov2_small_fine_balanced_s1,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999524783451861,2.3893303691124856e-07,4.7281651291086746e-05
+dino_balanced,dinov2_small_fine_balanced_s1,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.0014137530714606328,4.6558168520505205e-07,0.998585691002134
+dino_balanced,dinov2_small_fine_balanced_s1,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.005914233835937921,9.959330873243744e-05,0.9939860670892813
+dino_balanced,dinov2_small_fine_balanced_s1,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.06675526253093267,1.4089083068213881e-05,0.9332306080655144
+dino_balanced,dinov2_small_fine_balanced_s1,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.7142970917630009,0.0002499255060683936,0.28545306460273423
+dino_balanced,dinov2_small_fine_balanced_s1,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),6.710674779086823e-06,8.105775961553263e-08,0.9999933467754207
+dino_balanced,dinov2_small_fine_balanced_s1,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),7.412590490218918e-05,4.458305822296893e-07,0.9999254042325179
+dino_balanced,dinov2_small_fine_balanced_s1,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),9.597139744199623e-05,0.00010344913971493952,0.9998005946931519
+dino_balanced,dinov2_small_fine_balanced_s1,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),8.433704075372361e-05,0.047194834893765386,0.9527207618535695
+dino_balanced,dinov2_small_fine_balanced_s1,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.29251216584953,2.1462211563516576e-07,0.7074875769726159
+dino_balanced,dinov2_small_fine_balanced_s1,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Metal,0.9992674886361783,7.182669833127875e-06,0.0007254071606439538
+dino_balanced,dinov2_small_fine_balanced_s1,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00020277043233818404,3.6668499322004e-07,0.999796942669894
+dino_balanced,dinov2_small_fine_balanced_s1,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.4982872074187359e-05,7.097028742464317e-08,0.9999850132152739
+dino_balanced,dinov2_small_fine_balanced_s1,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.4839175598468923e-05,4.6545045151447084e-07,0.999984821175615
+dino_balanced,dinov2_small_fine_balanced_s1,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),8.728697298465704e-05,0.010237604420808566,0.9896750840040215
+dino_balanced,dinov2_small_fine_balanced_s1,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.8859942993149161,0.07592562777263367,0.03808007103543787
+dino_balanced,dinov2_small_fine_balanced_s1,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0781497631323873,0.01896993676200509,0.9028803700966819
+dino_balanced,dinov2_small_fine_balanced_s1,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.37102811434306204,0.0007580760284326971,0.6282137684138434
+dino_balanced,dinov2_small_fine_balanced_s1,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.6498220916400896,4.269686837687914e-05,0.3501351847080514
+dino_balanced,dinov2_small_fine_balanced_s1,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.777478259607946e-06,1.0032528237393427e-08,0.9999972591541438
+dino_balanced,dinov2_small_fine_balanced_s1,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.002193656331655802,1.1898418722511295e-08,0.9978063639355241
+dino_balanced,dinov2_small_fine_balanced_s1,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00033266945592913544,0.0013718536356464028,0.9982955653922545
+dino_balanced,dinov2_small_fine_balanced_s1,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.024523292052826662,0.00029133375119272387,0.9751853462289546
+dino_balanced,dinov2_small_fine_balanced_s1,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0015547855929733956,1.7634100846208867e-08,0.998445189784845
+dino_balanced,dinov2_small_fine_balanced_s1,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),3.6281225907208725e-05,2.2282081128463527e-07,0.9999635352731978
+dino_balanced,dinov2_small_fine_balanced_s2,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.2967653583800711,0.6988743911497295,0.00436030093987938
+dino_balanced,dinov2_small_fine_balanced_s2,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,8.014415503154737e-05,0.9992465723394162,0.0006732538898717166
+dino_balanced,dinov2_small_fine_balanced_s2,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.010003466996863608,0.08429735929075832,0.9056992522382643
+dino_balanced,dinov2_small_fine_balanced_s2,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,1.577983759482038e-05,0.9999523937859678,3.178250119617587e-05
+dino_balanced,dinov2_small_fine_balanced_s2,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.030965117875325632,0.7598805939778686,0.20915429008300634
+dino_balanced,dinov2_small_fine_balanced_s2,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.00022287902427420292,0.16285474466440064,0.8369224478701511
+dino_balanced,dinov2_small_fine_balanced_s2,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,3.0387419891003686e-05,0.9999617016923494,7.856214836010622e-06
+dino_balanced,dinov2_small_fine_balanced_s2,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0440738661695832,0.9477058268821565,0.00822023008549877
+dino_balanced,dinov2_small_fine_balanced_s2,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.00047902498720731046,0.9991218786569789,0.0003991373891949479
+dino_balanced,dinov2_small_fine_balanced_s2,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.5302735926147761,0.20318753013089008,0.26653880404046504
+dino_balanced,dinov2_small_fine_balanced_s2,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0006485010355845588,0.9980510549908104,0.001300426825764589
+dino_balanced,dinov2_small_fine_balanced_s2,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.025581596499250736,0.9319806028506719,0.04243777022566064
+dino_balanced,dinov2_small_fine_balanced_s2,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0022694867243444605,0.9975409224061877,0.00018962179547088454
+dino_balanced,dinov2_small_fine_balanced_s2,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0014620860435563543,0.9952794457085474,0.003258535854740785
+dino_balanced,dinov2_small_fine_balanced_s2,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.00153630110432168,0.9976018677343745,0.0008619106647529406
+dino_balanced,dinov2_small_fine_balanced_s2,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.10894430808184552,0.8628057175083086,0.028249970268461766
+dino_balanced,dinov2_small_fine_balanced_s2,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,7.451107308042992e-06,0.9999791801197375,1.3454444729887882e-05
+dino_balanced,dinov2_small_fine_balanced_s2,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.07318403499084525,0.9025186859071255,0.02429728275456
+dino_balanced,dinov2_small_fine_balanced_s2,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7362532994266076,5.138999222253915e-05,0.26369534664019056
+dino_balanced,dinov2_small_fine_balanced_s2,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9970292174141946,2.796731592979995e-06,0.002968076160463351
+dino_balanced,dinov2_small_fine_balanced_s2,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9998920933124025,5.865396621729246e-07,0.00010733073374793686
+dino_balanced,dinov2_small_fine_balanced_s2,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9987856513990813,6.369522391191929e-07,0.0012137164917330884
+dino_balanced,dinov2_small_fine_balanced_s2,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.011065327271353453,8.28678344078071e-06,0.988926372889182
+dino_balanced,dinov2_small_fine_balanced_s2,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.6661042738846845,0.0005998364904371556,0.33329585449793253
+dino_balanced,dinov2_small_fine_balanced_s2,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.999049807581855,0.0007826857149098032,0.00016748320179660325
+dino_balanced,dinov2_small_fine_balanced_s2,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9500294762510748,8.255280226876494e-05,0.04988788065384142
+dino_balanced,dinov2_small_fine_balanced_s2,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999981634247104,4.582673085451461e-07,1.310178256108685e-06
+dino_balanced,dinov2_small_fine_balanced_s2,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9885387096643683,9.58203804657387e-06,0.011451866821619028
+dino_balanced,dinov2_small_fine_balanced_s2,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999987179398575,3.081883477307201e-07,1.0342763183517891e-06
+dino_balanced,dinov2_small_fine_balanced_s2,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.99992766983123,3.934718790787883e-06,6.847414198318802e-05
+dino_balanced,dinov2_small_fine_balanced_s2,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.11992030130932108,0.0014589584161512903,0.8786208489962064
+dino_balanced,dinov2_small_fine_balanced_s2,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.00431879191819462,0.011289244532235898,0.984392004480469
+dino_balanced,dinov2_small_fine_balanced_s2,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.3513942932331702,7.918080336821731e-05,0.6485265689079824
+dino_balanced,dinov2_small_fine_balanced_s2,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.32134680165472673,0.002012859098613262,0.676640375133502
+dino_balanced,dinov2_small_fine_balanced_s2,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),5.3206308562314675e-06,3.401311317929867e-06,0.999991126961632
+dino_balanced,dinov2_small_fine_balanced_s2,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),1.8220389328860165e-05,7.118520350957169e-08,0.9999817914836189
+dino_balanced,dinov2_small_fine_balanced_s2,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.1497602860455203e-05,1.018373677652562e-05,0.9999783025232594
+dino_balanced,dinov2_small_fine_balanced_s2,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00033481610546459706,0.006607646370789144,0.993057610674547
+dino_balanced,dinov2_small_fine_balanced_s2,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9629881633456989,7.648166842955106e-06,0.03700424060667262
+dino_balanced,dinov2_small_fine_balanced_s2,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9885027222335339,0.002259909888380207,0.009237316444341559
+dino_balanced,dinov2_small_fine_balanced_s2,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.008185612754914473,1.6489997385349398e-06,0.9918126944390835
+dino_balanced,dinov2_small_fine_balanced_s2,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0006123272119022971,6.254315678688727e-06,0.9993813584533241
+dino_balanced,dinov2_small_fine_balanced_s2,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.3852420279468767e-06,3.862362888185089e-06,0.9999938147060708
+dino_balanced,dinov2_small_fine_balanced_s2,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0034167562262155116,0.09608837847190443,0.9004947986306737
+dino_balanced,dinov2_small_fine_balanced_s2,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.999916399179483,2.8551821387168275e-05,5.5062632604574446e-05
+dino_balanced,dinov2_small_fine_balanced_s2,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.030643822410638677,0.00941804179456085,0.959938120598963
+dino_balanced,dinov2_small_fine_balanced_s2,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.4929087732452899,0.051031194627285004,0.45606004167348146
+dino_balanced,dinov2_small_fine_balanced_s2,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.22926922957412899,0.0014910219870216679,0.7692397345344943
+dino_balanced,dinov2_small_fine_balanced_s2,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),1.0595560308246377e-05,2.3789576603094886e-07,0.9999891155425271
+dino_balanced,dinov2_small_fine_balanced_s2,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.08380417064472567,8.758358518434761e-07,0.9161949515164451
+dino_balanced,dinov2_small_fine_balanced_s2,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0016166746700037038,0.0497937947511673,0.9485895098881656
+dino_balanced,dinov2_small_fine_balanced_s2,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.6074003826297485,0.16633216355876357,0.2262674724415774
+dino_balanced,dinov2_small_fine_balanced_s2,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.025697134095139518,4.9778352945395454e-05,0.9742528820047411
+dino_balanced,dinov2_small_fine_balanced_s2,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0007527788260333068,5.184176686157116e-06,0.9992419871266787
+dino_compost,dinov2_small_fine_compost_s0,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.823393309408857,0.10019579203799367,0.0764109978858869
+dino_compost,dinov2_small_fine_compost_s0,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0012637152520520445,0.828072637625155,0.17066367948466965
+dino_compost,dinov2_small_fine_compost_s0,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,Plastic (film),0.27868088064586716,0.013489437573468877,0.7078297280240804
+dino_compost,dinov2_small_fine_compost_s0,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,1.3275138669555098e-05,0.9999140910880016,7.272514722700407e-05
+dino_compost,dinov2_small_fine_compost_s0,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.5145371680171138,0.3796220370568335,0.1058407446325873
+dino_compost,dinov2_small_fine_compost_s0,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.0008478248370703545,0.42546525982470484,0.5736869282507655
+dino_compost,dinov2_small_fine_compost_s0,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.00036301178125943074,0.99907384184894,0.0005632017803236522
+dino_compost,dinov2_small_fine_compost_s0,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,recycling,Plastic (rigid),0.9303106933675167,0.008722695580217987,0.060966726031438156
+dino_compost,dinov2_small_fine_compost_s0,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0008395150772093629,0.995443986483906,0.003716578991429742
+dino_compost,dinov2_small_fine_compost_s0,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.9995711204228064,0.0001730412183178487,0.00025583295985232013
+dino_compost,dinov2_small_fine_compost_s0,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0001861220525825047,0.9989405990261275,0.0008732219480407366
+dino_compost,dinov2_small_fine_compost_s0,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,landfill,Textile Trash,0.2634484601676377,0.15719891525804996,0.5793526850250146
+dino_compost,dinov2_small_fine_compost_s0,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0016078290290408859,0.9983369919148686,5.5192457907082826e-05
+dino_compost,dinov2_small_fine_compost_s0,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.012550981744347212,0.9849924465015647,0.002456601444613682
+dino_compost,dinov2_small_fine_compost_s0,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,recycling,Plastic (rigid),0.518093866279633,0.46194806016865186,0.019958086500992067
+dino_compost,dinov2_small_fine_compost_s0,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,recycling,Metal,0.602510506301769,0.13906338397646323,0.25842614944292563
+dino_compost,dinov2_small_fine_compost_s0,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0002555006390281278,0.9975060006981948,0.002238537641698013
+dino_compost,dinov2_small_fine_compost_s0,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.20998387911822647,0.4419478252530098,0.34806826931435353
+dino_compost,dinov2_small_fine_compost_s0,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.989616517105901,1.0096810854065552e-07,0.010383256360185555
+dino_compost,dinov2_small_fine_compost_s0,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999057756974096,1.1386650358713446e-08,9.429378437879332e-05
+dino_compost,dinov2_small_fine_compost_s0,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.999991876504424,4.4511053792425925e-09,8.075751023858652e-06
+dino_compost,dinov2_small_fine_compost_s0,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9110108739656366,2.1659113438529665e-08,0.08898916636821548
+dino_compost,dinov2_small_fine_compost_s0,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Glass,0.002911470626713708,1.6426569686700532e-06,0.997086813984879
+dino_compost,dinov2_small_fine_compost_s0,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.6462588349978908,2.1913730137157472e-06,0.3537389960373727
+dino_compost,dinov2_small_fine_compost_s0,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.99926782312619,0.0005624769390948359,0.00016968704717568173
+dino_compost,dinov2_small_fine_compost_s0,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7166168101935,4.571926444896235e-05,0.2833374426027149
+dino_compost,dinov2_small_fine_compost_s0,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999998821331765,3.851833879631172e-09,1.0929882111052405e-07
+dino_compost,dinov2_small_fine_compost_s0,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999774867015196,3.678587023880908e-08,2.257580176044747e-05
+dino_compost,dinov2_small_fine_compost_s0,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999997509876873,9.058385064264485e-08,1.2628726264274567e-07
+dino_compost,dinov2_small_fine_compost_s0,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999874162225757,8.262482920073921e-10,1.2548099270648372e-05
+dino_compost,dinov2_small_fine_compost_s0,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,recycling,Plastic (film),0.5835103910976613,0.0005351059771783184,0.4159544857102446
+dino_compost,dinov2_small_fine_compost_s0,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.0029838232330803294,0.0032260340522043407,0.9937901301200327
+dino_compost,dinov2_small_fine_compost_s0,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,recycling,Plastic (film),0.5070728379032516,1.2323332043706614e-05,0.49291478783510456
+dino_compost,dinov2_small_fine_compost_s0,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.9917727399352998,8.967089684119856e-06,0.008218349279303538
+dino_compost,dinov2_small_fine_compost_s0,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),4.7525567972261755e-08,4.015866617024244e-08,1.0000000342057476
+dino_compost,dinov2_small_fine_compost_s0,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),1.7417939118802295e-08,1.228494025257154e-10,1.000000000072075
+dino_compost,dinov2_small_fine_compost_s0,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),4.295109141527059e-08,2.5356474964155495e-07,0.9999997763560381
+dino_compost,dinov2_small_fine_compost_s0,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),4.622867601750125e-06,0.004803816725365284,0.9951915741226259
+dino_compost,dinov2_small_fine_compost_s0,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9297318777638601,1.2318136271005642e-06,0.07026687292595435
+dino_compost,dinov2_small_fine_compost_s0,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Paper,0.9194598384201527,0.013753862818703055,0.06678629232919775
+dino_compost,dinov2_small_fine_compost_s0,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),9.760165709948865e-05,9.638227008723632e-07,0.99990143158109
+dino_compost,dinov2_small_fine_compost_s0,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0012306578186431494,1.4566284001205076e-07,0.998769269458356
+dino_compost,dinov2_small_fine_compost_s0,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.450970392327235e-09,6.820779407945565e-08,1.0000000000860243
+dino_compost,dinov2_small_fine_compost_s0,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0025188378494931385,0.21302382793510333,0.7844571842543113
+dino_compost,dinov2_small_fine_compost_s0,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9999179016645456,4.7112360981316215e-06,7.740355084706607e-05
+dino_compost,dinov2_small_fine_compost_s0,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.1331512425724668,0.00996525026857853,0.8568834711812343
+dino_compost,dinov2_small_fine_compost_s0,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.001879489042039495,0.00017190949074574746,0.9979486248412286
+dino_compost,dinov2_small_fine_compost_s0,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.766276593960356,3.168045577695011e-05,0.23369169455736483
+dino_compost,dinov2_small_fine_compost_s0,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),5.303875591500251e-08,3.039578054534533e-11,1.0000000004020446
+dino_compost,dinov2_small_fine_compost_s0,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0011409766608849736,4.400150022121352e-09,0.9988589637387122
+dino_compost,dinov2_small_fine_compost_s0,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0008535727333196519,0.01629619672894478,0.9828501409074306
+dino_compost,dinov2_small_fine_compost_s0,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9990150846468947,0.0004394766430593222,0.0005452672231882616
+dino_compost,dinov2_small_fine_compost_s0,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.06252874039684286,1.0910739600689112e-07,0.9374711993962634
+dino_compost,dinov2_small_fine_compost_s0,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00032720127246166353,3.803451868733543e-08,0.9996728283591723
+dino_compost,dinov2_small_fine_compost_s1,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.2257312452899214,0.7712718769907951,0.0029968908820592333
+dino_compost,dinov2_small_fine_compost_s1,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.000617389571436533,0.9677015446359292,0.031681154089014285
+dino_compost,dinov2_small_fine_compost_s1,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.2585867975463003,0.09877087397035211,0.6426423697266728
+dino_compost,dinov2_small_fine_compost_s1,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,4.2325618231808804e-05,0.9993006629811134,0.0006570465584445628
+dino_compost,dinov2_small_fine_compost_s1,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.3265340363817586,0.5024959072470665,0.17096993744780775
+dino_compost,dinov2_small_fine_compost_s1,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,landfill,Glass,0.0007756766635225176,0.07215410565186176,0.9270701532926466
+dino_compost,dinov2_small_fine_compost_s1,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,5.608257335043554e-05,0.9998903376799717,5.357791974347492e-05
+dino_compost,dinov2_small_fine_compost_s1,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.04594521671242546,0.4788239956833422,0.47523073079355527
+dino_compost,dinov2_small_fine_compost_s1,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.001109046363023225,0.9955147065920755,0.003376330344053713
+dino_compost,dinov2_small_fine_compost_s1,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.8287748383577522,0.003804923604548094,0.1674203168165036
+dino_compost,dinov2_small_fine_compost_s1,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.002289361395554579,0.9803204350173473,0.017390222870744765
+dino_compost,dinov2_small_fine_compost_s1,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,landfill,Textile Trash,0.0035395186278037727,0.23977349884808064,0.75668697970832
+dino_compost,dinov2_small_fine_compost_s1,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.012039065385351932,0.9858507801545784,0.002110177036229288
+dino_compost,dinov2_small_fine_compost_s1,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.01697243758434297,0.9734370440419298,0.009590489090442134
+dino_compost,dinov2_small_fine_compost_s1,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0016169198123989759,0.9916044174460694,0.006778622445381188
+dino_compost,dinov2_small_fine_compost_s1,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.10572611663337739,0.8428432419896126,0.051430609675435335
+dino_compost,dinov2_small_fine_compost_s1,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,4.949873201098853e-06,0.9999588809441775,3.614851486588577e-05
+dino_compost,dinov2_small_fine_compost_s1,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.016929147695691427,0.9744884520769119,0.0085824535744905
+dino_compost,dinov2_small_fine_compost_s1,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8871056467041285,1.1509808359733142e-06,0.112893180969877
+dino_compost,dinov2_small_fine_compost_s1,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9988411254612402,2.954631561635779e-07,0.0011586076103746734
+dino_compost,dinov2_small_fine_compost_s1,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9997990425915599,6.37160595673425e-08,0.00020086002086582878
+dino_compost,dinov2_small_fine_compost_s1,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9998491332317808,4.3570341837911863e-08,0.00015084249752177203
+dino_compost,dinov2_small_fine_compost_s1,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.06128549948334694,2.904215179455605e-07,0.938714187941514
+dino_compost,dinov2_small_fine_compost_s1,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Plastic (film),0.3844110300633474,0.00017956720421352657,0.6154094999073578
+dino_compost,dinov2_small_fine_compost_s1,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9810147269558911,0.001687564497387939,0.017297604371307784
+dino_compost,dinov2_small_fine_compost_s1,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7791581228084397,0.0006348577840071812,0.22020705329850898
+dino_compost,dinov2_small_fine_compost_s1,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999985304817798,1.4474641574224734e-07,1.3001424168379572e-06
+dino_compost,dinov2_small_fine_compost_s1,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9783118684495093,9.965083352270199e-06,0.021678264928027602
+dino_compost,dinov2_small_fine_compost_s1,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999912321398376,8.057100053804334e-08,8.696087839040606e-06
+dino_compost,dinov2_small_fine_compost_s1,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9962355639506768,1.8436701907376118e-06,0.0037627893636908993
+dino_compost,dinov2_small_fine_compost_s1,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.10216537339874776,2.2770937334826158e-05,0.8978118486629967
+dino_compost,dinov2_small_fine_compost_s1,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.011330594395985827,0.00025647857364674564,0.988412852687361
+dino_compost,dinov2_small_fine_compost_s1,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.7369445749209262,1.4445208762481343e-05,0.26304101098139654
+dino_compost,dinov2_small_fine_compost_s1,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,recycling,Plastic (rigid),0.586489865090698,0.0009707805656944402,0.41253927439902327
+dino_compost,dinov2_small_fine_compost_s1,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),3.1511928333394224e-05,6.214081622601952e-06,0.9999622956281939
+dino_compost,dinov2_small_fine_compost_s1,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),7.661634146671759e-06,1.143072544396162e-07,0.9999922824751304
+dino_compost,dinov2_small_fine_compost_s1,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),7.447698854579077e-06,0.00010740614015958272,0.999885205783698
+dino_compost,dinov2_small_fine_compost_s1,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00024077144640255455,0.02740000124324915,0.9723593011442543
+dino_compost,dinov2_small_fine_compost_s1,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.938276357099312,2.329404466649976e-06,0.06172120526961322
+dino_compost,dinov2_small_fine_compost_s1,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Metal,0.9741977953817695,0.00020265686634957092,0.02559959900099784
+dino_compost,dinov2_small_fine_compost_s1,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.005676617053495647,1.6489808634112535e-06,0.9943217360465617
+dino_compost,dinov2_small_fine_compost_s1,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00010941739683056895,1.2556775175198709e-06,0.9998892844456233
+dino_compost,dinov2_small_fine_compost_s1,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.0490031865966207e-05,3.987461241194978e-06,0.9999754927953397
+dino_compost,dinov2_small_fine_compost_s1,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.001864752070105169,0.09415556454769103,0.9039797025200098
+dino_compost,dinov2_small_fine_compost_s1,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9998195999614836,8.964892639795607e-05,9.080513521553257e-05
+dino_compost,dinov2_small_fine_compost_s1,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.029721590066401404,0.023842663504183292,0.946435772057157
+dino_compost,dinov2_small_fine_compost_s1,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.08505877814604901,0.00286672922084108,0.9120745262771379
+dino_compost,dinov2_small_fine_compost_s1,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.41296116655576043,0.00023427233122674807,0.5868045934475958
+dino_compost,dinov2_small_fine_compost_s1,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),6.448130411840225e-06,3.0841983908198173e-09,0.9999935766232372
+dino_compost,dinov2_small_fine_compost_s1,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.08215326968684167,3.9069202095731725e-08,0.9178467187957722
+dino_compost,dinov2_small_fine_compost_s1,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00956688800943084,0.1480078175663948,0.8424253246812441
+dino_compost,dinov2_small_fine_compost_s1,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.92691907025511,0.008805634357941017,0.0642752227577148
+dino_compost,dinov2_small_fine_compost_s1,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.03169593260815873,3.2065212707266255e-07,0.9683038322181119
+dino_compost,dinov2_small_fine_compost_s1,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.00013065765829622933,2.661089486544199e-07,0.999869056170847
+dino_compost,dinov2_small_fine_compost_s2,HPI012,images/HPI012.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.115245290186067,0.8833780270069838,0.0013766813360689412
+dino_compost,dinov2_small_fine_compost_s2,HPI099,images/HPI099.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,4.320789347711518e-05,0.9996135953260818,0.0003431869037102686
+dino_compost,dinov2_small_fine_compost_s2,HPI068,images/HPI068.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.04106655100973455,0.5484776103912736,0.410455854551401
+dino_compost,dinov2_small_fine_compost_s2,HPI091,images/HPI091.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,7.916042203870433e-05,0.9999074190882311,1.3499729220711743e-05
+dino_compost,dinov2_small_fine_compost_s2,HPI055,images/HPI055.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.017933822510457276,0.9787013693712652,0.0033647743639662053
+dino_compost,dinov2_small_fine_compost_s2,HPI031,images/HPI031.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0016793558725796132,0.9179487897781655,0.08037183635298106
+dino_compost,dinov2_small_fine_compost_s2,HPI043,images/HPI043.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,1.049932063932257e-05,0.999988110284221,1.3673724268414844e-06
+dino_compost,dinov2_small_fine_compost_s2,HPI097,images/HPI097.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.03889730606216624,0.9594205659232102,0.0016820689172618586
+dino_compost,dinov2_small_fine_compost_s2,HPI090,images/HPI090.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0032289997522738645,0.9965147664697724,0.00025616606455969304
+dino_compost,dinov2_small_fine_compost_s2,HPI023,images/HPI023.jpg,HPI plate leftovers,Food Organics,compost,recycling,Cardboard,0.8172557335953172,0.16133171603814844,0.021412481380366444
+dino_compost,dinov2_small_fine_compost_s2,HPI087,images/HPI087.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.011328882208061941,0.9880905478239583,0.0005805212931591086
+dino_compost,dinov2_small_fine_compost_s2,HPI098,images/HPI098.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.007386940044654011,0.983024493791163,0.009588635724412597
+dino_compost,dinov2_small_fine_compost_s2,HPI083,images/HPI083.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.06483008788253208,0.9350808020144541,8.904629066819325e-05
+dino_compost,dinov2_small_fine_compost_s2,HPI038,images/HPI038.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0005017465066921023,0.9993762362537382,0.00012208095883181613
+dino_compost,dinov2_small_fine_compost_s2,HPI051,images/HPI051.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.0002825478962354827,0.9996907056847704,2.66656819576383e-05
+dino_compost,dinov2_small_fine_compost_s2,HPI008,images/HPI008.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.02074664830661277,0.9755465819034725,0.0037067318140096006
+dino_compost,dinov2_small_fine_compost_s2,HPI096,images/HPI096.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,1.278747119970447e-05,0.9999787194510645,8.508955382957595e-06
+dino_compost,dinov2_small_fine_compost_s2,HPI014,images/HPI014.jpg,HPI plate leftovers,Food Organics,compost,compost,Food Organics,0.04766787648986792,0.94966671615839,0.0026653448462639062
+dino_compost,dinov2_small_fine_compost_s2,NF0027,images/NF0027.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8091440669450094,9.234415301762056e-05,0.19076365504258774
+dino_compost,dinov2_small_fine_compost_s2,NF0060,images/NF0060.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9956825545959589,9.491607428913085e-07,0.004316499833203091
+dino_compost,dinov2_small_fine_compost_s2,NF0782,images/NF0782.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999579649153154,4.455833768624018e-08,4.2039299403883286e-05
+dino_compost,dinov2_small_fine_compost_s2,NF0830,images/NF0830.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9993371349464708,1.8693814491689553e-07,0.0006625631614637986
+dino_compost,dinov2_small_fine_compost_s2,NF0875,images/NF0875.jpg,TACO new samples,Plastic (rigid),recycling,landfill,Glass,0.0074545684838085435,4.103890489659534e-07,0.9925450152732083
+dino_compost,dinov2_small_fine_compost_s2,NF1025,images/NF1025.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.6566639033662796,0.00011433370673330501,0.34322178199545483
+dino_compost,dinov2_small_fine_compost_s2,NF1106,images/NF1106.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9998402212636393,3.2230240840647184e-05,0.00012766759133153727
+dino_compost,dinov2_small_fine_compost_s2,NF1132,images/NF1132.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.960016870958043,5.5750000171883585e-06,0.039977477510774406
+dino_compost,dinov2_small_fine_compost_s2,NF1143,images/NF1143.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999985107357573,2.832999328461483e-07,1.2750598379351885e-06
+dino_compost,dinov2_small_fine_compost_s2,NF1188,images/NF1188.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9928386619205618,9.142414398866094e-07,0.0071604702229021155
+dino_compost,dinov2_small_fine_compost_s2,NF1251,images/NF1251.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999997169346497,2.3065833243407496e-08,3.992176969406582e-07
+dino_compost,dinov2_small_fine_compost_s2,NF1348,images/NF1348.jpg,TACO new samples,Plastic (rigid),recycling,recycling,Plastic (rigid),0.99988960671336,2.429400538517257e-06,0.0001079727642547823
+dino_compost,dinov2_small_fine_compost_s2,NF0018,images/NF0018.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.09692830473795766,0.00046356690199900186,0.9026082044616146
+dino_compost,dinov2_small_fine_compost_s2,NF0752,images/NF0752.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.004317990355048096,0.002967165200971067,0.992714771113242
+dino_compost,dinov2_small_fine_compost_s2,NF1033,images/NF1033.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.40122509174398147,8.603243543348071e-06,0.5987663490086561
+dino_compost,dinov2_small_fine_compost_s2,NF1401,images/NF1401.jpg,TACO new samples,Metal,recycling,landfill,Plastic (film),0.25179214108356973,0.0031259580282494426,0.7450818413708475
+dino_compost,dinov2_small_fine_compost_s2,NF0745,images/NF0745.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),7.276474871864558e-06,1.4041736335457244e-05,0.9999787235043982
+dino_compost,dinov2_small_fine_compost_s2,NF0997,images/NF0997.jpg,TACO new samples,Cardboard,recycling,landfill,Plastic (film),6.416018982235983e-05,6.6207356042014e-08,0.9999358753632637
+dino_compost,dinov2_small_fine_compost_s2,NF0091,images/NF0091.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),4.5755920847767584e-05,4.104503477719845e-05,0.9999131099254885
+dino_compost,dinov2_small_fine_compost_s2,NF0734,images/NF0734.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0009786058261056496,0.005651518977323633,0.9933698227055541
+dino_compost,dinov2_small_fine_compost_s2,NF0747,images/NF0747.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9817456687205777,3.668804716028262e-06,0.018250601273887918
+dino_compost,dinov2_small_fine_compost_s2,NF1073,images/NF1073.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9553542509675026,0.0009075837442651391,0.04373829095129622
+dino_compost,dinov2_small_fine_compost_s2,NF0736,images/NF0736.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.014962788456614362,5.187880720569638e-07,0.9850368124362561
+dino_compost,dinov2_small_fine_compost_s2,NF0762,images/NF0762.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0005943010599036569,4.045078128456225e-06,0.9994017635500131
+dino_compost,dinov2_small_fine_compost_s2,NF0768,images/NF0768.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),5.946206313556246e-06,5.467657592816977e-05,0.9999394042203313
+dino_compost,dinov2_small_fine_compost_s2,NF1023,images/NF1023.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.03456785198068246,0.144408154359553,0.8210240086038514
+dino_compost,dinov2_small_fine_compost_s2,NF0838,images/NF0838.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.9999646708952525,1.995212944194691e-06,3.3388468839046226e-05
+dino_compost,dinov2_small_fine_compost_s2,NF1287,images/NF1287.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.03406772189919138,0.01180911436676979,0.954123240255285
+dino_compost,dinov2_small_fine_compost_s2,NF1071,images/NF1071.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.3100285215768963,0.03653914853930473,0.6534323613159359
+dino_compost,dinov2_small_fine_compost_s2,NF1424,images/NF1424.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.35826466263097245,0.0003183491376148595,0.6414170622642814
+dino_compost,dinov2_small_fine_compost_s2,NF0814,images/NF0814.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),2.405813559391845e-05,2.482785453963854e-08,0.9999759775528628
+dino_compost,dinov2_small_fine_compost_s2,NF0864,images/NF0864.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.034300521829209174,2.0757259022730068e-08,0.9656994916613257
+dino_compost,dinov2_small_fine_compost_s2,NF0867,images/NF0867.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0016895367371034808,0.2161359041929245,0.7821746128318523
+dino_compost,dinov2_small_fine_compost_s2,NF1178,images/NF1178.jpg,TACO new samples,Plastic (film),landfill,recycling,Plastic (rigid),0.7088139974378009,0.10911698965355754,0.18206903823465836
+dino_compost,dinov2_small_fine_compost_s2,NF0107,images/NF0107.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.02774252170456748,0.00012737628026116,0.9721299138679598
+dino_compost,dinov2_small_fine_compost_s2,NF1355,images/NF1355.jpg,TACO new samples,Plastic (film),landfill,landfill,Plastic (film),0.0016937174958417955,7.106354793506853e-07,0.9983056283170857

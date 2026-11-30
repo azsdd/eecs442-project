@@ -1,0 +1,811 @@
+model,checkpoint,id,file,source,item_type,bin,pred,pred_item,p_recycling,p_compost,p_landfill
+dino_items,dinov2_small_fine_probe_s0,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,compost,Food Organics,1.4145765049988768e-05,0.9950611425592797,0.004924770139957957
+dino_items,dinov2_small_fine_probe_s0,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Food Organics,3.0818819231337446e-07,0.9999280183110386,7.167803732643918e-05
+dino_items,dinov2_small_fine_probe_s0,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,1.6848826163689407e-07,0.9999885967831688,1.1269652887696546e-05
+dino_items,dinov2_small_fine_probe_s0,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.00015180594627811628,0.9966138303279877,0.0032343054988359654
+dino_items,dinov2_small_fine_probe_s0,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Food Organics,4.504297049234829e-08,0.9887480456382036,0.011251929833933527
+dino_items,dinov2_small_fine_probe_s0,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.7294121197455752,0.26252175771566044,0.00806619820650667
+dino_items,dinov2_small_fine_probe_s0,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9444756572484039,3.998683564532257e-05,0.05548440233360452
+dino_items,dinov2_small_fine_probe_s0,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.06598749209706511,0.8045012265665719,0.1295112769159914
+dino_items,dinov2_small_fine_probe_s0,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.00018477796083971043,0.9977553687075957,0.0020598917209763146
+dino_items,dinov2_small_fine_probe_s0,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.03680753616313126,0.9442506642131789,0.01894172473586564
+dino_items,dinov2_small_fine_probe_s0,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.003569071041169991,0.9719956551562063,0.024435307845124044
+dino_items,dinov2_small_fine_probe_s0,FL001,images/FL001.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.878450502816122,0.11018704330535911,0.011362429180508116
+dino_items,dinov2_small_fine_probe_s0,FL002,images/FL002.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.3835041719385117,0.6152048576986999,0.0012909415575279581
+dino_items,dinov2_small_fine_probe_s0,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.003789757574253372,0.9735352558365094,0.02267503639536983
+dino_items,dinov2_small_fine_probe_s0,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00022468639349426667,0.9995955319183736,0.0001796923108656756
+dino_items,dinov2_small_fine_probe_s0,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Vegetation,2.3204433432510996e-05,0.9884741390123963,0.011502692553222005
+dino_items,dinov2_small_fine_probe_s0,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.31336696374341955,0.6837020102235556,0.0029310341759867242
+dino_items,dinov2_small_fine_probe_s0,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00033816946450881957,0.9996541739328909,7.665491835950888e-06
+dino_items,dinov2_small_fine_probe_s0,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,4.044151272936808e-06,0.9999914169331874,4.581343405113403e-06
+dino_items,dinov2_small_fine_probe_s0,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0004910332556846697,0.9994903802890744,1.8585726967668137e-05
+dino_items,dinov2_small_fine_probe_s0,FL016,images/FL016.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.997601166673121,0.0003426406328799203,0.0020560165630395533
+dino_items,dinov2_small_fine_probe_s0,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9999798290272768,1.848573982954349e-05,1.6157879650639155e-06
+dino_items,dinov2_small_fine_probe_s0,FL022,images/FL022.jpg,FLIC,Food Organics,compost,recycling,Plastic (rigid),0.9805714832618833,0.017181185277877375,0.0022472882556030527
+dino_items,dinov2_small_fine_probe_s0,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0004568525647421495,0.9995190834203598,2.3992158594055013e-05
+dino_items,dinov2_small_fine_probe_s0,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0002153465554028955,0.9997318632231327,5.274359530016426e-05
+dino_items,dinov2_small_fine_probe_s0,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9998343183508496,0.00013738744905822386,2.822525054319014e-05
+dino_items,dinov2_small_fine_probe_s0,FL033,images/FL033.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9520831813479163,0.04774202319094911,0.00017470170394062734
+dino_items,dinov2_small_fine_probe_s0,FL034,images/FL034.jpg,FLIC,Food Organics,compost,landfill,Textile Trash,0.09305166185367852,0.10563120881306531,0.8013170742051443
+dino_items,dinov2_small_fine_probe_s0,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00035027406011067796,0.9994305158938914,0.00021923807841517373
+dino_items,dinov2_small_fine_probe_s0,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,compost,Food Organics,0.006371902370347016,0.9928966955527443,0.0007313572023122106
+dino_items,dinov2_small_fine_probe_s0,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,landfill,Plastic (film),0.2160601820773207,4.3291187168392753e-07,0.7839393230096654
+dino_items,dinov2_small_fine_probe_s0,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9875590507716225,4.870920058408501e-07,0.012440487579510773
+dino_items,dinov2_small_fine_probe_s0,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.8123515568775588,4.185030661574274e-06,0.18764424772698993
+dino_items,dinov2_small_fine_probe_s0,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,landfill,Miscellaneous Trash,0.32321513346009567,0.00020543111986626172,0.6765794018283486
+dino_items,dinov2_small_fine_probe_s0,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Paper,0.9603134683159276,1.860924502689043e-08,0.039686493878863555
+dino_items,dinov2_small_fine_probe_s0,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.3409786625897482,2.017799199949266e-08,0.6590213129935887
+dino_items,dinov2_small_fine_probe_s0,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.6964384205202805,6.683131203999437e-08,0.3035615478984255
+dino_items,dinov2_small_fine_probe_s0,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.048074740756820944,6.011586228815702e-10,0.951925242414223
+dino_items,dinov2_small_fine_probe_s0,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.036240413466611165,2.931315390072853e-11,0.9637595809062721
+dino_items,dinov2_small_fine_probe_s0,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9830601991349773,5.346649425280736e-11,0.016939793934996727
+dino_items,dinov2_small_fine_probe_s0,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9982478848704623,8.526549572961811e-06,0.0017435352955281758
+dino_items,dinov2_small_fine_probe_s0,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.3179801222334425,2.596244345811488e-10,0.6820197824006975
+dino_items,dinov2_small_fine_probe_s0,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Miscellaneous Trash,0.001183359594027933,3.215409219436971e-08,0.9988166655566602
+dino_items,dinov2_small_fine_probe_s0,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.25039826186184655,2.6119173224259384e-07,0.749601514886308
+dino_items,dinov2_small_fine_probe_s0,TC0000,images/TC0000.jpg,TACO,Glass,landfill,landfill,Glass,0.4468352926278385,4.223395606572922e-06,0.5531605399895341
+dino_items,dinov2_small_fine_probe_s0,TC0026,images/TC0026.jpg,TACO,Glass,landfill,landfill,Glass,0.3194574411318172,1.2045434459651005e-05,0.6805305231044905
+dino_items,dinov2_small_fine_probe_s0,TC0040,images/TC0040.jpg,TACO,Glass,landfill,compost,Vegetation,0.4362826435826719,0.476513234549202,0.08720421118778177
+dino_items,dinov2_small_fine_probe_s0,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.34578901883105573,1.104633872220373e-09,0.6542110349250907
+dino_items,dinov2_small_fine_probe_s0,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.7617150595358453,6.72952626246115e-06,0.23827817901909043
+dino_items,dinov2_small_fine_probe_s0,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.04726062319468838,0.3342770505696535,0.618462317448575
+dino_items,dinov2_small_fine_probe_s0,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,compost,Food Organics,0.16518205863552282,0.8079588531254558,0.026859108707867563
+dino_items,dinov2_small_fine_probe_s0,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.8169315143022686,0.0009765572613105178,0.18209193795337342
+dino_items,dinov2_small_fine_probe_s0,TC0793,images/TC0793.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.9199317700658867,1.871968713373917e-08,0.08006812749647008
+dino_items,dinov2_small_fine_probe_s0,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.19063935824559763,4.228203939748987e-09,0.8093606527027077
+dino_items,dinov2_small_fine_probe_s0,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.9967897581883278,5.822494049401161e-11,0.0032103252159482454
+dino_items,dinov2_small_fine_probe_s0,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.9990718388596633,0.0008276251060621576,0.0001004671948710012
+dino_items,dinov2_small_fine_probe_s0,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,compost,Vegetation,0.001400820427591043,0.9964267462491989,0.002172452388322199
+dino_items,dinov2_small_fine_probe_s0,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.22224072452624455,0.16838600247865543,0.6093733586144481
+dino_items,dinov2_small_fine_probe_s0,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.9763422646505777,0.02276427106767187,0.0008933726471411774
+dino_items,dinov2_small_fine_probe_s0,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.9643012948399701,0.004981674102964462,0.03071695938706398
+dino_items,dinov2_small_fine_probe_s0,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.9999982478337079,9.723027716290744e-09,1.7325024286307666e-06
+dino_items,dinov2_small_fine_probe_s0,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.0000000168407175,1.053677408996076e-13,1.0283556490958711e-10
+dino_items,dinov2_small_fine_probe_s0,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999152217238816,3.4292111309851964e-09,8.482258830868825e-05
+dino_items,dinov2_small_fine_probe_s0,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9995283512631659,2.4012597617181775e-06,0.00046928765527998184
+dino_items,dinov2_small_fine_probe_s0,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.5192787686376619,2.6635960202877826e-09,0.48072121299079107
+dino_items,dinov2_small_fine_probe_s0,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.03612731030807481,9.284385745454704e-09,0.9638726100357387
+dino_items,dinov2_small_fine_probe_s0,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9821960704902917,1.2922451953986669e-11,0.01780393927206962
+dino_items,dinov2_small_fine_probe_s0,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9935141088062664,5.921619211646245e-08,0.006485959611351788
+dino_items,dinov2_small_fine_probe_s0,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9725272903451696,3.6203422126845908e-06,0.027469118622434507
+dino_items,dinov2_small_fine_probe_s0,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999775885503368,1.9754400303051423e-09,2.2411373026338943e-05
+dino_items,dinov2_small_fine_probe_s0,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9190260343166301,7.934670429676771e-05,0.08089457970811509
+dino_items,dinov2_small_fine_probe_s0,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9998680410967609,7.63619962401707e-09,0.00013196099728052246
+dino_items,dinov2_small_fine_probe_s0,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,landfill,Miscellaneous Trash,0.3791827455534076,0.00021376369841163978,0.6206034711628945
+dino_items,dinov2_small_fine_probe_s0,TC0009,images/TC0009.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9843106100352088,9.108745508967786e-07,0.015688569162020216
+dino_items,dinov2_small_fine_probe_s0,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,0.9999999092184915,9.507265634478568e-12,1.456976320424186e-07
+dino_items,dinov2_small_fine_probe_s0,TC0032,images/TC0032.jpg,TACO,Metal,recycling,compost,Vegetation,0.004661703328906697,0.9824654369149357,0.012872858641856055
+dino_items,dinov2_small_fine_probe_s0,TC0042,images/TC0042.jpg,TACO,Metal,recycling,compost,Vegetation,0.0013051218920736574,0.9941924471640959,0.004502449697611155
+dino_items,dinov2_small_fine_probe_s0,TC0055,images/TC0055.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9897397307649953,0.003100876205280656,0.00715932659113605
+dino_items,dinov2_small_fine_probe_s0,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999460695048327,6.120205883752838e-09,5.404623289928523e-05
+dino_items,dinov2_small_fine_probe_s0,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7951371054223273,0.0006177424370434892,0.20424515559170686
+dino_items,dinov2_small_fine_probe_s0,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8795214978908834,6.301818355342048e-11,0.12047847665078604
+dino_items,dinov2_small_fine_probe_s0,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,0.9999945545274898,9.802555685570202e-12,5.4286989610030385e-06
+dino_items,dinov2_small_fine_probe_s0,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999947354839333,4.237954501218333e-10,5.270157505954387e-06
+dino_items,dinov2_small_fine_probe_s0,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Metal,0.9461072222329676,0.02369566020934144,0.030197127780411392
+dino_items,dinov2_small_fine_probe_s0,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8636856800951591,0.007139985042158514,0.12917421758174896
+dino_items,dinov2_small_fine_probe_s0,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,landfill,Plastic (film),0.09673850653926763,6.349667458493968e-09,0.9032615621725597
+dino_items,dinov2_small_fine_probe_s0,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9938335788413308,8.668145596857357e-07,0.006165535221953178
+dino_items,dinov2_small_fine_probe_s0,TC1308,images/TC1308.jpg,TACO,Metal,recycling,recycling,Metal,0.9941247228802297,0.0011210314405616373,0.004754259456831278
+dino_items,dinov2_small_fine_probe_s0,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9779940815445798,0.007361526993008738,0.014644433271314483
+dino_items,dinov2_small_fine_probe_s0,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.736015197559027,6.625958331341053e-06,0.26397826782249467
+dino_items,dinov2_small_fine_probe_s1,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.05846687149914942,0.7964382693171501,0.14509484019572483
+dino_items,dinov2_small_fine_probe_s1,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Food Organics,3.338605527565888e-05,0.9996851831674576,0.0002814868844507046
+dino_items,dinov2_small_fine_probe_s1,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,4.707211172239045e-08,0.9989068871218478,0.0010930614774027347
+dino_items,dinov2_small_fine_probe_s1,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.010725335552123072,0.9747195541858673,0.014555175487203087
+dino_items,dinov2_small_fine_probe_s1,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Food Organics,4.342023083303559e-07,0.9639647901058197,0.03603475993486427
+dino_items,dinov2_small_fine_probe_s1,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9989333935855385,0.0009225765174580847,0.00014421040077650105
+dino_items,dinov2_small_fine_probe_s1,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9999906448073261,1.3982961899472457e-08,9.28827474577787e-06
+dino_items,dinov2_small_fine_probe_s1,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,landfill,Food Organics,0.045524372882937314,0.44493637591949664,0.5095392855582759
+dino_items,dinov2_small_fine_probe_s1,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.00043297423707144844,0.9993092075664283,0.0002577870132073612
+dino_items,dinov2_small_fine_probe_s1,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.1605664864997749,0.8381579525924892,0.0012754583267877706
+dino_items,dinov2_small_fine_probe_s1,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.01645991861892071,0.3382549014640972,0.6452851502108388
+dino_items,dinov2_small_fine_probe_s1,FL001,images/FL001.jpg,FLIC,Food Organics,compost,recycling,Plastic (rigid),0.7309511026323889,0.2682890361829777,0.000759781261876924
+dino_items,dinov2_small_fine_probe_s1,FL002,images/FL002.jpg,FLIC,Food Organics,compost,recycling,Plastic (rigid),0.6527905248490242,0.3406961327418685,0.006513368108244322
+dino_items,dinov2_small_fine_probe_s1,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0006173188567704102,0.9971875692520484,0.0021951592639766204
+dino_items,dinov2_small_fine_probe_s1,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0001527689836207033,0.9997937141693831,5.35114506874379e-05
+dino_items,dinov2_small_fine_probe_s1,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Vegetation,1.0218759825875168e-05,0.9934377241879702,0.006552055448992178
+dino_items,dinov2_small_fine_probe_s1,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.08518836066409108,0.9141152204736187,0.0006964648619529612
+dino_items,dinov2_small_fine_probe_s1,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,6.489577251689305e-05,0.9994334579066786,0.0005016710918042122
+dino_items,dinov2_small_fine_probe_s1,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.5014007887583234e-08,0.9999996424053017,3.90930963947711e-07
+dino_items,dinov2_small_fine_probe_s1,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0005642400544445536,0.9994100334369191,2.57571467621176e-05
+dino_items,dinov2_small_fine_probe_s1,FL016,images/FL016.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.8350823358705384,0.007238443940877914,0.15767920644361766
+dino_items,dinov2_small_fine_probe_s1,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9999328562166561,1.806289031947017e-05,4.9008436602285266e-05
+dino_items,dinov2_small_fine_probe_s1,FL022,images/FL022.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.4123750472936081,0.5786098008975387,0.009015213290695101
+dino_items,dinov2_small_fine_probe_s1,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.006018622663271245,0.9929548117745526,0.0010265614272384482
+dino_items,dinov2_small_fine_probe_s1,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0003177575401185351,0.9996623448096216,1.989867382690136e-05
+dino_items,dinov2_small_fine_probe_s1,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9941436905646697,0.00044619957043323666,0.00541011052829532
+dino_items,dinov2_small_fine_probe_s1,FL033,images/FL033.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9921432938062935,0.006958444602787495,0.0008982368317447254
+dino_items,dinov2_small_fine_probe_s1,FL034,images/FL034.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.8540059735428258,0.1068550461459381,0.03913907245896553
+dino_items,dinov2_small_fine_probe_s1,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0016139708673108544,0.9951848497248648,0.003201187102831682
+dino_items,dinov2_small_fine_probe_s1,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,compost,Food Organics,0.01241281131351002,0.982713701914463,0.004873487268923782
+dino_items,dinov2_small_fine_probe_s1,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.8639333814160466,5.675139306049459e-06,0.1360609266288666
+dino_items,dinov2_small_fine_probe_s1,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9993154833894096,9.923825317059709e-09,0.0006845748591359779
+dino_items,dinov2_small_fine_probe_s1,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9983139119502766,2.6095300853512526e-07,0.0016859680282459387
+dino_items,dinov2_small_fine_probe_s1,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,landfill,Plastic (film),0.3361233606295002,1.4777893440509615e-05,0.663861921406351
+dino_items,dinov2_small_fine_probe_s1,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Paper,0.9965380671624189,2.896831002852096e-08,0.0034619050811035557
+dino_items,dinov2_small_fine_probe_s1,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.7455593422937454,8.415512398052272e-09,0.25444064017057855
+dino_items,dinov2_small_fine_probe_s1,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9041675910498981,9.11046516005598e-11,0.09583244356326759
+dino_items,dinov2_small_fine_probe_s1,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9964048352701695,6.467063169701692e-11,0.0035952124230451687
+dino_items,dinov2_small_fine_probe_s1,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.994365415147811,6.4629743783573435e-12,0.0056346102893471235
+dino_items,dinov2_small_fine_probe_s1,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9999975592212919,4.644042244403117e-13,2.5333265320538756e-06
+dino_items,dinov2_small_fine_probe_s1,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9958456603905361,1.8331672978861777e-08,0.004154328010483545
+dino_items,dinov2_small_fine_probe_s1,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9068802999250005,5.532124712210977e-12,0.0931197092864881
+dino_items,dinov2_small_fine_probe_s1,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Textile Trash,0.0001585685109972701,1.2597902027122743e-09,0.9998414585206774
+dino_items,dinov2_small_fine_probe_s1,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9887889017463749,4.6411761100983995e-09,0.011211084055503306
+dino_items,dinov2_small_fine_probe_s1,TC0000,images/TC0000.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.8647108059284392,8.663953330323437e-07,0.13528846077664491
+dino_items,dinov2_small_fine_probe_s1,TC0026,images/TC0026.jpg,TACO,Glass,landfill,landfill,Glass,0.0932301333241412,1.017955480620003e-05,0.9067596943568725
+dino_items,dinov2_small_fine_probe_s1,TC0040,images/TC0040.jpg,TACO,Glass,landfill,compost,Vegetation,0.022368354198988527,0.9069222885882482,0.07070933629620413
+dino_items,dinov2_small_fine_probe_s1,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.9875369508990843,2.3212464936306354e-10,0.012463046653108156
+dino_items,dinov2_small_fine_probe_s1,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.990567698110226,3.3727100117175723e-06,0.00942895216121542
+dino_items,dinov2_small_fine_probe_s1,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,compost,Vegetation,0.2975591414998462,0.4665530596394092,0.23588773199571733
+dino_items,dinov2_small_fine_probe_s1,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,compost,Paper,0.4267582018196663,0.43267056345939636,0.14057123329257593
+dino_items,dinov2_small_fine_probe_s1,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.782786963696708,8.530613831680967e-05,0.21712781054702646
+dino_items,dinov2_small_fine_probe_s1,TC0793,images/TC0793.jpg,TACO,Glass,landfill,landfill,Glass,0.11058967127064534,1.0387400495304178e-08,0.8894103189767453
+dino_items,dinov2_small_fine_probe_s1,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.6386396910515941,6.344867617413819e-10,0.3613602470486512
+dino_items,dinov2_small_fine_probe_s1,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.9999418083782814,9.308991132193217e-12,5.823941260395607e-05
+dino_items,dinov2_small_fine_probe_s1,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.8784184041141998,0.019702498349943198,0.10187915052074459
+dino_items,dinov2_small_fine_probe_s1,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,compost,Vegetation,5.6714271422751705e-06,0.9999852955115784,9.02574188876154e-06
+dino_items,dinov2_small_fine_probe_s1,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,compost,Vegetation,0.07392750747726495,0.6979838320985436,0.22808862440797384
+dino_items,dinov2_small_fine_probe_s1,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.8265192385760329,0.17253147721555706,0.0009492583848640379
+dino_items,dinov2_small_fine_probe_s1,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.01336949280812405,0.007561689993963228,0.9790688028442673
+dino_items,dinov2_small_fine_probe_s1,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.9999454695235146,7.061936427125992e-08,5.4425963663895516e-05
+dino_items,dinov2_small_fine_probe_s1,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.000000002180064,2.8672476426262065e-14,1.1174945701870193e-10
+dino_items,dinov2_small_fine_probe_s1,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9998563952362112,1.170071482466204e-10,0.00014353707134058806
+dino_items,dinov2_small_fine_probe_s1,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9997429746431408,3.9631802400963423e-07,0.0002566498843776799
+dino_items,dinov2_small_fine_probe_s1,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.6301564321597652,7.754274517412715e-13,0.36984362244197777
+dino_items,dinov2_small_fine_probe_s1,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.0013148561226969946,1.6886700653258313e-10,0.9986852106828576
+dino_items,dinov2_small_fine_probe_s1,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.26867721213403706,7.729864112075019e-14,0.7313228282939207
+dino_items,dinov2_small_fine_probe_s1,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.997121292687325,4.679567957091568e-10,0.0028787590399537316
+dino_items,dinov2_small_fine_probe_s1,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9944813279435039,2.657894116464554e-07,0.005518471932077773
+dino_items,dinov2_small_fine_probe_s1,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999938851172772,2.3623537164402545e-11,6.209942287321617e-06
+dino_items,dinov2_small_fine_probe_s1,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9942179180761741,0.0007299255112371839,0.005052097645178222
+dino_items,dinov2_small_fine_probe_s1,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999984054352922,1.6346227973626504e-11,1.5702145978371135e-06
+dino_items,dinov2_small_fine_probe_s1,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,landfill,Plastic (film),0.3589068712317385,0.0076617787417490035,0.633431354403001
+dino_items,dinov2_small_fine_probe_s1,TC0009,images/TC0009.jpg,TACO,Metal,recycling,landfill,Glass,0.4684340811363654,4.000849503427162e-05,0.5315259102470264
+dino_items,dinov2_small_fine_probe_s1,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,0.9999265045196353,1.5822624514858635e-12,7.337701219289354e-05
+dino_items,dinov2_small_fine_probe_s1,TC0032,images/TC0032.jpg,TACO,Metal,recycling,compost,Vegetation,2.4677984226118e-05,0.9996166600467404,0.0003586613597992283
+dino_items,dinov2_small_fine_probe_s1,TC0042,images/TC0042.jpg,TACO,Metal,recycling,compost,Vegetation,6.632591669131216e-05,0.9999077336397022,2.594648257492338e-05
+dino_items,dinov2_small_fine_probe_s1,TC0055,images/TC0055.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.6023021723813144,0.19598574109113542,0.20171212552122597
+dino_items,dinov2_small_fine_probe_s1,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999998155182661,1.1426136859045942e-09,2.79142476466987e-07
+dino_items,dinov2_small_fine_probe_s1,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.973496557227918,2.898049569921568e-05,0.026474507029064398
+dino_items,dinov2_small_fine_probe_s1,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9213113648689322,2.203629748294411e-12,0.07868862665031309
+dino_items,dinov2_small_fine_probe_s1,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,0.9997941995628615,6.574901484802248e-13,0.0002058428373608405
+dino_items,dinov2_small_fine_probe_s1,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999998611594575,4.870106670371022e-10,7.598183437984574e-08
+dino_items,dinov2_small_fine_probe_s1,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Metal,0.9606639830744825,0.00010863974694075296,0.03922743463408551
+dino_items,dinov2_small_fine_probe_s1,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,landfill,Textile Trash,0.3394910324641387,0.0001412101773894392,0.6603677459061146
+dino_items,dinov2_small_fine_probe_s1,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,recycling,Cardboard,0.7867949104220315,6.288026523082468e-11,0.2132050874192224
+dino_items,dinov2_small_fine_probe_s1,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.999913823883428,2.8055400668608454e-07,8.588782185370292e-05
+dino_items,dinov2_small_fine_probe_s1,TC1308,images/TC1308.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9334919867833378,0.010589458892354742,0.05591856464772604
+dino_items,dinov2_small_fine_probe_s1,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.517682330628304,0.24635161319741883,0.23596603813348338
+dino_items,dinov2_small_fine_probe_s1,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9961698765500842,1.3414132560285452e-07,0.003829987184616357
+dino_items,dinov2_small_fine_probe_s2,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.01495140477163659,0.9645097386091948,0.020538875437068782
+dino_items,dinov2_small_fine_probe_s2,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.00021571368968686944,0.9995418787002563,0.0002423607370563019
+dino_items,dinov2_small_fine_probe_s2,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,1.977620212878506e-05,0.9961099317297339,0.0038702900660325668
+dino_items,dinov2_small_fine_probe_s2,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.0014187117648966074,0.9976856848224998,0.0008955965695349732
+dino_items,dinov2_small_fine_probe_s2,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Food Organics,1.2669444281243614e-05,0.9635625183582306,0.03642482248278611
+dino_items,dinov2_small_fine_probe_s2,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.995257083678041,0.00359307538172704,0.0011497392411001783
+dino_items,dinov2_small_fine_probe_s2,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9893320398405194,4.125448867853265e-05,0.010626687175772531
+dino_items,dinov2_small_fine_probe_s2,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.002931926956080133,0.8455073647201061,0.15156075544837222
+dino_items,dinov2_small_fine_probe_s2,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0006427314622357017,0.998715514577782,0.0006417989330511631
+dino_items,dinov2_small_fine_probe_s2,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.14969654399931187,0.8163045761507419,0.03399882282718636
+dino_items,dinov2_small_fine_probe_s2,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.023206784291858185,0.7544001638889313,0.22239313612226397
+dino_items,dinov2_small_fine_probe_s2,FL001,images/FL001.jpg,FLIC,Food Organics,compost,recycling,Food Organics,0.5701818649904453,0.42887250870353455,0.0009455567360419082
+dino_items,dinov2_small_fine_probe_s2,FL002,images/FL002.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.19785507419146597,0.7353111477132188,0.06683381378698527
+dino_items,dinov2_small_fine_probe_s2,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0001687069208982095,0.999181841755096,0.0006494436314028462
+dino_items,dinov2_small_fine_probe_s2,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.2937493129177033e-07,0.999999761583487,3.445949259273107e-08
+dino_items,dinov2_small_fine_probe_s2,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Vegetation,3.242166561889803e-07,0.9996886981834905,0.0003110282630138794
+dino_items,dinov2_small_fine_probe_s2,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.013372179322587385,0.9863776032653249,0.0002502184101160765
+dino_items,dinov2_small_fine_probe_s2,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.785282533612765e-06,0.9999783039163015,1.8952174194453164e-05
+dino_items,dinov2_small_fine_probe_s2,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.536459126247336e-08,0.9999998807912217,9.554767882203078e-08
+dino_items,dinov2_small_fine_probe_s2,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.5431897199945652e-05,0.9999661445651001,8.395096412039393e-06
+dino_items,dinov2_small_fine_probe_s2,FL016,images/FL016.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.8989078337745013,0.005315880000125617,0.09577638008669398
+dino_items,dinov2_small_fine_probe_s2,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9982307506448365,1.3888688499719137e-05,0.0017552932706815724
+dino_items,dinov2_small_fine_probe_s2,FL022,images/FL022.jpg,FLIC,Food Organics,compost,recycling,Metal,0.9333747036653222,0.06334776283404153,0.0032775637606619057
+dino_items,dinov2_small_fine_probe_s2,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00042875050708035545,0.999569595856771,1.679864216785898e-06
+dino_items,dinov2_small_fine_probe_s2,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00039324451038869057,0.9995625692134809,4.4226647496259375e-05
+dino_items,dinov2_small_fine_probe_s2,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9992235006284318,0.00039630290302739013,0.00038017280097690787
+dino_items,dinov2_small_fine_probe_s2,FL033,images/FL033.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.7483447497070301,0.23201182764023542,0.01964335926459171
+dino_items,dinov2_small_fine_probe_s2,FL034,images/FL034.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0032735727918407065,0.9516178648677851,0.04510856163756216
+dino_items,dinov2_small_fine_probe_s2,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00010107665525893594,0.9997290447907119,0.00016984414770604417
+dino_items,dinov2_small_fine_probe_s2,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,compost,Food Organics,0.04710941851851658,0.9496449360740371,0.00324564625043422
+dino_items,dinov2_small_fine_probe_s2,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9869227282880502,3.396045644876722e-05,0.013043358895082235
+dino_items,dinov2_small_fine_probe_s2,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9998897953119013,6.848490866628865e-06,0.00010328757806199462
+dino_items,dinov2_small_fine_probe_s2,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9999401127367751,3.284277973847338e-05,2.6983221462504215e-05
+dino_items,dinov2_small_fine_probe_s2,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,landfill,Glass,0.31979857087220864,0.00045993630192242563,0.6797414527536603
+dino_items,dinov2_small_fine_probe_s2,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Paper,0.9996761139772374,2.046467884042613e-08,0.0003239006156988966
+dino_items,dinov2_small_fine_probe_s2,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9863233258411412,2.1106437131379607e-07,0.013676510275987347
+dino_items,dinov2_small_fine_probe_s2,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9854547415181258,3.7862877277916596e-07,0.014544964893502765
+dino_items,dinov2_small_fine_probe_s2,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Plastic (rigid),0.9834615961982713,4.388975538560658e-08,0.016538423398749558
+dino_items,dinov2_small_fine_probe_s2,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.6468870971345506,3.187809591888302e-07,0.3531126132825956
+dino_items,dinov2_small_fine_probe_s2,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9982900264755445,1.1966593985082014e-07,0.0017098194182442739
+dino_items,dinov2_small_fine_probe_s2,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9995840688879909,4.94300163211836e-06,0.0004111429533019892
+dino_items,dinov2_small_fine_probe_s2,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9755459838778155,2.283232602984242e-09,0.02445398089042635
+dino_items,dinov2_small_fine_probe_s2,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Miscellaneous Trash,0.029213904469493457,5.673991516630394e-07,0.9707854927983135
+dino_items,dinov2_small_fine_probe_s2,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.4618559140508296,2.2747009893464565e-06,0.5381418232827855
+dino_items,dinov2_small_fine_probe_s2,TC0000,images/TC0000.jpg,TACO,Glass,landfill,landfill,Glass,0.025727183569173917,2.408888981619839e-06,0.9742703987628922
+dino_items,dinov2_small_fine_probe_s2,TC0026,images/TC0026.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.6587515834180522,0.07293632832625008,0.26831210858881605
+dino_items,dinov2_small_fine_probe_s2,TC0040,images/TC0040.jpg,TACO,Glass,landfill,compost,Vegetation,0.00199303248700744,0.9975368085924856,0.000470168969968654
+dino_items,dinov2_small_fine_probe_s2,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.9729229728836799,2.7602923642899846e-06,0.02707430254214449
+dino_items,dinov2_small_fine_probe_s2,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.9516267658107154,0.0036146767270111013,0.044758610346207206
+dino_items,dinov2_small_fine_probe_s2,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.13746289002216372,0.38124765385873616,0.4812894573143467
+dino_items,dinov2_small_fine_probe_s2,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.7828733407647519,0.21256786584854126,0.004558789767543203
+dino_items,dinov2_small_fine_probe_s2,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.08386470127152279,0.0006845489551778883,0.915450771284668
+dino_items,dinov2_small_fine_probe_s2,TC0793,images/TC0793.jpg,TACO,Glass,landfill,landfill,Glass,0.3352261802380099,2.9320482184402863e-06,0.6647708529219614
+dino_items,dinov2_small_fine_probe_s2,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.7053386226211842,2.5250115964770004e-06,0.2946588486078099
+dino_items,dinov2_small_fine_probe_s2,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.9546577800288105,5.441516352741723e-06,0.04533675328907261
+dino_items,dinov2_small_fine_probe_s2,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.8885373566154158,0.11133786920981947,0.0001248183285618154
+dino_items,dinov2_small_fine_probe_s2,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,compost,Food Organics,0.0003892953436661628,0.9549126625061035,0.04469802802887646
+dino_items,dinov2_small_fine_probe_s2,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,compost,Vegetation,0.04475215132269739,0.903318440883595,0.05192939069752356
+dino_items,dinov2_small_fine_probe_s2,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,compost,Vegetation,0.09127634690411135,0.908124743744601,0.0005988902189228984
+dino_items,dinov2_small_fine_probe_s2,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,landfill,Paper,0.4630776291596703,0.04413751885294914,0.4927847860089969
+dino_items,dinov2_small_fine_probe_s2,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.9995876282054876,7.648683411076718e-07,0.0004116362065573753
+dino_items,dinov2_small_fine_probe_s2,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.0000000425026117,6.331255800763591e-12,6.916034194989762e-10
+dino_items,dinov2_small_fine_probe_s2,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999992156706572,1.5479232023767053e-10,6.640452751560124e-07
+dino_items,dinov2_small_fine_probe_s2,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999972984797796,7.324598483293698e-08,2.57079724364645e-06
+dino_items,dinov2_small_fine_probe_s2,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.994614414789794,9.06009162756228e-09,0.005385572980051823
+dino_items,dinov2_small_fine_probe_s2,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.021848314245119127,1.5683200675076225e-06,0.9781500878952594
+dino_items,dinov2_small_fine_probe_s2,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9993561166756981,2.493295246912969e-10,0.0006438824670866473
+dino_items,dinov2_small_fine_probe_s2,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999948655931448,1.266757629694859e-08,5.069027962185263e-06
+dino_items,dinov2_small_fine_probe_s2,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Cardboard,0.9984503897139803,0.0002917170791891799,0.0012578578712627575
+dino_items,dinov2_small_fine_probe_s2,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),1.0000000131518192,2.2993550567685858e-08,6.621263331564077e-09
+dino_items,dinov2_small_fine_probe_s2,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9958883944232753,0.003952624352677958,0.00015904734166138912
+dino_items,dinov2_small_fine_probe_s2,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),1.0000000465365333,1.0273541184435686e-09,4.3844092635766593e-08
+dino_items,dinov2_small_fine_probe_s2,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,recycling,Cardboard,0.8982969273711205,0.016020135954022408,0.08568307211044157
+dino_items,dinov2_small_fine_probe_s2,TC0009,images/TC0009.jpg,TACO,Metal,recycling,landfill,Glass,0.39847823811578564,0.0002709107894816043,0.6012507768556112
+dino_items,dinov2_small_fine_probe_s2,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,0.9999587257871099,1.4541413184687713e-08,4.132947130778414e-05
+dino_items,dinov2_small_fine_probe_s2,TC0032,images/TC0032.jpg,TACO,Metal,recycling,compost,Vegetation,0.0008214364640934946,0.9989864774979651,0.00019210972625138822
+dino_items,dinov2_small_fine_probe_s2,TC0042,images/TC0042.jpg,TACO,Metal,recycling,compost,Vegetation,0.00020755147413353825,0.9997413338605838,5.112265193574217e-05
+dino_items,dinov2_small_fine_probe_s2,TC0055,images/TC0055.jpg,TACO,Metal,recycling,compost,Vegetation,0.4622982614491775,0.5311010726509267,0.006600641971999721
+dino_items,dinov2_small_fine_probe_s2,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999921808123307,1.1583778281032409e-07,7.645400419420412e-06
+dino_items,dinov2_small_fine_probe_s2,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9735925600361952,0.0016739931015763432,0.02473345298079721
+dino_items,dinov2_small_fine_probe_s2,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9885995928239826,4.507792806022169e-10,0.011400440940678325
+dino_items,dinov2_small_fine_probe_s2,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,0.999998465714695,5.292431423664645e-10,1.57405820279833e-06
+dino_items,dinov2_small_fine_probe_s2,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999989897512767,8.795060504884766e-08,9.809837764052087e-07
+dino_items,dinov2_small_fine_probe_s2,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Metal,0.9934586298186332,0.0013032854403718375,0.0052381665141183475
+dino_items,dinov2_small_fine_probe_s2,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7973018242446415,0.16437219430372352,0.038325996400089934
+dino_items,dinov2_small_fine_probe_s2,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9527421946550021,1.7009830699521444e-07,0.047257621151857165
+dino_items,dinov2_small_fine_probe_s2,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999871772216736,1.9495113967593625e-07,1.2699654277525951e-05
+dino_items,dinov2_small_fine_probe_s2,TC1308,images/TC1308.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.6151495829944906,0.37816165818367153,0.006688753919206647
+dino_items,dinov2_small_fine_probe_s2,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,compost,Vegetation,0.2136847676592879,0.7282584977074293,0.05805675283772871
+dino_items,dinov2_small_fine_probe_s2,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9988979011013726,7.920335971078885e-06,0.001094153447922963
+dino_film,dinov2_small_fine_film_s0,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.5493100322945565,0.412863552570343,0.03782641999714542
+dino_film,dinov2_small_fine_film_s0,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0005373882920851197,0.9980972262565047,0.0013654919282117817
+dino_film,dinov2_small_fine_film_s0,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,2.5306329430013763e-05,0.999956212570396,1.852497724286195e-05
+dino_film,dinov2_small_fine_film_s0,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.005812089366330476,0.993976105004549,0.00021179373413815483
+dino_film,dinov2_small_fine_film_s0,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Food Organics,1.060064161451102e-05,0.9988668002188206,0.0011226931011592
+dino_film,dinov2_small_fine_film_s0,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9899761223760777,0.009505094348682519,0.0005187619465232274
+dino_film,dinov2_small_fine_film_s0,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9990043563884683,4.498594080359908e-06,0.0009910621685094156
+dino_film,dinov2_small_fine_film_s0,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.0033556505031810957,0.3268131045624614,0.6698312270120823
+dino_film,dinov2_small_fine_film_s0,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0036182892399665434,0.9552433810449656,0.041138340998944756
+dino_film,dinov2_small_fine_film_s0,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.2749311988472982,0.6949360921162224,0.030132661914421988
+dino_film,dinov2_small_fine_film_s0,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.0002541067913170991,0.0044456806499511,0.9953002776019275
+dino_film,dinov2_small_fine_film_s0,FL001,images/FL001.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.2758904640431865,0.6681695065490203,0.05594005337843555
+dino_film,dinov2_small_fine_film_s0,FL002,images/FL002.jpg,FLIC,Food Organics,compost,landfill,Plastic (film),0.16063337826926727,0.2545631724424311,0.5848034159116651
+dino_film,dinov2_small_fine_film_s0,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0007596027061680388,0.9927660499121487,0.006474385857700327
+dino_film,dinov2_small_fine_film_s0,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0015056496117427098,0.9926533563370015,0.005840962745423894
+dino_film,dinov2_small_fine_film_s0,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Vegetation,0.00023547680749658184,0.9950212761759758,0.004743209553794259
+dino_film,dinov2_small_fine_film_s0,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.23387662146069488,0.6190458010964264,0.14707753327400042
+dino_film,dinov2_small_fine_film_s0,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0003130582771422308,0.9711802006528564,0.02850672586782821
+dino_film,dinov2_small_fine_film_s0,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.0466483238349283e-07,0.9999904632607295,9.420525052727426e-06
+dino_film,dinov2_small_fine_film_s0,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0017893072559651557,0.9972440004408379,0.0009667206039942755
+dino_film,dinov2_small_fine_film_s0,FL016,images/FL016.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9955654473850757,0.0017663490871200338,0.0026682514206450847
+dino_film,dinov2_small_fine_film_s0,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9997569591165361,8.280682959593832e-05,0.00016032030453960733
+dino_film,dinov2_small_fine_film_s0,FL022,images/FL022.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.4590954671148211,0.4798740230035037,0.061030513868900016
+dino_film,dinov2_small_fine_film_s0,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,8.053429352372632e-05,0.9998695889949811,4.981979961371508e-05
+dino_film,dinov2_small_fine_film_s0,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00028832916561194466,0.9996716639263923,4.0008638336530566e-05
+dino_film,dinov2_small_fine_film_s0,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9894775679588292,0.0017529489159642253,0.008769505502762343
+dino_film,dinov2_small_fine_film_s0,FL033,images/FL033.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.4266902004537769,0.5607303611923271,0.012579473803270957
+dino_film,dinov2_small_fine_film_s0,FL034,images/FL034.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.06189978398288076,0.48693474641186185,0.45116541106108343
+dino_film,dinov2_small_fine_film_s0,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.004854114826287059,0.9944554598514515,0.0006903130415594205
+dino_film,dinov2_small_fine_film_s0,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,recycling,Plastic (rigid),0.7283535394005867,0.18177006198675372,0.08987644710214227
+dino_film,dinov2_small_fine_film_s0,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.8871340687754525,1.5053652077767765e-05,0.11285088280808964
+dino_film,dinov2_small_fine_film_s0,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9384516297286609,1.4907672152730811e-05,0.061533561007081516
+dino_film,dinov2_small_fine_film_s0,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9969764431562567,1.3241548799669545e-06,0.003022380875583822
+dino_film,dinov2_small_fine_film_s0,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,landfill,Plastic (film),0.3156273426476446,0.0003902875032508746,0.6839823019690812
+dino_film,dinov2_small_fine_film_s0,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Paper,0.9435539203978358,8.232560686494139e-07,0.056445203433900915
+dino_film,dinov2_small_fine_film_s0,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.998296240155014,3.49495877571826e-07,0.0017034422893793533
+dino_film,dinov2_small_fine_film_s0,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9817066310238545,6.430973442661525e-08,0.018293295383045916
+dino_film,dinov2_small_fine_film_s0,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9959546394270484,1.5479083348424183e-08,0.0040453121299037775
+dino_film,dinov2_small_fine_film_s0,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.01320332907077848,9.800302419203308e-09,0.9867966187937499
+dino_film,dinov2_small_fine_film_s0,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9461985541758509,2.7595974533278778e-09,0.053801486731522186
+dino_film,dinov2_small_fine_film_s0,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9134833613019939,1.8270610373516405e-06,0.08651487952346731
+dino_film,dinov2_small_fine_film_s0,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.8029554732104804,5.420112358933693e-09,0.197044505819731
+dino_film,dinov2_small_fine_film_s0,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Textile Trash,0.0004967750454610842,2.9707415194479836e-07,0.9995030325153493
+dino_film,dinov2_small_fine_film_s0,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.010034662347152334,2.1123938509504114e-07,0.9899651308296598
+dino_film,dinov2_small_fine_film_s0,TC0000,images/TC0000.jpg,TACO,Glass,landfill,landfill,Glass,0.176651533345904,0.0003531534323002461,0.822995170476986
+dino_film,dinov2_small_fine_film_s0,TC0026,images/TC0026.jpg,TACO,Glass,landfill,landfill,Glass,0.09990627598699575,0.0001655979358474724,0.8999282194351963
+dino_film,dinov2_small_fine_film_s0,TC0040,images/TC0040.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.5656615433981642,0.29013146786019206,0.14420703040377703
+dino_film,dinov2_small_fine_film_s0,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.09454191183613148,1.8619687830456755e-07,0.9054579189906491
+dino_film,dinov2_small_fine_film_s0,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.01204085466119409,5.4317591775543406e-06,0.9879536755713616
+dino_film,dinov2_small_fine_film_s0,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.11285928104757659,0.07421232387423515,0.812928199831731
+dino_film,dinov2_small_fine_film_s0,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.06096851458785579,0.4163289942080155,0.5227024747341602
+dino_film,dinov2_small_fine_film_s0,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.9164333841827101,0.0004349255541455932,0.08313173824717524
+dino_film,dinov2_small_fine_film_s0,TC0793,images/TC0793.jpg,TACO,Glass,landfill,landfill,Glass,0.04578476788373109,1.5175753986795826e-06,0.954213768804486
+dino_film,dinov2_small_fine_film_s0,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.00043159420331972953,2.3528429968222575e-09,0.9995684229479735
+dino_film,dinov2_small_fine_film_s0,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.1002117551433912,9.973228308826632e-08,0.8997880943879668
+dino_film,dinov2_small_fine_film_s0,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.744309973961208,0.04649138665604369,0.20919862747723528
+dino_film,dinov2_small_fine_film_s0,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,compost,Food Organics,0.0005190223735098698,0.9982782248407602,0.001202715778887864
+dino_film,dinov2_small_fine_film_s0,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,compost,Vegetation,0.09359340703917951,0.6639023628085852,0.24250428116647527
+dino_film,dinov2_small_fine_film_s0,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.4050431544955586,0.05005489432005561,0.5449018332481046
+dino_film,dinov2_small_fine_film_s0,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.8924612783885095,0.0015952399116940796,0.10594355821376666
+dino_film,dinov2_small_fine_film_s0,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.97562097386038,2.774797358995329e-06,0.024376213852779216
+dino_film,dinov2_small_fine_film_s0,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.000000001425546,1.182903993212633e-13,7.356004510622157e-11
+dino_film,dinov2_small_fine_film_s0,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999676092910299,2.2614861372449724e-08,3.2398210409206873e-05
+dino_film,dinov2_small_fine_film_s0,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9997898684029565,7.0299650110072776e-06,0.00020326296647521502
+dino_film,dinov2_small_fine_film_s0,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.970511784140399,4.596485933677785e-07,0.029487704742281406
+dino_film,dinov2_small_fine_film_s0,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.032182197901420295,1.678974812871492e-05,0.9678011341767564
+dino_film,dinov2_small_fine_film_s0,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.6055603752234255,3.555512467778854e-09,0.3944396363858793
+dino_film,dinov2_small_fine_film_s0,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9988478401060092,1.662208219954664e-07,0.0011520443450680554
+dino_film,dinov2_small_fine_film_s0,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Paper,0.9985716477385722,7.67365006479892e-05,0.0013516856338355865
+dino_film,dinov2_small_fine_film_s0,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999628292903253,8.159930953988148e-07,3.6338317296810696e-05
+dino_film,dinov2_small_fine_film_s0,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9995315068681521,0.0003740100178317718,9.447866155110063e-05
+dino_film,dinov2_small_fine_film_s0,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999457436982198,4.484382892799843e-09,5.436951151865932e-05
+dino_film,dinov2_small_fine_film_s0,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,recycling,Cardboard,0.9373621527774958,0.025553876999765635,0.03708392655971693
+dino_film,dinov2_small_fine_film_s0,TC0009,images/TC0009.jpg,TACO,Metal,recycling,landfill,Glass,0.054894805634830846,6.1011576690361835e-05,0.9450441998612646
+dino_film,dinov2_small_fine_film_s0,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,0.9999980344641699,1.274006421192464e-10,1.8863308629646185e-06
+dino_film,dinov2_small_fine_film_s0,TC0032,images/TC0032.jpg,TACO,Metal,recycling,compost,Vegetation,0.00886774694322412,0.9906514376634732,0.00048076809477493043
+dino_film,dinov2_small_fine_film_s0,TC0042,images/TC0042.jpg,TACO,Metal,recycling,compost,Vegetation,0.02098384836654077,0.8991627355571836,0.07985339854712947
+dino_film,dinov2_small_fine_film_s0,TC0055,images/TC0055.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.5322344397063716,0.21363710856530815,0.2541284517828899
+dino_film,dinov2_small_fine_film_s0,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999992235793516,1.899532681148841e-08,8.571954781544378e-07
+dino_film,dinov2_small_fine_film_s0,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.997845416086875,0.0007807590664015152,0.0013739023161747355
+dino_film,dinov2_small_fine_film_s0,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7903884996152062,9.844522766422337e-09,0.20961154522274228
+dino_film,dinov2_small_fine_film_s0,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,0.9999766248031462,3.88342132756625e-10,2.341637975869504e-05
+dino_film,dinov2_small_fine_film_s0,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999967904343201,2.745897931342306e-09,3.2336255627188684e-06
+dino_film,dinov2_small_fine_film_s0,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9851764651248232,0.003176002312102355,0.011647425585351812
+dino_film,dinov2_small_fine_film_s0,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8764369472371527,0.000625460990704596,0.12293759651947767
+dino_film,dinov2_small_fine_film_s0,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (film),0.5699390646468601,9.78492995962199e-07,0.4300599918678927
+dino_film,dinov2_small_fine_film_s0,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9998497097014204,7.70321342713487e-07,0.0001494524851608503
+dino_film,dinov2_small_fine_film_s0,TC1308,images/TC1308.jpg,TACO,Metal,recycling,recycling,Metal,0.7600862406896454,0.002598520746687427,0.23731521704826264
+dino_film,dinov2_small_fine_film_s0,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9698843013252372,0.024220227988735132,0.005895490408875048
+dino_film,dinov2_small_fine_film_s0,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9996747552571605,5.027421210002103e-06,0.0003201543843260879
+dino_film,dinov2_small_fine_film_s1,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.14150459549796324,0.842626079916954,0.015869291510171024
+dino_film,dinov2_small_fine_film_s1,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0002895773636389376,0.9993022531270981,0.0004082039120456571
+dino_film,dinov2_small_fine_film_s1,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,3.6440350595287607e-06,0.9999798034771175,1.649417888849314e-05
+dino_film,dinov2_small_fine_film_s1,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.05110767336381433,0.9483442455530167,0.000548125777640962
+dino_film,dinov2_small_fine_film_s1,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.00020227067410338861,0.9957128465175629,0.0040848314949926134
+dino_film,dinov2_small_fine_film_s1,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.998170736285175,0.0014756520038190502,0.0003536013809934957
+dino_film,dinov2_small_fine_film_s1,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9999593632062442,6.6561262883624295e-06,3.388921840041803e-05
+dino_film,dinov2_small_fine_film_s1,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),4.722767620535251e-05,0.220291614998132,0.779661071320561
+dino_film,dinov2_small_fine_film_s1,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0002544151150525309,0.9876869714431393,0.012058664826065518
+dino_film,dinov2_small_fine_film_s1,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0659233486226185,0.8890034318292237,0.045073159761699344
+dino_film,dinov2_small_fine_film_s1,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.0008363463399660986,0.005685467622242868,0.9934783490480186
+dino_film,dinov2_small_fine_film_s1,FL001,images/FL001.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.14275503906253562,0.8538579801092965,0.0033869885152171264
+dino_film,dinov2_small_fine_film_s1,FL002,images/FL002.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.3255913420996457,0.6676881560961192,0.0067205670804249
+dino_film,dinov2_small_fine_film_s1,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,5.16412653350784e-05,0.9990937901049701,0.0008546124915085329
+dino_film,dinov2_small_fine_film_s1,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00012228158308345838,0.9990881703526242,0.0007895217861033643
+dino_film,dinov2_small_fine_film_s1,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Vegetation,3.6917708314376796e-05,0.9608544111251831,0.039108726883569034
+dino_film,dinov2_small_fine_film_s1,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0053611643763176176,0.9942386194541908,0.0004002131695539646
+dino_film,dinov2_small_fine_film_s1,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.790047441081356e-06,0.998434484119999,0.0015627692961395212
+dino_film,dinov2_small_fine_film_s1,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.9727107424964982e-09,0.9999996423748385,3.65692806980622e-07
+dino_film,dinov2_small_fine_film_s1,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00032826458910199807,0.999576985839459,9.478683644559283e-05
+dino_film,dinov2_small_fine_film_s1,FL016,images/FL016.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.954057708453206,0.025796710884606,0.020145375138106658
+dino_film,dinov2_small_fine_film_s1,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9997762080991519,2.198759520410931e-05,0.00020183722864669323
+dino_film,dinov2_small_fine_film_s1,FL022,images/FL022.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.3956435410946142,0.5992500743232085,0.005106403883473831
+dino_film,dinov2_small_fine_film_s1,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0005332089983767219,0.9994307181026636,3.600511841383991e-05
+dino_film,dinov2_small_fine_film_s1,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,5.176846764243237e-05,0.9999198837253971,2.829606081888869e-05
+dino_film,dinov2_small_fine_film_s1,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9989293869994071,5.0251428547198884e-05,0.0010203978927751933
+dino_film,dinov2_small_fine_film_s1,FL033,images/FL033.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9623570737821865,0.03272076254688727,0.004922331409943581
+dino_film,dinov2_small_fine_film_s1,FL034,images/FL034.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.04367000969250512,0.680406838277122,0.2759231848995114
+dino_film,dinov2_small_fine_film_s1,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0035581831184714474,0.9953452545644268,0.0010964621524180984
+dino_film,dinov2_small_fine_film_s1,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,compost,Food Organics,0.053254214389426124,0.9415847842183211,0.005160973589227069
+dino_film,dinov2_small_fine_film_s1,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9857662246041627,1.1971663269605415e-06,0.014232656222746165
+dino_film,dinov2_small_fine_film_s1,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9980391349068896,1.5236725836587084e-07,0.0019608170035883
+dino_film,dinov2_small_fine_film_s1,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9988933683775514,2.2665343113459357e-07,0.001106385790190263
+dino_film,dinov2_small_fine_film_s1,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,recycling,Paper,0.7922671141848241,0.0020570142842188943,0.20567580312490463
+dino_film,dinov2_small_fine_film_s1,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Paper,0.9946952731754664,1.742898131373849e-09,0.0053046252069736954
+dino_film,dinov2_small_fine_film_s1,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9812280337350785,2.5765036770764027e-09,0.01877193112546159
+dino_film,dinov2_small_fine_film_s1,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.8022888770794339,8.082964324529485e-07,0.197710332198767
+dino_film,dinov2_small_fine_film_s1,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9840608030754083,1.5044537268749103e-08,0.0159392495967694
+dino_film,dinov2_small_fine_film_s1,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.0060511782210497245,2.1172913684759436e-09,0.9939488627849059
+dino_film,dinov2_small_fine_film_s1,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.5265265421971276,1.1662928636353427e-08,0.4734735045779799
+dino_film,dinov2_small_fine_film_s1,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.8482993680839108,4.25653937485837e-07,0.1517001185468633
+dino_film,dinov2_small_fine_film_s1,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.7886909431747462,6.004744375343041e-10,0.21130902062369966
+dino_film,dinov2_small_fine_film_s1,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Miscellaneous Trash,1.7175445147898927e-05,9.41971922685525e-08,0.9999827633000677
+dino_film,dinov2_small_fine_film_s1,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.0005721553595243734,7.566430329508655e-09,0.9994278997773449
+dino_film,dinov2_small_fine_film_s1,TC0000,images/TC0000.jpg,TACO,Glass,landfill,landfill,Glass,0.3002384592729985,8.311600367960637e-06,0.6997532721750872
+dino_film,dinov2_small_fine_film_s1,TC0026,images/TC0026.jpg,TACO,Glass,landfill,landfill,Glass,0.07382172918926244,0.0009403749281773344,0.9252380150260109
+dino_film,dinov2_small_fine_film_s1,TC0040,images/TC0040.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.6294236823450774,0.2103992449119687,0.16017708310732814
+dino_film,dinov2_small_fine_film_s1,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.19386216400016565,1.7776686994652735e-07,0.8061375865978211
+dino_film,dinov2_small_fine_film_s1,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.009852814164098334,4.2457093059056206e-06,0.9901430716612794
+dino_film,dinov2_small_fine_film_s1,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.5560746516231916,0.015858133847359568,0.42806716915720244
+dino_film,dinov2_small_fine_film_s1,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.06453328953739401,0.3052768833003938,0.6301899299326124
+dino_film,dinov2_small_fine_film_s1,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.9450817618163683,9.637568564357935e-05,0.05482187305688058
+dino_film,dinov2_small_fine_film_s1,TC0793,images/TC0793.jpg,TACO,Glass,landfill,landfill,Glass,0.3874719567677971,1.240002060143297e-06,0.6125267710908453
+dino_film,dinov2_small_fine_film_s1,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),7.469717186285585e-05,6.817991136942592e-11,0.9999252223017532
+dino_film,dinov2_small_fine_film_s1,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.02278018312193808,2.1695851768789576e-08,0.9772198397892443
+dino_film,dinov2_small_fine_film_s1,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.6654824194411049,0.0575417385603032,0.27697590492573454
+dino_film,dinov2_small_fine_film_s1,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,compost,Vegetation,0.0020899282053505885,0.9945096075534821,0.003400457664838541
+dino_film,dinov2_small_fine_film_s1,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.8051640545361778,0.17628704162780195,0.018548803665908054
+dino_film,dinov2_small_fine_film_s1,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.7323123790087429,0.23056485089273338,0.037122694656318345
+dino_film,dinov2_small_fine_film_s1,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.08377104769806465,0.0017437151063859346,0.9144852266072121
+dino_film,dinov2_small_fine_film_s1,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.9999396317432163,1.5664174679574927e-07,6.015506904182011e-05
+dino_film,dinov2_small_fine_film_s1,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.000000061943483,4.086206572488215e-13,5.0697485217944416e-11
+dino_film,dinov2_small_fine_film_s1,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999616869290548,4.305456512143646e-10,3.83160741232666e-05
+dino_film,dinov2_small_fine_film_s1,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999973544666432,2.5979344253634906e-07,2.5106930247043024e-06
+dino_film,dinov2_small_fine_film_s1,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9653087905719246,1.1339317104340149e-07,0.034691145550432734
+dino_film,dinov2_small_fine_film_s1,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.026523419641307555,3.198397980770651e-05,0.9734446220534576
+dino_film,dinov2_small_fine_film_s1,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.4498617242655277,1.1600092353694635e-09,0.5501382526097797
+dino_film,dinov2_small_fine_film_s1,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.999777894675816,2.2512059161261533e-09,0.0002220887194035804
+dino_film,dinov2_small_fine_film_s1,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Cardboard,0.9999227914959192,2.5086478314673144e-06,7.471318116358816e-05
+dino_film,dinov2_small_fine_film_s1,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999930854246486,1.0942787484480299e-07,6.9436702375557e-06
+dino_film,dinov2_small_fine_film_s1,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9962706802343746,0.0033210029653272244,0.0004084241630293514
+dino_film,dinov2_small_fine_film_s1,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999994093880105,6.68864585245954e-10,5.66165571376509e-07
+dino_film,dinov2_small_fine_film_s1,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,recycling,Cardboard,0.8952383820578689,0.006143500650068745,0.09861804218962789
+dino_film,dinov2_small_fine_film_s1,TC0009,images/TC0009.jpg,TACO,Metal,recycling,landfill,Glass,0.2866530458704801,5.935513763688505e-05,0.7132875826622751
+dino_film,dinov2_small_fine_film_s1,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,0.9999975366787659,3.0345432330131095e-11,2.4708870021203757e-06
+dino_film,dinov2_small_fine_film_s1,TC0032,images/TC0032.jpg,TACO,Metal,recycling,compost,Vegetation,0.001260569416075441,0.9983107345178723,0.00042874992368524545
+dino_film,dinov2_small_fine_film_s1,TC0042,images/TC0042.jpg,TACO,Metal,recycling,compost,Vegetation,0.00144943354462157,0.9876233853865415,0.010927132538842699
+dino_film,dinov2_small_fine_film_s1,TC0055,images/TC0055.jpg,TACO,Metal,recycling,recycling,Glass,0.538583024055697,0.1872785248560831,0.2741384018568169
+dino_film,dinov2_small_fine_film_s1,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999990652046163,2.085429201830087e-09,9.380455131546839e-07
+dino_film,dinov2_small_fine_film_s1,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9997371826884773,2.352255705773132e-05,0.00023939026897323856
+dino_film,dinov2_small_fine_film_s1,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.5292650137936334,5.669287007729895e-09,0.4707349729527086
+dino_film,dinov2_small_fine_film_s1,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,0.9999973742936927,7.346214738954138e-11,2.6528595976760267e-06
+dino_film,dinov2_small_fine_film_s1,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999895126038608,6.051528580758997e-09,1.0468880010119919e-05
+dino_film,dinov2_small_fine_film_s1,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9209489934146404,0.024138554304954596,0.05491248283328787
+dino_film,dinov2_small_fine_film_s1,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9816307661752717,0.00031476675189878733,0.01805461465846747
+dino_film,dinov2_small_fine_film_s1,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,landfill,Plastic (film),0.14149328860321475,1.2060938081870365e-06,0.8585054440843578
+dino_film,dinov2_small_fine_film_s1,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9989345303114501,4.037073068396957e-06,0.0010613394472898108
+dino_film,dinov2_small_fine_film_s1,TC1308,images/TC1308.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.8799500902823638,0.02000061282888055,0.10004933400287541
+dino_film,dinov2_small_fine_film_s1,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.677196130656398,0.30345103754484626,0.019352791205164976
+dino_film,dinov2_small_fine_film_s1,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.999973470905891,4.898968608557652e-07,2.6140869593405114e-05
+dino_film,dinov2_small_fine_film_s2,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.18935883752419613,0.7254414260387421,0.0851997019344708
+dino_film,dinov2_small_fine_film_s2,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Food Organics,9.435863888196394e-05,0.9985824599862099,0.0013231927528352116
+dino_film,dinov2_small_fine_film_s2,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.0003003575391744562,0.9168897718191147,0.08280984791053925
+dino_film,dinov2_small_fine_film_s2,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0010838283877679933,0.9977253451943398,0.001190790351756732
+dino_film,dinov2_small_fine_film_s2,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Food Organics,4.175624684421564e-05,0.8799161314964294,0.12004209156202705
+dino_film,dinov2_small_fine_film_s2,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.07734368589262886,0.8913528942238429,0.031303422116707225
+dino_film,dinov2_small_fine_film_s2,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Paper,0.9886261424981058,0.0069328806130215526,0.004441085849975934
+dino_film,dinov2_small_fine_film_s2,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.03310151151526952,0.0029172865906730294,0.963981323506232
+dino_film,dinov2_small_fine_film_s2,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.10671865700714989,0.13682357382640475,0.7564576729003534
+dino_film,dinov2_small_fine_film_s2,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,recycling,Metal,0.6366822010731994,0.039384875461109914,0.32393277859750924
+dino_film,dinov2_small_fine_film_s2,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.027876639488965793,0.21841644309461117,0.7537069951649755
+dino_film,dinov2_small_fine_film_s2,FL001,images/FL001.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0005791964109107539,0.9993947302673405,2.5997837989066852e-05
+dino_film,dinov2_small_fine_film_s2,FL002,images/FL002.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0013914834275965404,0.9902671075760736,0.008341474921822467
+dino_film,dinov2_small_fine_film_s2,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,4.79766313600527e-07,0.9999950102704904,4.519445112177722e-06
+dino_film,dinov2_small_fine_film_s2,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,8.349390088688291e-08,0.99998998645858,9.933429402230083e-06
+dino_film,dinov2_small_fine_film_s2,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00024540209653878264,0.963961124420166,0.0357935195461323
+dino_film,dinov2_small_fine_film_s2,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.870894930850909e-05,0.9999210900247149,5.0234951377722825e-05
+dino_film,dinov2_small_fine_film_s2,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.1144426866494667e-06,0.9999510051565079,4.7833737481961514e-05
+dino_film,dinov2_small_fine_film_s2,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.2754041130221733e-11,1.0000000000000966,1.0607458675397077e-09
+dino_film,dinov2_small_fine_film_s2,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,4.296704557982256e-07,0.9999978542473753,1.7075552477818778e-06
+dino_film,dinov2_small_fine_film_s2,FL016,images/FL016.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.30398289604363526,0.6631409975816496,0.03287613704569736
+dino_film,dinov2_small_fine_film_s2,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9053908738451355,0.09395211952232785,0.000657018337389223
+dino_film,dinov2_small_fine_film_s2,FL022,images/FL022.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.004179583540462772,0.9949118757213,0.0009085314301842118
+dino_film,dinov2_small_fine_film_s2,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.6780315128341076e-07,0.9999997615951307,1.814643840573893e-09
+dino_film,dinov2_small_fine_film_s2,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.572188680840081e-07,0.9999997724662926,6.638396195246532e-08
+dino_film,dinov2_small_fine_film_s2,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9465390417026356,0.04503108421340585,0.008429776235971076
+dino_film,dinov2_small_fine_film_s2,FL033,images/FL033.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0030110969719316927,0.9967407541021203,0.00024809655053559254
+dino_film,dinov2_small_fine_film_s2,FL034,images/FL034.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.002053470361715881,0.9814472101497813,0.01649939376875409
+dino_film,dinov2_small_fine_film_s2,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.3972463914768696e-06,0.9999643006935699,3.427778708697815e-05
+dino_film,dinov2_small_fine_film_s2,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,recycling,Plastic (rigid),0.9492140204036019,0.033521287492476404,0.017264667234485387
+dino_film,dinov2_small_fine_film_s2,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.7735652182564081,0.0019074684933002573,0.22452730090822115
+dino_film,dinov2_small_fine_film_s2,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9985415426199324,5.6992832924152026e-05,0.0014013909377013078
+dino_film,dinov2_small_fine_film_s2,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.8885338730178773,0.004556750936899334,0.10690936047994781
+dino_film,dinov2_small_fine_film_s2,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,landfill,Miscellaneous Trash,0.0694109380089003,0.0007291479814739432,0.9298598789609969
+dino_film,dinov2_small_fine_film_s2,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Paper,0.9977652981519896,9.657773381022139e-08,0.002234592618716974
+dino_film,dinov2_small_fine_film_s2,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.7063891944708303,1.3935774404671974e-05,0.2935969388988616
+dino_film,dinov2_small_fine_film_s2,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.8771613303542836,1.2878788027137489e-06,0.12283726508030668
+dino_film,dinov2_small_fine_film_s2,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Plastic (rigid),0.9657484410199686,2.501816069866436e-07,0.034251308730349095
+dino_film,dinov2_small_fine_film_s2,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.0023139695591254394,9.299511729253529e-09,0.9976860043743965
+dino_film,dinov2_small_fine_film_s2,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.5272758074685804,8.592566080184438e-08,0.47272409614162325
+dino_film,dinov2_small_fine_film_s2,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.029439474177252123,0.00038160882936644214,0.9701789645956828
+dino_film,dinov2_small_fine_film_s2,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.10793465956740533,1.6308814787535653e-07,0.8920652195551629
+dino_film,dinov2_small_fine_film_s2,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Textile Trash,0.0004989035928391061,1.3593587411264707e-07,0.9995010001002811
+dino_film,dinov2_small_fine_film_s2,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Plastic (rigid),0.5143917096429504,2.407548933547332e-06,0.48560591468253733
+dino_film,dinov2_small_fine_film_s2,TC0000,images/TC0000.jpg,TACO,Glass,landfill,landfill,Glass,0.09894630474616406,0.000179250097971817,0.9008745394187159
+dino_film,dinov2_small_fine_film_s2,TC0026,images/TC0026.jpg,TACO,Glass,landfill,landfill,Glass,0.003942682840715861,0.0011526449015946127,0.9949047243530345
+dino_film,dinov2_small_fine_film_s2,TC0040,images/TC0040.jpg,TACO,Glass,landfill,compost,Vegetation,0.06967671382881235,0.6386020763311535,0.29172117094094574
+dino_film,dinov2_small_fine_film_s2,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.5555995152244577,1.8912836132756183e-06,0.44439859010605254
+dino_film,dinov2_small_fine_film_s2,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.1610665410245815,0.0010745233157649636,0.8378588940397549
+dino_film,dinov2_small_fine_film_s2,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.011538567093140273,0.03559326846152544,0.952868233604022
+dino_film,dinov2_small_fine_film_s2,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,recycling,Food Organics,0.3917610285648152,0.3328454407164827,0.2753935030032153
+dino_film,dinov2_small_fine_film_s2,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.11668884078972042,0.07396144769154489,0.809349683309847
+dino_film,dinov2_small_fine_film_s2,TC0793,images/TC0793.jpg,TACO,Glass,landfill,landfill,Glass,0.008643282629819282,1.3423596101347357e-06,0.9913552723546815
+dino_film,dinov2_small_fine_film_s2,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.2681433659997836,2.851261520220305e-07,0.7318563185724543
+dino_film,dinov2_small_fine_film_s2,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.19622569721468608,1.973837225575925e-07,0.8037740738144613
+dino_film,dinov2_small_fine_film_s2,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.7128082369404183,0.2846049948942664,0.0025867439546800597
+dino_film,dinov2_small_fine_film_s2,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,compost,Food Organics,3.980256302327234e-06,0.9998573367483914,0.00013866613039181797
+dino_film,dinov2_small_fine_film_s2,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,compost,Vegetation,0.23832586305161385,0.6043583266437054,0.1573158035898814
+dino_film,dinov2_small_fine_film_s2,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.7908465621283085,0.1872629220597446,0.02189054226528242
+dino_film,dinov2_small_fine_film_s2,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.7799059330791351,0.07951264621806331,0.14058147096875473
+dino_film,dinov2_small_fine_film_s2,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.9999477558323075,1.663617439362497e-07,5.195521264278469e-05
+dino_film,dinov2_small_fine_film_s2,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.0000000070813129,1.2616449321357047e-11,7.114437359546921e-11
+dino_film,dinov2_small_fine_film_s2,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999878818393171,3.420735500414551e-10,1.2186513751631916e-05
+dino_film,dinov2_small_fine_film_s2,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.998268944764277,4.356195404398022e-05,0.0016874581136079314
+dino_film,dinov2_small_fine_film_s2,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8164800011545594,1.8486196787237397e-07,0.1835197319783024
+dino_film,dinov2_small_fine_film_s2,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.00010754500874554651,8.401843258284709e-08,0.999892418268548
+dino_film,dinov2_small_fine_film_s2,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.2015923487215847,2.6431599105605774e-09,0.7984076353610781
+dino_film,dinov2_small_fine_film_s2,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9995005324253725,5.398622171526313e-08,0.0004995769277083006
+dino_film,dinov2_small_fine_film_s2,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8975278995931149,0.00026979394181125826,0.10220225572957986
+dino_film,dinov2_small_fine_film_s2,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9997591406977335,3.320984408583527e-06,0.00023749449539001155
+dino_film,dinov2_small_fine_film_s2,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8941255255340366,0.044248895944747346,0.06162566250239365
+dino_film,dinov2_small_fine_film_s2,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.99679340057628,1.9136233220251597e-07,0.0032063622014675275
+dino_film,dinov2_small_fine_film_s2,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.5569402749824803,0.13344182632863522,0.30961786342959385
+dino_film,dinov2_small_fine_film_s2,TC0009,images/TC0009.jpg,TACO,Metal,recycling,landfill,Glass,0.18765647114923922,0.0018205700034741312,0.8105230435853628
+dino_film,dinov2_small_fine_film_s2,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,0.9997999784982312,3.6109049361687795e-09,0.00020002071940315724
+dino_film,dinov2_small_fine_film_s2,TC0032,images/TC0032.jpg,TACO,Metal,recycling,compost,Vegetation,0.0051927973755141466,0.9940605163574219,0.0007466155946076469
+dino_film,dinov2_small_fine_film_s2,TC0042,images/TC0042.jpg,TACO,Metal,recycling,compost,Vegetation,1.54130419645071e-05,0.999936759704724,4.78492118389795e-05
+dino_film,dinov2_small_fine_film_s2,TC0055,images/TC0055.jpg,TACO,Metal,recycling,compost,Vegetation,0.08092627691439702,0.6362608060007915,0.2828128995424777
+dino_film,dinov2_small_fine_film_s2,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9998642204171537,4.365502700665047e-06,0.00013143912556756732
+dino_film,dinov2_small_fine_film_s2,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8147681610425934,0.0005929404869675636,0.1846389277027356
+dino_film,dinov2_small_fine_film_s2,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8497348045851214,1.2703825769122545e-09,0.15026512832131367
+dino_film,dinov2_small_fine_film_s2,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,0.9999971354721764,6.414343036754977e-11,2.8430085052112513e-06
+dino_film,dinov2_small_fine_film_s2,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999321531310512,1.1495034968334039e-07,6.767035137911215e-05
+dino_film,dinov2_small_fine_film_s2,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Miscellaneous Trash,0.47105861851014197,0.1624116338789463,0.3665297279076185
+dino_film,dinov2_small_fine_film_s2,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9322956698406415,0.006867750489618629,0.06083646143815713
+dino_film,dinov2_small_fine_film_s2,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,landfill,Plastic (film),0.1712499114332786,3.2528627968986257e-07,0.8287497575439033
+dino_film,dinov2_small_fine_film_s2,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9996483041722493,1.273114420996535e-06,0.000350336091059944
+dino_film,dinov2_small_fine_film_s2,TC1308,images/TC1308.jpg,TACO,Metal,recycling,landfill,Glass,0.15281242234777892,0.01780527428491041,0.8293823472732811
+dino_film,dinov2_small_fine_film_s2,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,recycling,Paper,0.8824717845272971,0.06567074036865961,0.05185747379437089
+dino_film,dinov2_small_fine_film_s2,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9698028508910284,0.0001882227214764498,0.03000899535982171
+dino_public,dinov2_small_fine_public_s0,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,compost,Cardboard,0.38233719343497796,0.5489528924226761,0.0687098953203531
+dino_public,dinov2_small_fine_public_s0,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0007232576284277314,0.998915052972734,0.0003617554413111179
+dino_public,dinov2_small_fine_public_s0,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.0003244790164025346,0.9710664318408817,0.02860908811999252
+dino_public,dinov2_small_fine_public_s0,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.010500278638517102,0.9604568928480148,0.029042846920674492
+dino_public,dinov2_small_fine_public_s0,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Food Organics,6.197251490114297e-05,0.9861239492893219,0.013814054456361191
+dino_public,dinov2_small_fine_public_s0,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9986009398708902,0.000997374464503764,0.0004016708876406483
+dino_public,dinov2_small_fine_public_s0,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9859010504296748,1.0581895594441448e-05,0.014088445807487915
+dino_public,dinov2_small_fine_public_s0,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.005050397943250573,0.38618159224279225,0.6087679941788338
+dino_public,dinov2_small_fine_public_s0,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0003951764556404669,0.9957165062528475,0.0038882811257641148
+dino_public,dinov2_small_fine_public_s0,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.1322799353655455,0.8586756930744741,0.009044376731083048
+dino_public,dinov2_small_fine_public_s0,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),1.3855886583646893e-06,0.00044732161768479273,0.9995512666500872
+dino_public,dinov2_small_fine_public_s0,FL001,images/FL001.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.4432535294072295,0.5402720638376195,0.016474421510565662
+dino_public,dinov2_small_fine_public_s0,FL002,images/FL002.jpg,FLIC,Food Organics,compost,recycling,Plastic (rigid),0.43118943452918757,0.26400769758038223,0.30480291233411094
+dino_public,dinov2_small_fine_public_s0,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00029115465679296904,0.9972756503069604,0.002433156881735954
+dino_public,dinov2_small_fine_public_s0,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0034613551023454647,0.995341636658253,0.0011970078906529125
+dino_public,dinov2_small_fine_public_s0,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Vegetation,0.00023357300679549553,0.946892999112606,0.05287341892153563
+dino_public,dinov2_small_fine_public_s0,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.010362731674376846,0.9690430230657938,0.020594281909229295
+dino_public,dinov2_small_fine_public_s0,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,3.506659561836045e-05,0.9766349819198104,0.023329941566061052
+dino_public,dinov2_small_fine_public_s0,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.1818733561264061e-08,0.999999642419714,3.7845893669039704e-07
+dino_public,dinov2_small_fine_public_s0,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0009851360731447656,0.9989368320711264,7.802674869661352e-05
+dino_public,dinov2_small_fine_public_s0,FL016,images/FL016.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.8956928438694405,0.003822107562882593,0.10048491115493108
+dino_public,dinov2_small_fine_public_s0,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9975443808027364,0.0001298993225304912,0.0023256736495207223
+dino_public,dinov2_small_fine_public_s0,FL022,images/FL022.jpg,FLIC,Food Organics,compost,recycling,Food Organics,0.4920842666178942,0.427127449773252,0.08078825414122548
+dino_public,dinov2_small_fine_public_s0,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0034785317442498354,0.9964905855600712,3.0906782455986104e-05
+dino_public,dinov2_small_fine_public_s0,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0006437786826154479,0.9989814036562166,0.0003749102274497318
+dino_public,dinov2_small_fine_public_s0,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9941352016685414,0.0017136423266492784,0.004150945509003634
+dino_public,dinov2_small_fine_public_s0,FL033,images/FL033.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.2678405436236062,0.7249868054859689,0.007172559000537149
+dino_public,dinov2_small_fine_public_s0,FL034,images/FL034.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.19702600852815522,0.5239735539125832,0.2790004922844673
+dino_public,dinov2_small_fine_public_s0,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.012336351253907196,0.9871241300643305,0.0005395664747993578
+dino_public,dinov2_small_fine_public_s0,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,landfill,Plastic (film),0.270514852109045,0.012726565343655238,0.7167585691390741
+dino_public,dinov2_small_fine_public_s0,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,landfill,Plastic (film),0.009151044900856053,3.560874723973484e-07,0.9908485845467947
+dino_public,dinov2_small_fine_public_s0,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.8980206684777841,2.8788135182367114e-06,0.10197645896340646
+dino_public,dinov2_small_fine_public_s0,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.570237750777018,2.822399594037961e-07,0.4297620350037105
+dino_public,dinov2_small_fine_public_s0,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,landfill,Plastic (film),0.007929395250631188,1.1601346955103509e-05,0.9920590893307235
+dino_public,dinov2_small_fine_public_s0,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.8709524157475244,3.0634192000889016e-06,0.12904454424724232
+dino_public,dinov2_small_fine_public_s0,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.8505468869183233,4.834286499999507e-07,0.14945270548010114
+dino_public,dinov2_small_fine_public_s0,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9984501271460076,1.397104698597218e-08,0.0015498015309276525
+dino_public,dinov2_small_fine_public_s0,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9819300420710588,3.224275957336431e-09,0.018070019395139525
+dino_public,dinov2_small_fine_public_s0,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.006661042055266079,2.4707758625522325e-10,0.9933389009596659
+dino_public,dinov2_small_fine_public_s0,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.6055636148537712,5.408475741916496e-10,0.3944363656167158
+dino_public,dinov2_small_fine_public_s0,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9672188149712797,1.2581271233227942e-06,0.03277998589201703
+dino_public,dinov2_small_fine_public_s0,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.6137576029201224,2.6810260955745235e-10,0.38624243408143066
+dino_public,dinov2_small_fine_public_s0,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Textile Trash,0.0010050845742027859,1.9196545864019754e-07,0.9989946393106948
+dino_public,dinov2_small_fine_public_s0,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.14593003107961522,2.495036732774736e-07,0.8540697802054638
+dino_public,dinov2_small_fine_public_s0,TC0000,images/TC0000.jpg,TACO,Glass,landfill,landfill,Glass,0.22400027106824894,0.0009514144473214969,0.7750483704824802
+dino_public,dinov2_small_fine_public_s0,TC0026,images/TC0026.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.9996397764012728,4.916315794467607e-07,0.0003597206098330391
+dino_public,dinov2_small_fine_public_s0,TC0040,images/TC0040.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.9999916273961418,4.396719532451243e-06,3.883240178040315e-06
+dino_public,dinov2_small_fine_public_s0,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.20353926282405155,8.057910066971985e-08,0.7964607069943783
+dino_public,dinov2_small_fine_public_s0,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),8.502224396744751e-08,7.10443967544272e-10,0.9999999137158669
+dino_public,dinov2_small_fine_public_s0,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),4.841773734476362e-05,1.7439265775465174e-05,0.9999342653745558
+dino_public,dinov2_small_fine_public_s0,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.11267154342160524,0.0230296670779353,0.8642987765716725
+dino_public,dinov2_small_fine_public_s0,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.3580116677640177,6.0955568642384605e-05,0.6419274142322138
+dino_public,dinov2_small_fine_public_s0,TC0793,images/TC0793.jpg,TACO,Glass,landfill,landfill,Glass,0.35891909009205847,2.946666995740088e-06,0.64107797740078
+dino_public,dinov2_small_fine_public_s0,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.00010898104936263309,1.9752791846627815e-08,0.9998910291363927
+dino_public,dinov2_small_fine_public_s0,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.08961219316074676,4.140765773319455e-08,0.9103877268707947
+dino_public,dinov2_small_fine_public_s0,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.28090926905179003,0.00365253140300581,0.7154382444196017
+dino_public,dinov2_small_fine_public_s0,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.02717741976994148,0.2554949577897787,0.7173276060212856
+dino_public,dinov2_small_fine_public_s0,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.00016130054973473307,5.779717412224272e-05,0.9997808709667311
+dino_public,dinov2_small_fine_public_s0,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.01693946489698206,0.0002493813338979578,0.9828112790120684
+dino_public,dinov2_small_fine_public_s0,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.07575897667265963,0.0013436453182293917,0.9228973645949736
+dino_public,dinov2_small_fine_public_s0,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.9997463913253952,1.6425605098291385e-08,0.0002536004644003683
+dino_public,dinov2_small_fine_public_s0,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.0000000234025752,1.060793644494084e-12,4.362555693416029e-10
+dino_public,dinov2_small_fine_public_s0,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999975251001114,6.2007329167113046e-09,2.336387290327981e-06
+dino_public,dinov2_small_fine_public_s0,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9998999748876258,8.074717300132761e-06,9.190470402842266e-05
+dino_public,dinov2_small_fine_public_s0,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9531905292576539,1.4920612884106177e-08,0.04680949895488984
+dino_public,dinov2_small_fine_public_s0,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.31832269160076976,2.5689967491526744e-05,0.6816516653448019
+dino_public,dinov2_small_fine_public_s0,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.5788940251244237,2.157797357460467e-09,0.42110598825232637
+dino_public,dinov2_small_fine_public_s0,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9993212307977046,3.2992886644933606e-07,0.0006784559826279873
+dino_public,dinov2_small_fine_public_s0,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Cardboard,0.999415535479784,1.9409280927362715e-05,0.0005649839522448019
+dino_public,dinov2_small_fine_public_s0,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999863942530283,4.2716073051646264e-07,1.3078967196933355e-05
+dino_public,dinov2_small_fine_public_s0,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.999992093287176,3.841847897256834e-06,3.994772242846278e-06
+dino_public,dinov2_small_fine_public_s0,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.999997783194253,1.2101172119916015e-08,2.1337772211360573e-06
+dino_public,dinov2_small_fine_public_s0,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,landfill,Plastic (film),0.3830059207393788,0.007434476268826984,0.6095595110055001
+dino_public,dinov2_small_fine_public_s0,TC0009,images/TC0009.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9362644852153608,6.683154606434982e-05,0.06366871280531683
+dino_public,dinov2_small_fine_public_s0,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,0.9999999795674057,2.401398004059363e-11,4.006468696150591e-08
+dino_public,dinov2_small_fine_public_s0,TC0032,images/TC0032.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.8951565551319618,0.10003612423315644,0.004807449083187976
+dino_public,dinov2_small_fine_public_s0,TC0042,images/TC0042.jpg,TACO,Metal,recycling,recycling,Metal,0.9820180733631787,0.006120790611021221,0.01186123068669076
+dino_public,dinov2_small_fine_public_s0,TC0055,images/TC0055.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9969680262062894,0.0004706573290604865,0.002561264955843967
+dino_public,dinov2_small_fine_public_s0,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999947916458525,1.5285832807854227e-08,5.2779825088222765e-06
+dino_public,dinov2_small_fine_public_s0,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999895181609588,3.945106357150507e-06,6.521931602332387e-06
+dino_public,dinov2_small_fine_public_s0,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.991224979482074,5.039674157592683e-11,0.008775018614953722
+dino_public,dinov2_small_fine_public_s0,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,0.9999997021240042,1.3077660265467528e-11,3.360379723913698e-07
+dino_public,dinov2_small_fine_public_s0,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999971750488991,3.47377943077376e-09,2.842028320668155e-06
+dino_public,dinov2_small_fine_public_s0,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9982720923326269,0.0014269837811298203,0.00030095320698819705
+dino_public,dinov2_small_fine_public_s0,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9808097990118085,1.7866775579022942e-06,0.01918841218343914
+dino_public,dinov2_small_fine_public_s0,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9096939824080437,3.5769595996271164e-07,0.09030569503784136
+dino_public,dinov2_small_fine_public_s0,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9998276295022469,2.241447862871837e-07,0.0001720621857828064
+dino_public,dinov2_small_fine_public_s0,TC1308,images/TC1308.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9999915443873972,2.038371071932943e-07,8.404387355290255e-06
+dino_public,dinov2_small_fine_public_s0,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9512848480424054,0.007437445698087686,0.04127777961548418
+dino_public,dinov2_small_fine_public_s0,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.99221391532501,0.00027559184816539073,0.007510324834925086
+dino_public,dinov2_small_fine_public_s1,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.16031940010589096,0.8084599040448666,0.03122066953437752
+dino_public,dinov2_small_fine_public_s1,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Vegetation,4.1949561516929634e-05,0.9990794360637665,0.0008785874400558669
+dino_public,dinov2_small_fine_public_s1,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,7.916936045049283e-05,0.9963200010307673,0.0036007718754262896
+dino_public,dinov2_small_fine_public_s1,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.003861686423915711,0.9233251921832561,0.07281307455127717
+dino_public,dinov2_small_fine_public_s1,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.0003723951942256054,0.9975795485079288,0.0020480381944025794
+dino_public,dinov2_small_fine_public_s1,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9771746774896806,0.001145849009835942,0.02167953835339631
+dino_public,dinov2_small_fine_public_s1,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9909238553473187,2.459068946336629e-05,0.009051503924638382
+dino_public,dinov2_small_fine_public_s1,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,landfill,Glass,0.0003898433027984538,0.025755863054655492,0.9738542263448835
+dino_public,dinov2_small_fine_public_s1,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0024453819869663107,0.9948603794994426,0.0026942066267483106
+dino_public,dinov2_small_fine_public_s1,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,recycling,Metal,0.9415945456543113,0.048265159319470285,0.010140231145063794
+dino_public,dinov2_small_fine_public_s1,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.000229262939212882,0.00010723235754994676,0.9996634793991461
+dino_public,dinov2_small_fine_public_s1,FL001,images/FL001.jpg,FLIC,Food Organics,compost,recycling,Plastic (rigid),0.6634908338746754,0.3337447619942395,0.002764330329284803
+dino_public,dinov2_small_fine_public_s1,FL002,images/FL002.jpg,FLIC,Food Organics,compost,recycling,Plastic (rigid),0.7302578354242542,0.23042320006061345,0.03931903859636421
+dino_public,dinov2_small_fine_public_s1,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0018089995527001967,0.9577630922467506,0.040427888027466
+dino_public,dinov2_small_fine_public_s1,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.001158506062436837,0.9975555086767747,0.0012860031677064399
+dino_public,dinov2_small_fine_public_s1,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0006620757023938495,0.8259210586547852,0.17341678455886722
+dino_public,dinov2_small_fine_public_s1,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.004638098188365802,0.9933124554740225,0.0020494731438347458
+dino_public,dinov2_small_fine_public_s1,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,2.452268552044501e-05,0.9826417112306336,0.01733370680440771
+dino_public,dinov2_small_fine_public_s1,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.1192169396606264e-07,0.9999612584863872,3.863549595789495e-05
+dino_public,dinov2_small_fine_public_s1,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00028173968791866955,0.9997005463212336,1.7771098690388953e-05
+dino_public,dinov2_small_fine_public_s1,FL016,images/FL016.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9156201255857468,0.002034826495219022,0.08234501670081285
+dino_public,dinov2_small_fine_public_s1,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9999522504070876,1.9132554113454603e-05,2.877780853324281e-05
+dino_public,dinov2_small_fine_public_s1,FL022,images/FL022.jpg,FLIC,Food Organics,compost,recycling,Metal,0.6371546527952887,0.35563716862816364,0.007208215351965919
+dino_public,dinov2_small_fine_public_s1,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0001878904307956175,0.9998036027214914,8.527093065979763e-06
+dino_public,dinov2_small_fine_public_s1,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00029870896525352464,0.9997005045349567,7.847836407393061e-07
+dino_public,dinov2_small_fine_public_s1,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9999942415042398,2.1244462971026223e-06,3.6239408255367422e-06
+dino_public,dinov2_small_fine_public_s1,FL033,images/FL033.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9633713329767488,0.03658266389081177,4.606401182627451e-05
+dino_public,dinov2_small_fine_public_s1,FL034,images/FL034.jpg,FLIC,Food Organics,compost,landfill,Glass,0.25214422972203465,0.10089481802424416,0.6469609806372318
+dino_public,dinov2_small_fine_public_s1,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.22538745977180952,0.7358862380824576,0.03872633562605188
+dino_public,dinov2_small_fine_public_s1,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,landfill,Plastic (film),0.22299142174608733,0.004248833584824752,0.7727597168195643
+dino_public,dinov2_small_fine_public_s1,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,landfill,Plastic (film),0.015672977937075158,3.0576879778143606e-08,0.9843270297911012
+dino_public,dinov2_small_fine_public_s1,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9731331107901724,3.064895324200734e-07,0.026866521398513754
+dino_public,dinov2_small_fine_public_s1,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.7788900011205442,7.643716148919566e-08,0.22110980210770245
+dino_public,dinov2_small_fine_public_s1,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,landfill,Plastic (film),0.05776811020164807,9.092497475648997e-05,0.9421408307971433
+dino_public,dinov2_small_fine_public_s1,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9934629081382802,4.0201935225248064e-07,0.006536739607901687
+dino_public,dinov2_small_fine_public_s1,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9962990657525665,9.500199293910327e-09,0.0037009442229689604
+dino_public,dinov2_small_fine_public_s1,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.991747464056246,1.7613394298621188e-08,0.008252601837739348
+dino_public,dinov2_small_fine_public_s1,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9999607214787696,9.31534818900126e-12,3.932612471047037e-05
+dino_public,dinov2_small_fine_public_s1,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.8947730687756057,9.066647682198087e-11,0.10522706261025544
+dino_public,dinov2_small_fine_public_s1,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9977879547705992,1.032295343972897e-11,0.002212057275451754
+dino_public,dinov2_small_fine_public_s1,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9948203728314922,5.6507044382189675e-09,0.005179639109112974
+dino_public,dinov2_small_fine_public_s1,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9379981931812461,6.850725271356078e-11,0.062001814678762646
+dino_public,dinov2_small_fine_public_s1,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Miscellaneous Trash,0.0026530820045082247,6.823020859414441e-08,0.997346826243529
+dino_public,dinov2_small_fine_public_s1,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.6621159726241217,4.4214249927954086e-08,0.33788394533621613
+dino_public,dinov2_small_fine_public_s1,TC0000,images/TC0000.jpg,TACO,Glass,landfill,landfill,Glass,0.006980325450283056,5.92703399249217e-07,0.9930190997730932
+dino_public,dinov2_small_fine_public_s1,TC0026,images/TC0026.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.9308105704043506,4.151664850793324e-08,0.06918948168826777
+dino_public,dinov2_small_fine_public_s1,TC0040,images/TC0040.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.9995104411860609,6.470169182648533e-06,0.0004832660819165113
+dino_public,dinov2_small_fine_public_s1,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.9113401117238027,5.050431427233715e-10,0.08865985302545543
+dino_public,dinov2_small_fine_public_s1,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.0004241081804394753,3.21711494943866e-08,0.9995759247038494
+dino_public,dinov2_small_fine_public_s1,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.0005964081132661114,1.1311755372389598e-06,0.9994024933944132
+dino_public,dinov2_small_fine_public_s1,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.1979126683068113,0.007648459094440341,0.7944389005920982
+dino_public,dinov2_small_fine_public_s1,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.9203087008573192,5.037804328367201e-06,0.07968640783838055
+dino_public,dinov2_small_fine_public_s1,TC0793,images/TC0793.jpg,TACO,Glass,landfill,landfill,Glass,0.045087920450131325,1.996516008073712e-09,0.9549121363428281
+dino_public,dinov2_small_fine_public_s1,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.002029848500614051,4.4144373573251627e-10,0.9979702306233094
+dino_public,dinov2_small_fine_public_s1,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,recycling,Cardboard,0.9932324841839488,2.2447696414358564e-10,0.006767551790143322
+dino_public,dinov2_small_fine_public_s1,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.5513159474662643,0.013592779324831217,0.435091179169917
+dino_public,dinov2_small_fine_public_s1,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,compost,Food Organics,0.010003791056078626,0.8326121717691422,0.15738405823111634
+dino_public,dinov2_small_fine_public_s1,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.005828333451745493,0.00012354081263765693,0.9940481024851522
+dino_public,dinov2_small_fine_public_s1,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,recycling,Paper,0.6558262907929198,0.0003394796681277512,0.34383415431489084
+dino_public,dinov2_small_fine_public_s1,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.05847018431995821,0.0023913766478926846,0.9391384352820751
+dino_public,dinov2_small_fine_public_s1,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.9999885730101403,3.2731473920946576e-09,1.1413550042519335e-05
+dino_public,dinov2_small_fine_public_s1,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.0000000000119886,2.1352857599839143e-17,2.0852409596980822e-12
+dino_public,dinov2_small_fine_public_s1,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9989307153219052,3.0432307698141647e-09,0.0010693190273012854
+dino_public,dinov2_small_fine_public_s1,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999222534761429,9.935246580994317e-07,7.68806181596915e-05
+dino_public,dinov2_small_fine_public_s1,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7175968483247885,3.4815936701822984e-10,0.2824031419688612
+dino_public,dinov2_small_fine_public_s1,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.024045478942525733,1.1508166706765063e-06,0.9759533209781678
+dino_public,dinov2_small_fine_public_s1,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.05975267327072894,5.0825003710883165e-11,0.9402472933702883
+dino_public,dinov2_small_fine_public_s1,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Metal,0.8087886932224819,1.240663891621807e-07,0.19121119747024895
+dino_public,dinov2_small_fine_public_s1,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Cardboard,0.9999900421153143,7.380221261205078e-08,9.918213066839598e-06
+dino_public,dinov2_small_fine_public_s1,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999919958831924,1.659923093578347e-07,7.869410036644153e-06
+dino_public,dinov2_small_fine_public_s1,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9634893716720399,0.0035740476951389155,0.032936656525108354
+dino_public,dinov2_small_fine_public_s1,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999995226339511,1.6806946329453454e-09,4.906916499783018e-07
+dino_public,dinov2_small_fine_public_s1,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9421718659286853,0.0045225946541904705,0.05330551586052934
+dino_public,dinov2_small_fine_public_s1,TC0009,images/TC0009.jpg,TACO,Metal,recycling,landfill,Glass,0.17065750480651332,2.454005482377397e-06,0.8293399966403143
+dino_public,dinov2_small_fine_public_s1,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,1.0000000001829235,1.256152216588512e-15,5.43915199950885e-08
+dino_public,dinov2_small_fine_public_s1,TC0032,images/TC0032.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9307657644534402,0.02697780542075634,0.04225647134023802
+dino_public,dinov2_small_fine_public_s1,TC0042,images/TC0042.jpg,TACO,Metal,recycling,recycling,Metal,0.9498659345144915,0.001917999514262192,0.04821610341946325
+dino_public,dinov2_small_fine_public_s1,TC0055,images/TC0055.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9986260469468107,1.291204353037756e-05,0.001361074648208671
+dino_public,dinov2_small_fine_public_s1,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999996515888654,1.3755263334608303e-10,3.6002178747246427e-07
+dino_public,dinov2_small_fine_public_s1,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Metal,0.9999758357459996,2.271258765507156e-07,2.3981231100811407e-05
+dino_public,dinov2_small_fine_public_s1,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9882632896464763,2.0460078604760644e-12,0.01173665744073471
+dino_public,dinov2_small_fine_public_s1,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,1.0000000149449066,8.200499040677478e-15,1.6169930687504912e-08
+dino_public,dinov2_small_fine_public_s1,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999992853065229,1.77681263636726e-10,7.297242862192022e-07
+dino_public,dinov2_small_fine_public_s1,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9991737704840489,0.00010939777952501117,0.0007168758529587649
+dino_public,dinov2_small_fine_public_s1,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9917157544825379,3.383953561808539e-08,0.008284236618010254
+dino_public,dinov2_small_fine_public_s1,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,recycling,Cardboard,0.7170407668650114,1.7209885223509747e-08,0.28295925725535653
+dino_public,dinov2_small_fine_public_s1,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9997920400219036,1.3062109220918217e-06,0.00020663031118317576
+dino_public,dinov2_small_fine_public_s1,TC1308,images/TC1308.jpg,TACO,Metal,recycling,recycling,Metal,0.9999079521876848,3.305296756295206e-07,9.176462605322427e-05
+dino_public,dinov2_small_fine_public_s1,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9781588568718007,0.0047646326790413696,0.017076570802601054
+dino_public,dinov2_small_fine_public_s1,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9896370019261269,1.737033307913638e-06,0.010361197906149755
+dino_public,dinov2_small_fine_public_s2,BD-banana-001,images/BD-banana-001.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.6328066865753499,0.19285298883914948,0.1743403558866703
+dino_public,dinov2_small_fine_public_s2,BD-banana-012,images/BD-banana-012.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0005189764712199008,0.9981149919331074,0.0013660051424402297
+dino_public,dinov2_small_fine_public_s2,BD-banana-027,images/BD-banana-027.jpg,BDWaste,Food Organics,compost,compost,Vegetation,0.00016813651879488134,0.9004145809449255,0.09941728958801832
+dino_public,dinov2_small_fine_public_s2,BD-banana-054,images/BD-banana-054.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.004435726079577762,0.9507314264774323,0.04483287054608809
+dino_public,dinov2_small_fine_public_s2,BD-banana-069,images/BD-banana-069.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.00010640379397131028,0.9540358334779739,0.045857685021474026
+dino_public,dinov2_small_fine_public_s2,BD-egg-029,images/BD-egg-029.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9546520891720434,0.03562291744435697,0.00972487790568266
+dino_public,dinov2_small_fine_public_s2,BD-egg-108,images/BD-egg-108.jpg,BDWaste,Food Organics,compost,recycling,Cardboard,0.9967605198326055,5.146717683146562e-06,0.0032343852499252534
+dino_public,dinov2_small_fine_public_s2,BD-lemon-017,images/BD-lemon-017.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.01240485961716331,0.22673958353698254,0.7608556402592512
+dino_public,dinov2_small_fine_public_s2,BD-lemon-033,images/BD-lemon-033.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.0014229282542146393,0.99314829148625,0.005428718138496436
+dino_public,dinov2_small_fine_public_s2,BD-lemon-093,images/BD-lemon-093.jpg,BDWaste,Food Organics,compost,compost,Food Organics,0.4079073512566538,0.5364699791298335,0.05562264130389849
+dino_public,dinov2_small_fine_public_s2,BD-rice-006,images/BD-rice-006.jpg,BDWaste,Food Organics,compost,landfill,Plastic (film),0.0001326217177211042,0.00014108604955254123,0.9997262988290458
+dino_public,dinov2_small_fine_public_s2,FL001,images/FL001.jpg,FLIC,Food Organics,compost,recycling,Plastic (rigid),0.5807329274937274,0.4165254982690385,0.0027415474962708686
+dino_public,dinov2_small_fine_public_s2,FL002,images/FL002.jpg,FLIC,Food Organics,compost,recycling,Plastic (rigid),0.8680230888485312,0.10186389498994686,0.030113121774206775
+dino_public,dinov2_small_fine_public_s2,FL003,images/FL003.jpg,FLIC,Food Organics,compost,compost,Food Organics,9.759070209724996e-05,0.9992830235971724,0.0006193998339938389
+dino_public,dinov2_small_fine_public_s2,FL006,images/FL006.jpg,FLIC,Food Organics,compost,compost,Food Organics,6.305788009175473e-05,0.9998770968300652,5.977417622915482e-05
+dino_public,dinov2_small_fine_public_s2,FL007,images/FL007.jpg,FLIC,Food Organics,compost,compost,Vegetation,0.00014414493122671956,0.9927982836961746,0.007057576523038733
+dino_public,dinov2_small_fine_public_s2,FL008,images/FL008.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.004243972971380572,0.9939675460424837,0.0017884838632653555
+dino_public,dinov2_small_fine_public_s2,FL009,images/FL009.jpg,FLIC,Food Organics,compost,compost,Food Organics,1.360272362660453e-05,0.999182168070184,0.0008041729545311682
+dino_public,dinov2_small_fine_public_s2,FL012,images/FL012.jpg,FLIC,Food Organics,compost,compost,Food Organics,3.911988460947313e-08,0.9999980927761951,1.8300568190993127e-06
+dino_public,dinov2_small_fine_public_s2,FL015,images/FL015.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.0009734456859327167,0.9990125897429838,1.3967789167512734e-05
+dino_public,dinov2_small_fine_public_s2,FL016,images/FL016.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9031473710106184,0.024643246491905302,0.07220935247775184
+dino_public,dinov2_small_fine_public_s2,FL017,images/FL017.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9979862239606234,0.0012407788991026791,0.0007730783159790588
+dino_public,dinov2_small_fine_public_s2,FL022,images/FL022.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.30306066298362566,0.6878497035359032,0.009089583218610642
+dino_public,dinov2_small_fine_public_s2,FL026,images/FL026.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00043861159679181583,0.9995424842481784,1.892283036042386e-05
+dino_public,dinov2_small_fine_public_s2,FL028,images/FL028.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.016918235943535365,0.9829578044118534,0.0001239912164407997
+dino_public,dinov2_small_fine_public_s2,FL029,images/FL029.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.9988456562059582,0.0010150670641451143,0.00013923463800669111
+dino_public,dinov2_small_fine_public_s2,FL033,images/FL033.jpg,FLIC,Food Organics,compost,recycling,Cardboard,0.5862027984112501,0.41331684929355106,0.00048036040607257746
+dino_public,dinov2_small_fine_public_s2,FL034,images/FL034.jpg,FLIC,Food Organics,compost,landfill,Textile Trash,0.029515121335862204,0.2816661743017903,0.6888186512360335
+dino_public,dinov2_small_fine_public_s2,FL036,images/FL036.jpg,FLIC,Food Organics,compost,compost,Food Organics,0.00102029457275421,0.9987191295473394,0.00026066693135362584
+dino_public,dinov2_small_fine_public_s2,TC0092,images/TC0092.jpg,TACO,Food Organics,compost,landfill,Plastic (film),0.057363627398444805,0.0024406368079326057,0.9401957699592458
+dino_public,dinov2_small_fine_public_s2,BD-chips-006,images/BD-chips-006.jpg,BDWaste,Plastic (film),landfill,landfill,Plastic (film),0.015230026053743018,7.641321655427191e-07,0.9847692188248072
+dino_public,dinov2_small_fine_public_s2,BD-chips-033,images/BD-chips-033.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9936013646090487,5.520763366462234e-07,0.006397978708065466
+dino_public,dinov2_small_fine_public_s2,BD-chips-066,images/BD-chips-066.jpg,BDWaste,Plastic (film),landfill,recycling,Cardboard,0.9023911231251986,5.104414384504707e-07,0.09760827985118131
+dino_public,dinov2_small_fine_public_s2,BD-glass-006,images/BD-glass-006.jpg,BDWaste,Glass,landfill,landfill,Plastic (film),0.033480496098746926,0.0001290225545744761,0.9663905791239813
+dino_public,dinov2_small_fine_public_s2,SY012,images/SY012.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Paper,0.98554758254636,6.499144106442145e-06,0.01444593365710034
+dino_public,dinov2_small_fine_public_s2,SY013,images/SY013.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9974688899442299,3.267075783242035e-07,0.002530732598881147
+dino_public,dinov2_small_fine_public_s2,SY014,images/SY014.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9451770803461841,1.3759277450731133e-06,0.05482143789413385
+dino_public,dinov2_small_fine_public_s2,SY017,images/SY017.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.9967196540164878,1.7183013900634592e-08,0.003280237775470596
+dino_public,dinov2_small_fine_public_s2,SY018,images/SY018.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.12371893840631065,2.087169706510572e-08,0.8762810891745446
+dino_public,dinov2_small_fine_public_s2,SY019,images/SY019.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.7933054544363145,4.63286549661629e-09,0.20669454528674724
+dino_public,dinov2_small_fine_public_s2,SY022,images/SY022.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.8366900969099333,5.768451004195541e-06,0.1633042025745135
+dino_public,dinov2_small_fine_public_s2,SY024,images/SY024.jpg,ScanYourTrash,Plastic (film),landfill,recycling,Cardboard,0.7356741899630674,1.0487009038939732e-09,0.2643258614912427
+dino_public,dinov2_small_fine_public_s2,SY043,images/SY043.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Textile Trash,0.0019939178516485967,2.27301924837775e-07,0.9980058694491163
+dino_public,dinov2_small_fine_public_s2,SY044,images/SY044.jpg,ScanYourTrash,Plastic (film),landfill,landfill,Plastic (film),0.017855928581411717,1.7726848544619145e-07,0.9821440788550717
+dino_public,dinov2_small_fine_public_s2,TC0000,images/TC0000.jpg,TACO,Glass,landfill,landfill,Glass,0.16508752964843865,0.0002548965494497679,0.8346575971488406
+dino_public,dinov2_small_fine_public_s2,TC0026,images/TC0026.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.9981464861882898,6.212787582171586e-07,0.0018530264502701899
+dino_public,dinov2_small_fine_public_s2,TC0040,images/TC0040.jpg,TACO,Glass,landfill,recycling,Plastic (rigid),0.9998706805235997,5.135713536219555e-05,7.790472211866017e-05
+dino_public,dinov2_small_fine_public_s2,TC0083,images/TC0083.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.17497849330356985,1.5615313673777997e-06,0.8250199063005734
+dino_public,dinov2_small_fine_public_s2,TC0093,images/TC0093.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),7.383263890048397e-06,2.0858745841678683e-08,0.9999925907030359
+dino_public,dinov2_small_fine_public_s2,TC0698,images/TC0698.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),2.9690543641436307e-05,3.7597752964302344e-06,0.99996651484319
+dino_public,dinov2_small_fine_public_s2,TC0771,images/TC0771.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.015443710712474967,0.0029276720002258116,0.9816286674802264
+dino_public,dinov2_small_fine_public_s2,TC0792,images/TC0792.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.064195518531875,0.0004076072400494013,0.935396929138733
+dino_public,dinov2_small_fine_public_s2,TC0793,images/TC0793.jpg,TACO,Glass,landfill,landfill,Glass,0.3589696052883937,2.2309192218017415e-06,0.641028059784901
+dino_public,dinov2_small_fine_public_s2,TC0799,images/TC0799.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.003270697217352847,3.2141721728606854e-08,0.9967294074127722
+dino_public,dinov2_small_fine_public_s2,TC0819,images/TC0819.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.162585946297213,2.2715330089823071e-07,0.8374138093619923
+dino_public,dinov2_small_fine_public_s2,TC0833,images/TC0833.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.16129805882337678,0.0023177269447245408,0.8363843196830629
+dino_public,dinov2_small_fine_public_s2,TC1129,images/TC1129.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.030643177218735218,0.294064287096262,0.6752924666374582
+dino_public,dinov2_small_fine_public_s2,TC1150,images/TC1150.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.005382922669923573,0.00013409969324129634,0.9944829988953643
+dino_public,dinov2_small_fine_public_s2,TC1167,images/TC1167.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.020421005517114565,0.0004940555630952304,0.9790848179265481
+dino_public,dinov2_small_fine_public_s2,TC1420,images/TC1420.jpg,TACO,Plastic (film),landfill,landfill,Plastic (film),0.10069619145360775,0.009597894611943047,0.889705998772115
+dino_public,dinov2_small_fine_public_s2,BD-can-011,images/BD-can-011.jpg,BDWaste,Metal,recycling,recycling,Metal,0.9994264183408994,5.580414333683503e-07,0.0005729182105739805
+dino_public,dinov2_small_fine_public_s2,BD-can-027,images/BD-can-027.jpg,BDWaste,Metal,recycling,recycling,Metal,1.0000000428645353,2.304822484125793e-12,1.3455937370067525e-10
+dino_public,dinov2_small_fine_public_s2,SY001,images/SY001.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999855178196264,7.067440001284897e-10,1.450719388271563e-05
+dino_public,dinov2_small_fine_public_s2,SY003,images/SY003.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9998442711923303,2.3993839050717725e-05,0.00013173617253414704
+dino_public,dinov2_small_fine_public_s2,SY004,images/SY004.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9821723098779671,3.432271726035163e-08,0.01782773974892171
+dino_public,dinov2_small_fine_public_s2,SY006,images/SY006.jpg,ScanYourTrash,Plastic (rigid),recycling,landfill,Glass,0.06751687314681476,2.1453988438002725e-05,0.9324616392520644
+dino_public,dinov2_small_fine_public_s2,SY009,images/SY009.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.7612807152717886,1.818492815011674e-08,0.23871927771371954
+dino_public,dinov2_small_fine_public_s2,SY011,images/SY011.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9978008534891956,3.306691453985877e-08,0.0021991689048951185
+dino_public,dinov2_small_fine_public_s2,SY025,images/SY025.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Cardboard,0.9988039890304208,6.379242889487102e-05,0.0011321990969008766
+dino_public,dinov2_small_fine_public_s2,SY026,images/SY026.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999916523373145,2.159473449746263e-07,8.1101781466697e-06
+dino_public,dinov2_small_fine_public_s2,SY028,images/SY028.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999645517465154,1.9079972923830013e-05,1.6449359896808513e-05
+dino_public,dinov2_small_fine_public_s2,SY033,images/SY033.jpg,ScanYourTrash,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999989100817082,2.22877111905051e-09,1.0901694060816425e-06
+dino_public,dinov2_small_fine_public_s2,TC0007,images/TC0007.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.8694877903617453,0.022451272801845334,0.10806096655687725
+dino_public,dinov2_small_fine_public_s2,TC0009,images/TC0009.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.8939105574390851,0.0003182134878443321,0.10577128048325335
+dino_public,dinov2_small_fine_public_s2,TC0022,images/TC0022.jpg,TACO,Metal,recycling,recycling,Metal,0.9999971193602963,1.404824728767906e-10,2.9664828153457804e-06
+dino_public,dinov2_small_fine_public_s2,TC0032,images/TC0032.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.6961085083530634,0.28168744686990976,0.02220399031477882
+dino_public,dinov2_small_fine_public_s2,TC0042,images/TC0042.jpg,TACO,Metal,recycling,recycling,Metal,0.9903958452728148,0.003649790392955765,0.005954445894985838
+dino_public,dinov2_small_fine_public_s2,TC0055,images/TC0055.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9942701691437321,0.00010972370864692493,0.005620086798003854
+dino_public,dinov2_small_fine_public_s2,TC0214,images/TC0214.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.999860624809152,5.374166556215698e-08,0.00013934515576607964
+dino_public,dinov2_small_fine_public_s2,TC0753,images/TC0753.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9999716229906426,9.108465386375997e-07,2.74451737256598e-05
+dino_public,dinov2_small_fine_public_s2,TC0794,images/TC0794.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.996165602427962,9.71421147731924e-12,0.0038344131055560726
+dino_public,dinov2_small_fine_public_s2,TC0818,images/TC0818.jpg,TACO,Metal,recycling,recycling,Metal,0.999990989955876,9.08965376925086e-11,9.015872942716614e-06
+dino_public,dinov2_small_fine_public_s2,TC0821,images/TC0821.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9999873724771261,2.2941293448264233e-08,1.2660049653612226e-05
+dino_public,dinov2_small_fine_public_s2,TC0966,images/TC0966.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9985305847567361,0.00047280432829666097,0.000996583833511977
+dino_public,dinov2_small_fine_public_s2,TC1131,images/TC1131.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9517037121682677,2.5958517127833147e-05,0.04827027273142903
+dino_public,dinov2_small_fine_public_s2,TC1155,images/TC1155.jpg,TACO,Plastic (rigid),recycling,recycling,Plastic (rigid),0.9236963087330423,9.217413010631503e-08,0.07630361872202229
+dino_public,dinov2_small_fine_public_s2,TC1171,images/TC1171.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.9995703689018738,5.908528954989833e-07,0.00042918508688671864
+dino_public,dinov2_small_fine_public_s2,TC1308,images/TC1308.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.999856523032955,7.661148586635136e-07,0.00014260126589005218
+dino_public,dinov2_small_fine_public_s2,TC1450,images/TC1450.jpg,TACO,Cardboard,recycling,recycling,Cardboard,0.7090364002506249,0.03294616410857998,0.25801744958152995
+dino_public,dinov2_small_fine_public_s2,TC1483,images/TC1483.jpg,TACO,Metal,recycling,recycling,Plastic (rigid),0.9869950785177934,3.641406740495512e-05,0.012968540512247273

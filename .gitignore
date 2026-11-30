@@ -8,3 +8,9 @@ data/raw/realwaste/realwaste.zip
 data/raw/realwaste/extracted/
 data/raw/ood/hf/
 # the 905 RealWaste images used by the benchmark are force-added (see data/DATA_NOTICE.md)
+
+# External source photos are obtained locally using the published manifests.
+/data/dinov2_compost_train/images/
+/data/dinov2_film_train/images/
+/data/external/images/
+/data/external_followup/images/

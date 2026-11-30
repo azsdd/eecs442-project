@@ -1,0 +1,181 @@
+{
+  "name": "dinov2_small_fine_compost_s1",
+  "config": {
+    "name": "dinov2_small_fine_compost_s1",
+    "backbone": "dinov2_small",
+    "model": "linear",
+    "target": "fine",
+    "extra_splits": [
+      "extra_film"
+    ],
+    "supplement": "data\\dinov2_film_train\\manifest.csv",
+    "film_loss_weight": 0.9608194828033447,
+    "training_views_per_image": 3,
+    "aug": "clean+brightrot",
+    "seed": 1,
+    "epochs": 40,
+    "lr_head": 0.01,
+    "item_loss_weights": {
+      "Cardboard": 1.0763052701950073,
+      "Paper": 1.0763052701950073,
+      "Metal": 1.0763052701950073,
+      "Plastic (rigid)": 1.0763052701950073,
+      "Plastic (film)": 0.9608194828033447,
+      "Glass": 0.8388106822967529,
+      "Miscellaneous Trash": 0.8388106822967529,
+      "Textile Trash": 0.8388106822967529,
+      "Food Organics": 1.1380043029785156,
+      "Vegetation": 1.1380043029785156
+    },
+    "compost_binary_loss": true
+  },
+  "feature_device": "cpu",
+  "n_train": 528,
+  "n_trainable_params": 3850,
+  "train_item_counts": {
+    "Cardboard": 37,
+    "Paper": 38,
+    "Metal": 28,
+    "Plastic (rigid)": 63,
+    "Plastic (film)": 55,
+    "Glass": 56,
+    "Miscellaneous Trash": 44,
+    "Textile Trash": 50,
+    "Food Organics": 80,
+    "Vegetation": 77
+  },
+  "best_epoch": 11,
+  "train_head_s": 1.7719361999999705,
+  "val": {
+    "accuracy": 0.9090909090909091,
+    "macro_f1": 0.9084664514415888,
+    "per_class_recall": {
+      "recycling": 0.8709677419354839,
+      "compost": 0.9705882352941176,
+      "landfill": 0.8823529411764706
+    },
+    "per_class_precision": {
+      "recycling": 0.9,
+      "compost": 0.9705882352941176,
+      "landfill": 0.8571428571428571
+    },
+    "per_class_f1": {
+      "recycling": 0.8852459016393442,
+      "compost": 0.9705882352941176,
+      "landfill": 0.8695652173913043
+    },
+    "confusion_matrix": [
+      [
+        27,
+        0,
+        4
+      ],
+      [
+        0,
+        33,
+        1
+      ],
+      [
+        3,
+        1,
+        30
+      ]
+    ],
+    "n": 99,
+    "fine_accuracy": 0.797979797979798,
+    "film_n": 3,
+    "film_bin_recall": 0.6666666666666666,
+    "film_item_recall": 0.6666666666666666,
+    "rigid_n": 4,
+    "rigid_bin_recall": 1.0,
+    "rigid_item_recall": 1.0
+  },
+  "test": {
+    "accuracy": 0.87,
+    "macro_f1": 0.869072059475497,
+    "per_class_recall": {
+      "recycling": 0.8064516129032258,
+      "compost": 0.9428571428571428,
+      "landfill": 0.8529411764705882
+    },
+    "per_class_precision": {
+      "recycling": 0.8928571428571429,
+      "compost": 0.9428571428571428,
+      "landfill": 0.7837837837837838
+    },
+    "per_class_f1": {
+      "recycling": 0.847457627118644,
+      "compost": 0.9428571428571428,
+      "landfill": 0.8169014084507042
+    },
+    "confusion_matrix": [
+      [
+        25,
+        0,
+        6
+      ],
+      [
+        0,
+        33,
+        2
+      ],
+      [
+        3,
+        2,
+        29
+      ]
+    ],
+    "n": 100,
+    "fine_accuracy": 0.81,
+    "film_n": 6,
+    "film_bin_recall": 0.8333333333333334,
+    "film_item_recall": 0.8333333333333334,
+    "rigid_n": 12,
+    "rigid_bin_recall": 0.9166666666666666,
+    "rigid_item_recall": 0.9166666666666666
+  },
+  "ood_test": {
+    "accuracy": 0.8098591549295775,
+    "macro_f1": 0.8151861244914981,
+    "per_class_recall": {
+      "recycling": 0.9024390243902439,
+      "compost": 0.7906976744186046,
+      "landfill": 0.7586206896551724
+    },
+    "per_class_precision": {
+      "recycling": 0.6491228070175439,
+      "compost": 1.0,
+      "landfill": 0.8627450980392157
+    },
+    "per_class_f1": {
+      "recycling": 0.7551020408163265,
+      "compost": 0.8831168831168831,
+      "landfill": 0.8073394495412844
+    },
+    "confusion_matrix": [
+      [
+        37,
+        0,
+        4
+      ],
+      [
+        6,
+        34,
+        3
+      ],
+      [
+        14,
+        0,
+        44
+      ]
+    ],
+    "n": 142,
+    "fine_accuracy": 0.676056338028169,
+    "film_n": 3,
+    "film_bin_recall": 0.0,
+    "film_item_recall": 0.0,
+    "rigid_n": 9,
+    "rigid_bin_recall": 0.8888888888888888,
+    "rigid_item_recall": 0.8888888888888888
+  }
+}
