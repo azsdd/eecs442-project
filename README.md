@@ -1,18 +1,33 @@
 # Campus Waste Sorting with Vision Transformers (EECS 442)
 
-Photo-based classifier for three U-M campus disposal bins (recycling / compost / landfill), built on a
-pretrained DeiT-Tiny. Trained on reviewed RealWaste images relabeled with U-M "Where to Throw" rules and
-evaluated on a held-out RealWaste split plus a second, different-source test set.
+Photo-based classifier for the three U-M campus disposal bins (recycling, compost, and landfill).
+The default model uses DINOv2-S and a 10-class item head, with bin scores derived from the campus
+rule table. The original DeiT-Tiny experiments remain available as baselines.
+
+## Current model
+
+The CLI and Gradio demo load the `dinov2_small_fine_food_s1` head by default. This checkpoint was
+selected on the original validation split. The first run downloads the pretrained DINOv2-S backbone.
+
+| External test | Macro-F1 (previous → current) | Compost recall (previous → current) | Film sent to recycling (previous → current) |
+| --- | ---: | ---: | ---: |
+| Original 90 images | 0.686 → 0.783 | 58.9% → 86.7% | 34/75 → 29/75 |
+| New 54 images | 0.684 → 0.768 | 63.0% → 87.0% | 14/54 → 14/54 |
+
+Results average three seeds. The original test includes separate FLIC trays from the same source as
+the supplemental food training images. The new set evaluates sources outside that training data.
+See the [full report and reproduction commands](results/external_compost_followup/README.md).
 
 ## Setup
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
-.\.venv\Scripts\python.exe -m pip install timm scikit-learn matplotlib pandas seaborn huggingface_hub gradio pyarrow datasets
+.\.venv\Scripts\python.exe -m pip install "timm==1.0.15" "huggingface_hub>=0.30.2,<1" "gradio>=5,<6" scikit-learn matplotlib pandas seaborn pyarrow datasets
 ```
 
 Scripts are run in isolated mode (`python -I`) because they read downloaded data.
+The optional CLIP comparison also requires `open-clip-torch`.
 
 ## Data
 

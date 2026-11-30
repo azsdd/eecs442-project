@@ -1,9 +1,10 @@
 """Gradio demo (v2): upload a photo -> item type, predicted U-M bin, calibrated class scores, and an
 abstain-with-hints answer when the model is not confident.
 
-  python -I src/demo.py [--engine twostage|direct|clip] [--port 7860]
+  python -I src/demo.py [--engine dinov2|twostage|direct|clip] [--port 7860]
 
 Engines
+  dinov2   : DINOv2-S 10-way item head trained with supplemental leftover photos and campus rules
   twostage : DeiT-Tiny 10-way item head + campus rule table (results/runs/fine_lastblock_brightrot_f1.0_s0)
   direct   : DeiT-Tiny 3-way head, the main model of the report
   clip     : CLIP ViT-B/32 zero-shot item prompts + rule table (no training on waste images)
@@ -24,7 +25,14 @@ import torch
 from PIL import Image
 
 from common import BINS, FINE_CLASSES, FINE_TO_BIN, RUNS
-from predict import BIN_TEXT, load_model, predict_pil
+from predict import BIN_TEXT, DINOV2_ITEM_RUN, load_model, predict_pil
+
+RUN_BY_ENGINE = {
+    "dinov2": DINOV2_ITEM_RUN,
+    "twostage": RUNS / "fine_lastblock_brightrot_f1.0_s0",
+    "direct": RUNS / "lastblock_brightrot_f1.0_s0",
+}
+ENGINES = (*RUN_BY_ENGINE, "clip")
 
 HINTS = {
     frozenset(["recycling", "landfill"]): "Rigid plastic (bottle, tub, cup, clamshell), clean paper, cardboard, cartons and metal cans go to **recycling**. Plastic bags, film, wrappers, chip bags, foam and all glass go to **landfill** on campus.",
@@ -69,7 +77,7 @@ class Engine:
                 self.item_w = torch.stack(ws)
             self.name = f"CLIP {CLIP_MODEL} zero-shot (item prompts + rule table)"
             return
-        run = RUNS / ("fine_lastblock_brightrot_f1.0_s0" if kind == "twostage" else "lastblock_brightrot_f1.0_s0")
+        run = RUN_BY_ENGINE[kind]
         self.model, self.cfg = load_model(run, device)
         self.target = self.cfg.get("target", "bin")
         self.name = f"{run.name} ({'10-way item head + rule table' if self.target == 'fine' else '3-way head'})"
@@ -108,7 +116,7 @@ class Engine:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--engine", choices=["twostage", "direct", "clip"], default="twostage")
+    ap.add_argument("--engine", choices=ENGINES, default="dinov2")
     ap.add_argument("--port", type=int, default=7860)
     ap.add_argument("--share", action="store_true")
     ap.add_argument("--clip_model", default="ViT-B-32", help="open_clip model for the clip engine, e.g. ViT-L-14")
@@ -159,7 +167,7 @@ def main() -> None:
         with gr.Row():
             with gr.Column():
                 inp = gr.Image(type="pil", label="Photo of one item")
-                eng = gr.Dropdown(["twostage", "direct", "clip"], value=args.engine, label="Engine")
+                eng = gr.Dropdown(list(ENGINES), value=args.engine, label="Engine")
                 btn = gr.Button("Sort it", variant="primary")
             with gr.Column():
                 verdict = gr.Markdown()

@@ -20,6 +20,8 @@ from PIL import Image
 from common import BINS, FINE_CLASSES, FINE_TO_BIN, RESULTS, RUNS
 from train import build_model, build_transforms, model_norm, pil_to_tensor256, to_bin_probs
 
+DINOV2_ITEM_RUN = RUNS / "dinov2_small_fine_food_s1"
+
 BIN_TEXT = {
     "recycling": "Recycling bin (paper, cardboard, cartons, metal cans, rigid plastics #1-2, #4-7)",
     "compost": "Compost bin (food scraps incl. meat, napkins, paper towels, BPI-certified ware, plant material)",
@@ -28,6 +30,8 @@ BIN_TEXT = {
 
 
 def default_run() -> Path:
+    if (DINOV2_ITEM_RUN / "metrics.json").is_file() and (DINOV2_ITEM_RUN / "trainable_state.pt").is_file():
+        return DINOV2_ITEM_RUN
     s = RESULTS / "summary.json"
     if s.exists():
         b = json.loads(s.read_text())["best_config"]

@@ -1,0 +1,165 @@
+{
+  "name": "dinov2_small_fine_probe_s1",
+  "config": {
+    "name": "dinov2_small_fine_probe_s1",
+    "backbone": "dinov2_small",
+    "model": "linear",
+    "target": "fine",
+    "extra_splits": [],
+    "film_loss_weight": 1.0,
+    "training_views_per_image": 3,
+    "aug": "clean+brightrot",
+    "seed": 1,
+    "epochs": 40,
+    "lr_head": 0.01
+  },
+  "feature_device": "cpu",
+  "n_train": 461,
+  "n_trainable_params": 3850,
+  "train_item_counts": {
+    "Cardboard": 37,
+    "Paper": 36,
+    "Metal": 26,
+    "Plastic (rigid)": 43,
+    "Plastic (film)": 12,
+    "Glass": 56,
+    "Miscellaneous Trash": 44,
+    "Textile Trash": 50,
+    "Food Organics": 80,
+    "Vegetation": 77
+  },
+  "best_epoch": 2,
+  "train_head_s": 0.7081887999665923,
+  "val": {
+    "accuracy": 0.9191919191919192,
+    "macro_f1": 0.9183598104793758,
+    "per_class_recall": {
+      "recycling": 0.9354838709677419,
+      "compost": 0.9705882352941176,
+      "landfill": 0.8529411764705882
+    },
+    "per_class_precision": {
+      "recycling": 0.8787878787878788,
+      "compost": 0.9428571428571428,
+      "landfill": 0.9354838709677419
+    },
+    "per_class_f1": {
+      "recycling": 0.90625,
+      "compost": 0.9565217391304348,
+      "landfill": 0.8923076923076924
+    },
+    "confusion_matrix": [
+      [
+        29,
+        0,
+        2
+      ],
+      [
+        1,
+        33,
+        0
+      ],
+      [
+        3,
+        2,
+        29
+      ]
+    ],
+    "n": 99,
+    "fine_accuracy": 0.8080808080808081,
+    "film_n": 3,
+    "film_bin_recall": 0.3333333333333333,
+    "film_item_recall": 0.3333333333333333,
+    "rigid_n": 4,
+    "rigid_bin_recall": 1.0,
+    "rigid_item_recall": 1.0
+  },
+  "test": {
+    "accuracy": 0.87,
+    "macro_f1": 0.8674754351821085,
+    "per_class_recall": {
+      "recycling": 0.8387096774193549,
+      "compost": 0.9714285714285714,
+      "landfill": 0.7941176470588235
+    },
+    "per_class_precision": {
+      "recycling": 0.8387096774193549,
+      "compost": 0.9444444444444444,
+      "landfill": 0.8181818181818182
+    },
+    "per_class_f1": {
+      "recycling": 0.8387096774193549,
+      "compost": 0.9577464788732394,
+      "landfill": 0.8059701492537313
+    },
+    "confusion_matrix": [
+      [
+        26,
+        0,
+        5
+      ],
+      [
+        0,
+        34,
+        1
+      ],
+      [
+        5,
+        2,
+        27
+      ]
+    ],
+    "n": 100,
+    "fine_accuracy": 0.83,
+    "film_n": 6,
+    "film_bin_recall": 0.3333333333333333,
+    "film_item_recall": 0.16666666666666666,
+    "rigid_n": 12,
+    "rigid_bin_recall": 0.9166666666666666,
+    "rigid_item_recall": 0.9166666666666666
+  },
+  "ood_test": {
+    "accuracy": 0.823943661971831,
+    "macro_f1": 0.8285493827160494,
+    "per_class_recall": {
+      "recycling": 0.9024390243902439,
+      "compost": 0.8372093023255814,
+      "landfill": 0.7586206896551724
+    },
+    "per_class_precision": {
+      "recycling": 0.6727272727272727,
+      "compost": 0.972972972972973,
+      "landfill": 0.88
+    },
+    "per_class_f1": {
+      "recycling": 0.7708333333333334,
+      "compost": 0.9,
+      "landfill": 0.8148148148148148
+    },
+    "confusion_matrix": [
+      [
+        37,
+        0,
+        4
+      ],
+      [
+        5,
+        36,
+        2
+      ],
+      [
+        13,
+        1,
+        44
+      ]
+    ],
+    "n": 142,
+    "fine_accuracy": 0.676056338028169,
+    "film_n": 3,
+    "film_bin_recall": 0.0,
+    "film_item_recall": 0.0,
+    "rigid_n": 9,
+    "rigid_bin_recall": 0.7777777777777778,
+    "rigid_item_recall": 0.6666666666666666
+  }
+}
