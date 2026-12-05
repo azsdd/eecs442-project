@@ -1,12 +1,12 @@
 """Gradio demo (v2): upload a photo -> item type, predicted U-M bin, calibrated class scores, and an
 abstain-with-hints answer when the model is not confident.
 
-  python -I src/demo.py [--engine dinov2|twostage|direct|clip] [--port 7860]
+  python -I src/demo.py [--engine twostage|direct|dinov2|clip] [--port 7860]
 
-Engines
-  dinov2   : DINOv2-S 10-way item head trained with supplemental leftover photos and campus rules
+Engines (DeiT-Tiny, the proposal's model, is the default)
   twostage : DeiT-Tiny 10-way item head + campus rule table (results/runs/fine_lastblock_brightrot_f1.0_s0)
   direct   : DeiT-Tiny 3-way head, the main model of the report
+  dinov2   : optional extension: DINOv2-S 10-way item head trained with supplemental leftover photos
   clip     : CLIP ViT-B/32 zero-shot item prompts + rule table (no training on waste images)
 Temperature scaling and the abstention threshold (80% coverage) are fitted on the validation split.
 """
@@ -28,9 +28,9 @@ from common import BINS, FINE_CLASSES, FINE_TO_BIN, RUNS
 from predict import BIN_TEXT, DINOV2_ITEM_RUN, load_model, predict_pil
 
 RUN_BY_ENGINE = {
-    "dinov2": DINOV2_ITEM_RUN,
     "twostage": RUNS / "fine_lastblock_brightrot_f1.0_s0",
     "direct": RUNS / "lastblock_brightrot_f1.0_s0",
+    "dinov2": DINOV2_ITEM_RUN,
 }
 ENGINES = (*RUN_BY_ENGINE, "clip")
 
@@ -116,7 +116,7 @@ class Engine:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--engine", choices=ENGINES, default="dinov2")
+    ap.add_argument("--engine", choices=ENGINES, default="twostage")
     ap.add_argument("--port", type=int, default=7860)
     ap.add_argument("--share", action="store_true")
     ap.add_argument("--clip_model", default="ViT-B-32", help="open_clip model for the clip engine, e.g. ViT-L-14")
