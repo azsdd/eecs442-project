@@ -1,0 +1,9 @@
+scene_id,x0,y0,x1,y1,item_type,bin,source_label
+campus_04,195,375,270,445,Paper,landfill,orange paper coffee cup (campus sign: paper cups go to landfill)
+campus_04,325,330,405,395,Miscellaneous Trash,landfill,crumpled foil food wrapper
+campus_04,365,380,435,447,Plastic (rigid),recycling,red plastic party cup
+campus_04,440,352,524,420,Plastic (film),landfill,white plastic bag
+campus_05,418,330,482,425,Cardboard,recycling,cardboard box on dumpster enclosure floor
+campus_05,300,440,370,560,Paper,landfill,pile of paper cups on the floor
+campus_06,340,425,455,489,Plastic (film),landfill,white plastic wrapper at dumpster base
+campus_07,248,145,352,212,Cardboard,recycling,cracker box (paperboard)
