@@ -1,0 +1,101 @@
+cid,orig_class,true,pred,p_recycling,p_compost,p_landfill
+R005,Cardboard,recycling,recycling,0.99996,0.00002,0.00002
+R006,Cardboard,recycling,recycling,0.99769,0.00001,0.00230
+R011,Cardboard,recycling,recycling,0.99997,0.00001,0.00002
+R012,Cardboard,recycling,landfill,0.04303,0.00152,0.95546
+R019,Cardboard,recycling,recycling,0.99997,0.00003,0.00000
+R027,Cardboard,recycling,recycling,0.99999,0.00000,0.00001
+R038,Cardboard,recycling,recycling,0.78859,0.00012,0.21129
+R039,Cardboard,recycling,recycling,0.99993,0.00000,0.00007
+R051,Cardboard,recycling,recycling,0.99928,0.00001,0.00071
+R061,Paper,recycling,landfill,0.36902,0.00008,0.63091
+R067,Paper,recycling,recycling,0.99990,0.00006,0.00004
+R073,Paper,recycling,recycling,0.99990,0.00001,0.00009
+R079,Paper,recycling,recycling,0.99947,0.00002,0.00051
+R081,Paper,recycling,recycling,0.87875,0.00001,0.12124
+R083,Paper,recycling,recycling,0.99994,0.00003,0.00003
+R086,Paper,recycling,recycling,0.99995,0.00001,0.00003
+R092,Paper,recycling,recycling,0.99994,0.00001,0.00005
+R116,Paper,recycling,recycling,0.99964,0.00004,0.00032
+R127,Metal,recycling,recycling,0.99999,0.00001,0.00000
+R183,Plastic,landfill,recycling,0.99998,0.00001,0.00001
+R184,Plastic,landfill,recycling,0.96997,0.00002,0.03001
+R192,Plastic,recycling,landfill,0.01003,0.00003,0.98994
+R197,Plastic,landfill,landfill,0.00448,0.00000,0.99552
+R199,Plastic,recycling,recycling,0.99802,0.00001,0.00198
+R200,Plastic,recycling,recycling,0.99991,0.00006,0.00003
+R202,Plastic,landfill,recycling,0.99988,0.00000,0.00012
+R216,Plastic,recycling,recycling,0.99997,0.00001,0.00002
+R219,Plastic,recycling,recycling,0.99994,0.00002,0.00004
+R224,Plastic,recycling,recycling,0.99980,0.00002,0.00018
+R232,Plastic,recycling,landfill,0.04357,0.00002,0.95641
+R238,Plastic,recycling,recycling,0.99965,0.00002,0.00034
+R242,Plastic,recycling,recycling,0.99978,0.00021,0.00001
+R243,Plastic,recycling,landfill,0.46803,0.00175,0.53022
+R251,Plastic,landfill,landfill,0.05355,0.00016,0.94629
+R254,Plastic,recycling,recycling,0.99997,0.00000,0.00002
+R257,Plastic,recycling,recycling,0.99988,0.00006,0.00006
+R267,Plastic,landfill,recycling,0.99934,0.00011,0.00055
+R276,Glass,landfill,recycling,0.99686,0.00013,0.00300
+R294,Glass,landfill,landfill,0.10150,0.00018,0.89832
+R303,Glass,landfill,landfill,0.00308,0.00014,0.99678
+R307,Glass,landfill,landfill,0.00016,0.00000,0.99984
+R318,Glass,landfill,landfill,0.00010,0.00001,0.99989
+R319,Glass,landfill,landfill,0.00001,0.00000,0.99998
+R321,Glass,landfill,landfill,0.00001,0.00000,0.99999
+R325,Glass,landfill,landfill,0.00001,0.00000,0.99999
+R343,Glass,landfill,landfill,0.00082,0.00070,0.99849
+R345,Miscellaneous Trash,landfill,landfill,0.00003,0.00001,0.99997
+R352,Miscellaneous Trash,landfill,recycling,0.94747,0.00002,0.05251
+R353,Miscellaneous Trash,landfill,landfill,0.00007,0.00001,0.99991
+R359,Miscellaneous Trash,landfill,recycling,0.59894,0.00327,0.39779
+R364,Miscellaneous Trash,landfill,compost,0.00413,0.70435,0.29152
+R394,Miscellaneous Trash,landfill,landfill,0.00998,0.00027,0.98975
+R402,Miscellaneous Trash,landfill,landfill,0.01264,0.00458,0.98278
+R414,Miscellaneous Trash,landfill,compost,0.00078,0.99845,0.00077
+R421,Miscellaneous Trash,landfill,landfill,0.00260,0.00126,0.99614
+R422,Miscellaneous Trash,landfill,landfill,0.01421,0.00443,0.98136
+R441,Textile Trash,landfill,landfill,0.00076,0.00002,0.99921
+R446,Textile Trash,landfill,landfill,0.00000,0.00000,0.99999
+R447,Textile Trash,landfill,landfill,0.00000,0.00000,1.00000
+R454,Textile Trash,landfill,compost,0.00097,0.99853,0.00050
+R465,Textile Trash,landfill,landfill,0.00005,0.00001,0.99994
+R466,Textile Trash,landfill,landfill,0.00001,0.00002,0.99997
+R480,Textile Trash,landfill,landfill,0.00000,0.00000,1.00000
+R482,Textile Trash,landfill,landfill,0.00011,0.00064,0.99926
+R491,Textile Trash,landfill,landfill,0.06840,0.00003,0.93157
+R500,Food Organics,compost,compost,0.00010,0.99990,0.00000
+R501,Food Organics,compost,compost,0.00061,0.99938,0.00000
+R502,Food Organics,compost,compost,0.00052,0.99948,0.00001
+R505,Food Organics,compost,compost,0.00000,0.99999,0.00000
+R507,Food Organics,compost,compost,0.00010,0.99990,0.00000
+R508,Food Organics,compost,compost,0.00008,0.99991,0.00001
+R518,Food Organics,compost,compost,0.00001,0.99999,0.00000
+R533,Food Organics,compost,compost,0.02269,0.97232,0.00498
+R534,Food Organics,compost,compost,0.00001,0.99998,0.00001
+R548,Food Organics,compost,compost,0.00001,0.99998,0.00001
+R551,Food Organics,compost,compost,0.00001,0.99999,0.00000
+R560,Food Organics,compost,compost,0.00002,0.99998,0.00000
+R567,Food Organics,compost,compost,0.00008,0.99991,0.00001
+R584,Food Organics,compost,compost,0.00000,0.99999,0.00001
+R589,Food Organics,compost,compost,0.00028,0.99960,0.00012
+R593,Food Organics,compost,compost,0.00001,0.99998,0.00000
+R598,Food Organics,compost,compost,0.00002,0.99998,0.00000
+R600,Food Organics,compost,compost,0.01056,0.93554,0.05390
+R622,Vegetation,compost,compost,0.00011,0.99989,0.00000
+R640,Vegetation,compost,compost,0.00000,1.00000,0.00000
+R641,Vegetation,compost,compost,0.00002,0.99998,0.00000
+R654,Vegetation,compost,compost,0.00000,0.99999,0.00001
+R655,Vegetation,compost,compost,0.00001,0.99999,0.00000
+R667,Vegetation,compost,compost,0.00001,0.99994,0.00005
+R671,Vegetation,compost,compost,0.00000,1.00000,0.00000
+R672,Vegetation,compost,compost,0.00000,0.99999,0.00001
+R675,Vegetation,compost,compost,0.00000,0.99985,0.00015
+R676,Vegetation,compost,compost,0.00000,1.00000,0.00000
+R693,Vegetation,compost,compost,0.00000,0.99998,0.00002
+R696,Vegetation,compost,compost,0.00000,0.99999,0.00001
+R703,Vegetation,compost,compost,0.00000,0.99999,0.00001
+R706,Vegetation,compost,compost,0.00000,0.99997,0.00003
+R707,Vegetation,compost,compost,0.00000,1.00000,0.00000
+R710,Vegetation,compost,compost,0.00000,1.00000,0.00000
+R716,Vegetation,compost,compost,0.00000,1.00000,0.00000

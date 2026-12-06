@@ -20,12 +20,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import gradio as gr
 import numpy as np
-import pandas as pd
 import torch
 from PIL import Image
 
 from common import BINS, FINE_CLASSES, FINE_TO_BIN, RUNS
-from predict import BIN_TEXT, DINOV2_ITEM_RUN, load_model, predict_pil
+from predict import BIN_TEXT, DINOV2_ITEM_RUN, calibrate_from_val, load_model, predict_pil
 
 RUN_BY_ENGINE = {
     "twostage": RUNS / "fine_lastblock_brightrot_f1.0_s0",
@@ -41,18 +40,6 @@ HINTS = {
 }
 
 
-def fit_temperature(logits: np.ndarray, y: np.ndarray) -> float:
-    grid = np.exp(np.linspace(np.log(0.25), np.log(8.0), 200))
-
-    def nll(T):
-        z = logits / T
-        z = z - z.max(1, keepdims=True)
-        p = np.exp(z) / np.exp(z).sum(1, keepdims=True)
-        return -np.log(np.clip(p[np.arange(len(y)), y], 1e-12, 1)).mean()
-
-    return float(min(grid, key=nll))
-
-
 CLIP_MODEL = "ViT-B-32"  # overridden by --clip_model (ViT-L-14 is the most accurate, ~1.7 GB)
 
 
@@ -63,9 +50,9 @@ class Engine:
         if kind == "clip":
             import open_clip
 
-            from clip_zeroshot import ITEM_PROMPTS, TEMPLATES
+            from clip_zeroshot import ITEM_PROMPTS, TEMPLATES, create_clip
 
-            self.model, _, self.preprocess = open_clip.create_model_and_transforms(CLIP_MODEL, pretrained="openai", device=device)
+            self.model, self.preprocess = create_clip(CLIP_MODEL, "openai", device)
             tok = open_clip.get_tokenizer(CLIP_MODEL)
             with torch.no_grad():
                 ws = []
@@ -81,23 +68,8 @@ class Engine:
         self.model, self.cfg = load_model(run, device)
         self.target = self.cfg.get("target", "bin")
         self.name = f"{run.name} ({'10-way item head + rule table' if self.target == 'fine' else '3-way head'})"
-        val = pd.read_csv(run / "preds_val.csv")
-        if self.target == "fine":
-            logits = np.log(np.clip(val[[f"pf_{k}" for k in range(len(FINE_CLASSES))]].to_numpy(float), 1e-12, 1))
-            y = val["fine_true"].map({c: i for i, c in enumerate(FINE_CLASSES)}).to_numpy()
-        else:
-            logits = np.log(np.clip(val[[f"p_{b}" for b in BINS]].to_numpy(float), 1e-12, 1))
-            y = val["true"].map({b: i for i, b in enumerate(BINS)}).to_numpy()
-        self.temperature = fit_temperature(logits, y)
-        z = logits / self.temperature
-        z = z - z.max(1, keepdims=True)
-        p = np.exp(z) / np.exp(z).sum(1, keepdims=True)
-        if self.target == "fine":
-            pb = np.zeros((len(p), 3))
-            for k, c in enumerate(FINE_CLASSES):
-                pb[:, BINS.index(FINE_TO_BIN[c])] += p[:, k]
-            p = pb
-        self.threshold = float(np.quantile(p.max(1), 0.2))  # abstain on the least confident 20% of validation
+        # abstain on the least confident 20% of validation photos
+        self.temperature, self.threshold = calibrate_from_val(run, self.target, coverage=0.8)
 
     def predict(self, im: Image.Image):
         if self.kind == "clip":

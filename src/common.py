@@ -73,7 +73,9 @@ BACKBONES = {
     "deit_tiny": "deit_tiny_patch16_224.fb_in1k",
     "deit_small": "deit_small_patch16_224.fb_in1k",
     "dinov2_small": "vit_small_patch14_dinov2.lvd142m",
+    # Runs OpenAI's weights with plain GELU. They were trained with QuickGELU; kept because the 2026-11-16 runs used it.
     "clip_b32": "vit_base_patch32_clip_224.openai",
+    "clip_b32_quickgelu": "vit_base_patch32_clip_quickgelu_224.openai",  # same weights, the activation they were trained with
 }
 
 # Fine-grained item classes for the two-stage model (item classifier + campus rule table).

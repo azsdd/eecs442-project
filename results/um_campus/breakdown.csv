@@ -1,0 +1,46 @@
+model,label,scope,n,mean,sd,runs
+deit_direct,DeiT-Tiny 3-way (main model),all,22,0.5303030303030303,0.026243194054073875,3
+deit_direct,DeiT-Tiny 3-way (main model),close-up,17,0.5686274509803922,0.03396178054056623,3
+deit_direct,DeiT-Tiny 3-way (main model),hard,5,0.4000000000000001,0.0,3
+deit_direct,DeiT-Tiny 3-way (main model),recyclables,12,0.8888888888888888,0.048112522432468774,3
+deit_direct,DeiT-Tiny 3-way (main model),compostable paper,7,0.0,0.0,3
+deit_direct,DeiT-Tiny 3-way (main model),plant material,1,1.0,0.0,3
+deit_direct,DeiT-Tiny 3-way (main model),landfill items,2,0.0,0.0,3
+deit_direct,DeiT-Tiny 3-way (main model),unique objects,17,0.5098039215686274,0.03396178054056623,3
+deit_direct,DeiT-Tiny 3-way (main model),macro-F1,22,0.29853643966547194,0.008148088476466519,3
+deit_twostage,DeiT-Tiny item head + rules,all,22,0.5606060606060606,0.02624319405407394,3
+deit_twostage,DeiT-Tiny item head + rules,close-up,17,0.5686274509803922,0.03396178054056623,3
+deit_twostage,DeiT-Tiny item head + rules,hard,5,0.5333333333333333,0.11547005383792512,3
+deit_twostage,DeiT-Tiny item head + rules,recyclables,12,0.8888888888888888,0.048112522432468774,3
+deit_twostage,DeiT-Tiny item head + rules,compostable paper,7,0.0,0.0,3
+deit_twostage,DeiT-Tiny item head + rules,plant material,1,1.0,0.0,3
+deit_twostage,DeiT-Tiny item head + rules,landfill items,2,0.3333333333333333,0.28867513459481287,3
+deit_twostage,DeiT-Tiny item head + rules,unique objects,17,0.5588235294117646,0.02941176470588236,3
+deit_twostage,DeiT-Tiny item head + rules,macro-F1,22,0.3985369546409591,0.08819953653575074,3
+dinov2,DINOv2-S 3-way,all,22,0.6363636363636364,0.0,3
+dinov2,DINOv2-S 3-way,close-up,17,0.7058823529411765,0.0,3
+dinov2,DINOv2-S 3-way,hard,5,0.4000000000000001,0.0,3
+dinov2,DINOv2-S 3-way,recyclables,12,1.0,0.0,3
+dinov2,DINOv2-S 3-way,compostable paper,7,0.0,0.0,3
+dinov2,DINOv2-S 3-way,plant material,1,1.0,0.0,3
+dinov2,DINOv2-S 3-way,landfill items,2,0.5,0.0,3
+dinov2,DINOv2-S 3-way,unique objects,17,0.6470588235294118,0.0,3
+dinov2,DINOv2-S 3-way,macro-F1,22,0.5304659498207885,0.027418964396998372,3
+dino_food,DINOv2-S item head + leftovers,all,22,0.5151515151515151,0.026243194054073875,3
+dino_food,DINOv2-S item head + leftovers,close-up,17,0.5490196078431372,0.03396178054056623,3
+dino_food,DINOv2-S item head + leftovers,hard,5,0.4000000000000001,0.0,3
+dino_food,DINOv2-S item head + leftovers,recyclables,12,0.8611111111111112,0.048112522432468774,3
+dino_food,DINOv2-S item head + leftovers,compostable paper,7,0.0,0.0,3
+dino_food,DINOv2-S item head + leftovers,plant material,1,0.0,0.0,3
+dino_food,DINOv2-S item head + leftovers,landfill items,2,0.5,0.0,3
+dino_food,DINOv2-S item head + leftovers,unique objects,17,0.4901960784313726,0.03396178054056623,3
+dino_food,DINOv2-S item head + leftovers,macro-F1,22,0.33017596140201505,0.015534333703003167,3
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,all,22,0.6363636363636364,0.0,1
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,close-up,17,0.7058823529411765,0.0,1
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,hard,5,0.4,0.0,1
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,recyclables,12,1.0,0.0,1
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,compostable paper,7,0.0,0.0,1
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,plant material,1,1.0,0.0,1
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,landfill items,2,0.5,0.0,1
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,unique objects,17,0.6470588235294118,0.0,1
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,macro-F1,22,0.45502645502645506,0.0,1

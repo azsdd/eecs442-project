@@ -1,0 +1,909 @@
+{
+  "photos": 42,
+  "scored": 22,
+  "no_item_scenes": 19,
+  "bins": {
+    "recycling": 12,
+    "compost": 8,
+    "landfill": 2
+  },
+  "labels": {
+    "deit_direct": "DeiT-Tiny 3-way (main model)",
+    "deit_twostage": "DeiT-Tiny item head + rules",
+    "dinov2": "DINOv2-S 3-way",
+    "dino_food": "DINOv2-S item head + leftovers",
+    "clip_vitl14": "CLIP ViT-L/14 zero-shot + rules"
+  },
+  "breakdown": [
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "all",
+      "n": 22,
+      "mean": 0.5303030303030303,
+      "sd": 0.026243194054073875,
+      "runs": 3
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "close-up",
+      "n": 17,
+      "mean": 0.5686274509803922,
+      "sd": 0.03396178054056623,
+      "runs": 3
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "hard",
+      "n": 5,
+      "mean": 0.4000000000000001,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "recyclables",
+      "n": 12,
+      "mean": 0.8888888888888888,
+      "sd": 0.048112522432468774,
+      "runs": 3
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "compostable paper",
+      "n": 7,
+      "mean": 0.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "plant material",
+      "n": 1,
+      "mean": 1.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "landfill items",
+      "n": 2,
+      "mean": 0.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "unique objects",
+      "n": 17,
+      "mean": 0.5098039215686274,
+      "sd": 0.03396178054056623,
+      "runs": 3
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "scope": "macro-F1",
+      "n": 22,
+      "mean": 0.29853643966547194,
+      "sd": 0.008148088476466519,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "all",
+      "n": 22,
+      "mean": 0.5606060606060606,
+      "sd": 0.02624319405407394,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "close-up",
+      "n": 17,
+      "mean": 0.5686274509803922,
+      "sd": 0.03396178054056623,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "hard",
+      "n": 5,
+      "mean": 0.5333333333333333,
+      "sd": 0.11547005383792512,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "recyclables",
+      "n": 12,
+      "mean": 0.8888888888888888,
+      "sd": 0.048112522432468774,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "compostable paper",
+      "n": 7,
+      "mean": 0.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "plant material",
+      "n": 1,
+      "mean": 1.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "landfill items",
+      "n": 2,
+      "mean": 0.3333333333333333,
+      "sd": 0.28867513459481287,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "unique objects",
+      "n": 17,
+      "mean": 0.5588235294117646,
+      "sd": 0.02941176470588236,
+      "runs": 3
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "scope": "macro-F1",
+      "n": 22,
+      "mean": 0.3985369546409591,
+      "sd": 0.08819953653575074,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "all",
+      "n": 22,
+      "mean": 0.6363636363636364,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "close-up",
+      "n": 17,
+      "mean": 0.7058823529411765,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "hard",
+      "n": 5,
+      "mean": 0.4000000000000001,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "recyclables",
+      "n": 12,
+      "mean": 1.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "compostable paper",
+      "n": 7,
+      "mean": 0.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "plant material",
+      "n": 1,
+      "mean": 1.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "landfill items",
+      "n": 2,
+      "mean": 0.5,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "unique objects",
+      "n": 17,
+      "mean": 0.6470588235294118,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "scope": "macro-F1",
+      "n": 22,
+      "mean": 0.5304659498207885,
+      "sd": 0.027418964396998372,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "all",
+      "n": 22,
+      "mean": 0.5151515151515151,
+      "sd": 0.026243194054073875,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "close-up",
+      "n": 17,
+      "mean": 0.5490196078431372,
+      "sd": 0.03396178054056623,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "hard",
+      "n": 5,
+      "mean": 0.4000000000000001,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "recyclables",
+      "n": 12,
+      "mean": 0.8611111111111112,
+      "sd": 0.048112522432468774,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "compostable paper",
+      "n": 7,
+      "mean": 0.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "plant material",
+      "n": 1,
+      "mean": 0.0,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "landfill items",
+      "n": 2,
+      "mean": 0.5,
+      "sd": 0.0,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "unique objects",
+      "n": 17,
+      "mean": 0.4901960784313726,
+      "sd": 0.03396178054056623,
+      "runs": 3
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "scope": "macro-F1",
+      "n": 22,
+      "mean": 0.33017596140201505,
+      "sd": 0.015534333703003167,
+      "runs": 3
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "all",
+      "n": 22,
+      "mean": 0.6363636363636364,
+      "sd": 0.0,
+      "runs": 1
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "close-up",
+      "n": 17,
+      "mean": 0.7058823529411765,
+      "sd": 0.0,
+      "runs": 1
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "hard",
+      "n": 5,
+      "mean": 0.4,
+      "sd": 0.0,
+      "runs": 1
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "recyclables",
+      "n": 12,
+      "mean": 1.0,
+      "sd": 0.0,
+      "runs": 1
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "compostable paper",
+      "n": 7,
+      "mean": 0.0,
+      "sd": 0.0,
+      "runs": 1
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "plant material",
+      "n": 1,
+      "mean": 1.0,
+      "sd": 0.0,
+      "runs": 1
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "landfill items",
+      "n": 2,
+      "mean": 0.5,
+      "sd": 0.0,
+      "runs": 1
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "unique objects",
+      "n": 17,
+      "mean": 0.6470588235294118,
+      "sd": 0.0,
+      "runs": 1
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "scope": "macro-F1",
+      "n": 22,
+      "mean": 0.45502645502645506,
+      "sd": 0.0,
+      "runs": 1
+    }
+  ],
+  "abstention": [
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "threshold": 0.741118127631151,
+      "item_coverage": 0.8333333333333334,
+      "item_coverage_sd": 0.026243194054073875,
+      "item_accuracy_answered": 0.5643274853801169,
+      "item_accuracy_answered_sd": 0.04307286509548611,
+      "scene_abstain_rate": 0.6140350877192983,
+      "scene_abstain_rate_sd": 0.10956136839295434,
+      "auroc_item_vs_scene": 0.8269537480063797,
+      "auroc_item_vs_scene_sd": 0.022228644122434377,
+      "median_conf_item": 0.8885596153654189,
+      "median_conf_item_sd": 0.023767652971804495,
+      "median_conf_scene": 0.655686476504849,
+      "median_conf_scene_sd": 0.03964662627256719
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "threshold": 0.7046564991926701,
+      "item_coverage": 0.712121212121212,
+      "item_coverage_sd": 0.06943296507508849,
+      "item_accuracy_answered": 0.57703081232493,
+      "item_accuracy_answered_sd": 0.07208464555998753,
+      "scene_abstain_rate": 0.8947368421052632,
+      "scene_abstain_rate_sd": 0.05263157894736842,
+      "auroc_item_vs_scene": 0.8971291866028709,
+      "auroc_item_vs_scene_sd": 0.01868480783709727,
+      "median_conf_item": 0.8305707338415823,
+      "median_conf_item_sd": 0.005744080025371978,
+      "median_conf_scene": 0.5320430405608463,
+      "median_conf_scene_sd": 0.023731606387816673
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "threshold": 0.8508370718084296,
+      "item_coverage": 0.7878787878787877,
+      "item_coverage_sd": 0.02624319405407394,
+      "item_accuracy_answered": 0.6721132897603486,
+      "item_accuracy_answered_sd": 0.04339560846850126,
+      "scene_abstain_rate": 0.8070175438596491,
+      "scene_abstain_rate_sd": 0.030386856273138165,
+      "auroc_item_vs_scene": 0.9027113237639554,
+      "auroc_item_vs_scene_sd": 0.02443628938763086,
+      "median_conf_item": 0.9705023178995074,
+      "median_conf_item_sd": 0.018014778063668368,
+      "median_conf_scene": 0.605303764742548,
+      "median_conf_scene_sd": 0.058881730735255905
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "threshold": 0.7537477929142242,
+      "item_coverage": 0.8333333333333334,
+      "item_coverage_sd": 0.10497277621629562,
+      "item_accuracy_answered": 0.5863678804855276,
+      "item_accuracy_answered_sd": 0.0616458668169713,
+      "scene_abstain_rate": 0.8421052631578947,
+      "scene_abstain_rate_sd": 0.09116056881941456,
+      "auroc_item_vs_scene": 0.9066985645933014,
+      "auroc_item_vs_scene_sd": 0.06038004528288975,
+      "median_conf_item": 0.9304344897361606,
+      "median_conf_item_sd": 0.02643628736090737,
+      "median_conf_scene": 0.6007736932563331,
+      "median_conf_scene_sd": 0.05833325804359052
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "threshold": 0.6,
+      "item_coverage": 0.8636363636363636,
+      "item_coverage_sd": 0.0,
+      "item_accuracy_answered": 0.7368421052631579,
+      "item_accuracy_answered_sd": 0.0,
+      "scene_abstain_rate": 0.631578947368421,
+      "scene_abstain_rate_sd": 0.0,
+      "auroc_item_vs_scene": 0.9330143540669857,
+      "auroc_item_vs_scene_sd": 0.0,
+      "median_conf_item": 0.871411884756526,
+      "median_conf_item_sd": 0.0,
+      "median_conf_scene": 0.5056825838983059,
+      "median_conf_scene_sd": 0.0
+    }
+  ],
+  "consistency": [
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "objects": "bin,card,jug,towel",
+      "pairs": 12,
+      "all_shots_same_bin": 1.0,
+      "all_shots_correct": 0.5
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "objects": "bin,card,jug,towel",
+      "pairs": 12,
+      "all_shots_same_bin": 0.9166666666666666,
+      "all_shots_correct": 0.4166666666666667
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "objects": "bin,card,jug,towel",
+      "pairs": 12,
+      "all_shots_same_bin": 0.9166666666666666,
+      "all_shots_correct": 0.5
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "objects": "bin,card,jug,towel",
+      "pairs": 12,
+      "all_shots_same_bin": 1.0,
+      "all_shots_correct": 0.5
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "objects": "bin,card,jug,towel",
+      "pairs": 4,
+      "all_shots_same_bin": 0.75,
+      "all_shots_correct": 0.5
+    }
+  ],
+  "shift": [
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "shift": "none",
+      "accuracy": 0.5303030303030303,
+      "accuracy_sd": 0.026243194054073875,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "shift": "rot_90_ccw",
+      "accuracy": 0.5606060606060606,
+      "accuracy_sd": 0.02624319405407394,
+      "changed_vs_upright": 0.06060606060606061
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "shift": "rot_90_cw",
+      "accuracy": 0.5454545454545454,
+      "accuracy_sd": 0.04545454545454547,
+      "changed_vs_upright": 0.04545454545454545
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "shift": "rot_180",
+      "accuracy": 0.5454545454545454,
+      "accuracy_sd": 0.04545454545454547,
+      "changed_vs_upright": 0.06060606060606061
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "shift": "bright_0.5",
+      "accuracy": 0.5303030303030303,
+      "accuracy_sd": 0.026243194054073875,
+      "changed_vs_upright": 0.030303030303030304
+    },
+    {
+      "model": "deit_direct",
+      "label": "DeiT-Tiny 3-way (main model)",
+      "shift": "bright_1.5",
+      "accuracy": 0.5454545454545454,
+      "accuracy_sd": 0.04545454545454547,
+      "changed_vs_upright": 0.06060606060606061
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "shift": "none",
+      "accuracy": 0.5606060606060606,
+      "accuracy_sd": 0.02624319405407394,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "shift": "rot_90_ccw",
+      "accuracy": 0.5303030303030303,
+      "accuracy_sd": 0.05248638810814781,
+      "changed_vs_upright": 0.13636363636363635
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "shift": "rot_90_cw",
+      "accuracy": 0.5606060606060607,
+      "accuracy_sd": 0.05248638810814781,
+      "changed_vs_upright": 0.13636363636363635
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "shift": "rot_180",
+      "accuracy": 0.5454545454545454,
+      "accuracy_sd": 0.04545454545454547,
+      "changed_vs_upright": 0.13636363636363635
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "shift": "bright_0.5",
+      "accuracy": 0.5303030303030303,
+      "accuracy_sd": 0.1049727762162956,
+      "changed_vs_upright": 0.07575757575757576
+    },
+    {
+      "model": "deit_twostage",
+      "label": "DeiT-Tiny item head + rules",
+      "shift": "bright_1.5",
+      "accuracy": 0.5606060606060606,
+      "accuracy_sd": 0.05248638810814781,
+      "changed_vs_upright": 0.07575757575757576
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "shift": "none",
+      "accuracy": 0.6363636363636364,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "shift": "rot_90_ccw",
+      "accuracy": 0.5909090909090909,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.04545454545454545
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "shift": "rot_90_cw",
+      "accuracy": 0.5909090909090908,
+      "accuracy_sd": 0.04545454545454547,
+      "changed_vs_upright": 0.06060606060606061
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "shift": "rot_180",
+      "accuracy": 0.5909090909090909,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.04545454545454545
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "shift": "bright_0.5",
+      "accuracy": 0.6363636363636364,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "dinov2",
+      "label": "DINOv2-S 3-way",
+      "shift": "bright_1.5",
+      "accuracy": 0.6363636363636364,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "shift": "none",
+      "accuracy": 0.5151515151515151,
+      "accuracy_sd": 0.026243194054073875,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "shift": "rot_90_ccw",
+      "accuracy": 0.4545454545454546,
+      "accuracy_sd": 0.04545454545454544,
+      "changed_vs_upright": 0.13636363636363638
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "shift": "rot_90_cw",
+      "accuracy": 0.4696969696969697,
+      "accuracy_sd": 0.052486388108147784,
+      "changed_vs_upright": 0.12121212121212122
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "shift": "rot_180",
+      "accuracy": 0.4545454545454546,
+      "accuracy_sd": 0.04545454545454544,
+      "changed_vs_upright": 0.12121212121212122
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "shift": "bright_0.5",
+      "accuracy": 0.5303030303030303,
+      "accuracy_sd": 0.05248638810814781,
+      "changed_vs_upright": 0.030303030303030304
+    },
+    {
+      "model": "dino_food",
+      "label": "DINOv2-S item head + leftovers",
+      "shift": "bright_1.5",
+      "accuracy": 0.5,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.06060606060606061
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "shift": "none",
+      "accuracy": 0.6363636363636364,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "shift": "rot_90_ccw",
+      "accuracy": 0.6363636363636364,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "shift": "rot_90_cw",
+      "accuracy": 0.6363636363636364,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "shift": "rot_180",
+      "accuracy": 0.6363636363636364,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.0
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "shift": "bright_0.5",
+      "accuracy": 0.5909090909090909,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.045454545454545456
+    },
+    {
+      "model": "clip_vitl14",
+      "label": "CLIP ViT-L/14 zero-shot + rules",
+      "shift": "bright_1.5",
+      "accuracy": 0.6363636363636364,
+      "accuracy_sd": 0.0,
+      "changed_vs_upright": 0.045454545454545456
+    }
+  ],
+  "campus_classes": [
+    {
+      "set": "U-M campus photos",
+      "n": 22,
+      "item_table": "10 RealWaste item classes (as released)",
+      "accuracy": 0.6363636363636364,
+      "macro_f1": 0.45502645502645506,
+      "recall_recycling": 1.0,
+      "recall_compost": 0.125,
+      "recall_landfill": 0.5
+    },
+    {
+      "set": "U-M campus photos",
+      "n": 22,
+      "item_table": "+ 3 campus item classes",
+      "accuracy": 0.7727272727272727,
+      "macro_f1": 0.7432306255835668,
+      "recall_recycling": 0.75,
+      "recall_compost": 0.75,
+      "recall_landfill": 1.0
+    },
+    {
+      "set": "RealWaste test",
+      "n": 100,
+      "item_table": "10 RealWaste item classes (as released)",
+      "accuracy": 0.86,
+      "macro_f1": 0.8600369194750231,
+      "recall_recycling": 0.8709677419354839,
+      "recall_compost": 0.9142857142857143,
+      "recall_landfill": 0.7941176470588235
+    },
+    {
+      "set": "RealWaste test",
+      "n": 100,
+      "item_table": "+ 3 campus item classes",
+      "accuracy": 0.81,
+      "macro_f1": 0.8068139710423387,
+      "recall_recycling": 0.7741935483870968,
+      "recall_compost": 0.9428571428571428,
+      "recall_landfill": 0.7058823529411765
+    },
+    {
+      "set": "Proxy new-photo test",
+      "n": 142,
+      "item_table": "10 RealWaste item classes (as released)",
+      "accuracy": 0.9436619718309859,
+      "macro_f1": 0.9452356381148951,
+      "recall_recycling": 0.9512195121951219,
+      "recall_compost": 0.9767441860465116,
+      "recall_landfill": 0.9137931034482759
+    },
+    {
+      "set": "Proxy new-photo test",
+      "n": 142,
+      "item_table": "+ 3 campus item classes",
+      "accuracy": 0.9225352112676056,
+      "macro_f1": 0.9217683841006327,
+      "recall_recycling": 0.8780487804878049,
+      "recall_compost": 0.9767441860465116,
+      "recall_landfill": 0.9137931034482759
+    }
+  ],
+  "campus_classes_items": {
+    "um_02": "Paper",
+    "um_10": "Plastic (rigid)",
+    "um_11": "Plastic (film)",
+    "um_12": "Paper",
+    "um_13": "Napkin or paper towel",
+    "um_14": "Plastic (rigid)",
+    "um_16": "Plastic (film)",
+    "um_17": "Plastic (film)",
+    "um_18": "Plastic (rigid)",
+    "um_19": "Napkin or paper towel",
+    "um_20": "Napkin or paper towel",
+    "um_21": "Paper",
+    "um_22": "Napkin or paper towel",
+    "um_23": "Napkin or paper towel",
+    "um_24": "Napkin or paper towel",
+    "um_31": "Compostable ware",
+    "um_32": "Compostable ware",
+    "um_33": "Cardboard",
+    "um_34": "Cardboard",
+    "um_38": "Vegetation",
+    "um_41": "Paper cup",
+    "um_42": "Paper"
+  },
+  "campus_classes_prompts": {
+    "Napkin or paper towel": {
+      "bin": "compost",
+      "prompts": [
+        "a napkin",
+        "a paper napkin",
+        "a paper towel",
+        "a used paper towel"
+      ]
+    },
+    "Compostable ware": {
+      "bin": "compost",
+      "prompts": [
+        "a compostable plate",
+        "a compostable bowl",
+        "compostable cutlery",
+        "a molded fiber plate"
+      ]
+    },
+    "Paper cup": {
+      "bin": "landfill",
+      "prompts": [
+        "a paper cup",
+        "a paper coffee cup",
+        "a paper hot cup"
+      ]
+    }
+  }
+}

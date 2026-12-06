@@ -10,6 +10,8 @@
 | DINOv2-S (22M) | last-block FT | 1,777,155 | 0.883 ± 0.012 | 0.880 ± 0.013 | 0.866 ± 0.019 | 0.870 ± 0.017 | 37 |
 | CLIP ViT-B/32 (88M) | linear probe | 2,307 | 0.850 ± 0.010 | 0.845 ± 0.011 | 0.854 ± 0.008 | 0.860 ± 0.007 | 30 |
 | CLIP ViT-B/32 (88M) | last-block FT | 7,091,715 | 0.847 ± 0.012 | 0.844 ± 0.012 | 0.885 ± 0.018 | 0.889 ± 0.017 | 32 |
+| CLIP ViT-B/32 + QuickGELU (88M) | linear probe | 2,307 | 0.867 ± 0.006 | 0.862 ± 0.006 | 0.857 ± 0.028 | 0.862 ± 0.026 | 30 |
+| CLIP ViT-B/32 + QuickGELU (88M) | last-block FT | 7,091,715 | 0.867 ± 0.021 | 0.862 ± 0.021 | 0.859 ± 0.043 | 0.864 ± 0.042 | 31 |
 
 ## Item classifier + rule table (two-stage) and CLIP zero-shot
 
@@ -17,12 +19,12 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | DeiT-Tiny, direct 3-way head (main model) | 461 reviewed images | 0.803 ± 0.012 | 0.801 ± 0.011 | 0.768 ± 0.028 | 0.775 ± 0.028 | - |
 | DeiT-Tiny, 10-way item head + rule table | 461 reviewed images | 0.803 ± 0.015 | 0.802 ± 0.015 | 0.786 ± 0.022 | 0.794 ± 0.022 | 0.723 / 0.638 |
-| CLIP ViT-B-16/openai zero-shot, item prompts + rule table | none | 0.790 | 0.794 | 0.859 | 0.862 | 0.700 / 0.796 |
-| CLIP ViT-B-16/openai zero-shot, direct bin prompts | none | 0.620 | 0.518 | 0.704 | 0.709 | - |
-| CLIP ViT-B-32/openai zero-shot, item prompts + rule table | none | 0.790 | 0.794 | 0.880 | 0.881 | 0.680 / 0.789 |
-| CLIP ViT-B-32/openai zero-shot, direct bin prompts | none | 0.540 | 0.453 | 0.585 | 0.542 | - |
-| CLIP ViT-L-14/openai zero-shot, item prompts + rule table | none | 0.870 | 0.867 | 0.951 | 0.952 | 0.810 / 0.894 |
-| CLIP ViT-L-14/openai zero-shot, direct bin prompts | none | 0.630 | 0.515 | 0.683 | 0.674 | - |
+| CLIP ViT-B-16/openai zero-shot, item prompts + rule table | none | 0.840 | 0.842 | 0.887 | 0.889 | 0.750 / 0.831 |
+| CLIP ViT-B-16/openai zero-shot, direct bin prompts | none | 0.610 | 0.510 | 0.683 | 0.686 | - |
+| CLIP ViT-B-32/openai zero-shot, item prompts + rule table | none | 0.770 | 0.775 | 0.887 | 0.890 | 0.660 / 0.796 |
+| CLIP ViT-B-32/openai zero-shot, direct bin prompts | none | 0.570 | 0.476 | 0.585 | 0.535 | - |
+| CLIP ViT-L-14/openai zero-shot, item prompts + rule table | none | 0.860 | 0.860 | 0.944 | 0.945 | 0.810 / 0.880 |
+| CLIP ViT-L-14/openai zero-shot, direct bin prompts | none | 0.630 | 0.516 | 0.655 | 0.653 | - |
 
 Accuracy on campus-rule items (plastic film + glass, bin = landfill by rule), rigid plastic and all other items:
 
@@ -30,8 +32,8 @@ Accuracy on campus-rule items (plastic film + glass, bin = landfill by rule), ri
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Direct 3-way (main model) | 0.39 (n=6) | 0.85 (n=9) | 0.72 (n=12) | 0.83 | 0.00 (n=3) | 0.70 (n=20) | 0.44 (n=9) | 0.80 |
 | Two-stage item + rule | 0.50 (n=6) | 0.67 (n=9) | 0.81 (n=12) | 0.84 | 0.00 (n=3) | 0.75 (n=20) | 0.48 (n=9) | 0.81 |
-| CLIP ViT-B/32 zero-shot items | 0.83 (n=6) | 0.67 (n=9) | 0.83 (n=12) | 0.80 | 0.33 (n=3) | 0.85 (n=20) | 0.67 (n=9) | 0.90 |
-| CLIP ViT-L/14 zero-shot items | 1.00 (n=6) | 0.89 (n=9) | 0.75 (n=12) | 0.86 | 1.00 (n=3) | 0.90 (n=20) | 0.78 (n=9) | 0.96 |
+| CLIP ViT-B/32 zero-shot items | 0.83 (n=6) | 0.67 (n=9) | 0.75 (n=12) | 0.78 | 1.00 (n=3) | 0.75 (n=20) | 0.89 (n=9) | 0.91 |
+| CLIP ViT-L/14 zero-shot items | 0.83 (n=6) | 0.78 (n=9) | 0.92 (n=12) | 0.87 | 1.00 (n=3) | 0.85 (n=20) | 1.00 (n=9) | 0.96 |
 
 ## Augmentation variants (DeiT-Tiny last-block FT, 100% data, 3 seeds)
 

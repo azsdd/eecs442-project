@@ -3,59 +3,59 @@
   "sets": {
     "test": {
       "items": {
-        "accuracy": 0.79,
-        "macro_f1": 0.7944321696862572,
+        "accuracy": 0.84,
+        "macro_f1": 0.8420544733044734,
         "per_class_recall": {
-          "recycling": 0.8387096774193549,
-          "compost": 0.7714285714285715,
-          "landfill": 0.7647058823529411
+          "recycling": 0.9032258064516129,
+          "compost": 0.8285714285714286,
+          "landfill": 0.7941176470588235
         },
         "per_class_precision": {
-          "recycling": 0.7647058823529411,
+          "recycling": 0.8,
           "compost": 1.0,
-          "landfill": 0.6666666666666666
+          "landfill": 0.75
         },
         "per_class_f1": {
-          "recycling": 0.8,
-          "compost": 0.8709677419354839,
-          "landfill": 0.7123287671232876
+          "recycling": 0.8484848484848485,
+          "compost": 0.90625,
+          "landfill": 0.7714285714285715
         },
         "confusion_matrix": [
           [
-            26,
+            28,
             0,
-            5
+            3
           ],
           [
             0,
-            27,
-            8
+            29,
+            6
           ],
           [
-            8,
+            7,
             0,
-            26
+            27
           ]
         ],
         "n": 100,
-        "fine_accuracy": 0.7
+        "fine_accuracy": 0.75
       },
       "bins": {
-        "accuracy": 0.62,
-        "macro_f1": 0.5175278622087133,
+        "accuracy": 0.61,
+        "macro_f1": 0.5100432240020341,
         "per_class_recall": {
           "recycling": 0.967741935483871,
-          "compost": 0.9142857142857143,
+          "compost": 0.8857142857142857,
           "landfill": 0.0
         },
         "per_class_precision": {
-          "recycling": 0.47619047619047616,
-          "compost": 0.9142857142857143,
+          "recycling": 0.46875,
+          "compost": 0.9117647058823529,
           "landfill": 0.0
         },
         "per_class_f1": {
-          "recycling": 0.6382978723404256,
-          "compost": 0.9142857142857143,
+          "recycling": 0.631578947368421,
+          "compost": 0.8985507246376812,
           "landfill": 0.0
         },
         "confusion_matrix": [
@@ -65,8 +65,8 @@
             1
           ],
           [
-            2,
-            32,
+            3,
+            31,
             1
           ],
           [
@@ -80,76 +80,76 @@
     },
     "ood_test": {
       "items": {
-        "accuracy": 0.8591549295774648,
-        "macro_f1": 0.8621370384969124,
+        "accuracy": 0.8873239436619719,
+        "macro_f1": 0.8887094015005254,
         "per_class_recall": {
-          "recycling": 0.8536585365853658,
-          "compost": 0.8604651162790697,
-          "landfill": 0.8620689655172413
+          "recycling": 0.8780487804878049,
+          "compost": 0.9069767441860465,
+          "landfill": 0.8793103448275862
         },
         "per_class_precision": {
-          "recycling": 0.7777777777777778,
-          "compost": 1.0,
-          "landfill": 0.8333333333333334
+          "recycling": 0.8181818181818182,
+          "compost": 0.975,
+          "landfill": 0.8793103448275862
         },
         "per_class_f1": {
-          "recycling": 0.813953488372093,
-          "compost": 0.925,
-          "landfill": 0.847457627118644
+          "recycling": 0.8470588235294118,
+          "compost": 0.9397590361445783,
+          "landfill": 0.8793103448275862
         },
         "confusion_matrix": [
           [
-            35,
+            36,
             0,
-            6
+            5
           ],
           [
             2,
-            37,
-            4
-          ],
-          [
-            8,
-            0,
-            50
-          ]
-        ],
-        "n": 142,
-        "fine_accuracy": 0.795774647887324
-      },
-      "bins": {
-        "accuracy": 0.704225352112676,
-        "macro_f1": 0.708531007828238,
-        "per_class_recall": {
-          "recycling": 0.9512195121951219,
-          "compost": 0.9302325581395349,
-          "landfill": 0.3620689655172414
-        },
-        "per_class_precision": {
-          "recycling": 0.5064935064935064,
-          "compost": 0.975609756097561,
-          "landfill": 0.875
-        },
-        "per_class_f1": {
-          "recycling": 0.6610169491525424,
-          "compost": 0.9523809523809523,
-          "landfill": 0.5121951219512195
-        },
-        "confusion_matrix": [
-          [
             39,
-            0,
             2
           ],
           [
-            2,
+            6,
+            1,
+            51
+          ]
+        ],
+        "n": 142,
+        "fine_accuracy": 0.8309859154929577
+      },
+      "bins": {
+        "accuracy": 0.6830985915492958,
+        "macro_f1": 0.685707365185069,
+        "per_class_recall": {
+          "recycling": 0.975609756097561,
+          "compost": 0.8837209302325582,
+          "landfill": 0.3275862068965517
+        },
+        "per_class_precision": {
+          "recycling": 0.5,
+          "compost": 0.9743589743589743,
+          "landfill": 0.8260869565217391
+        },
+        "per_class_f1": {
+          "recycling": 0.6611570247933884,
+          "compost": 0.926829268292683,
+          "landfill": 0.4691358024691358
+        },
+        "confusion_matrix": [
+          [
             40,
+            0,
             1
           ],
           [
-            36,
+            2,
+            38,
+            3
+          ],
+          [
+            38,
             1,
-            21
+            19
           ]
         ],
         "n": 142

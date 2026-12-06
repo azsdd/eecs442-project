@@ -1,0 +1,6 @@
+model,label,objects,pairs,all_shots_same_bin,all_shots_correct
+deit_direct,DeiT-Tiny 3-way (main model),"bin,card,jug,towel",12,1.0,0.5
+deit_twostage,DeiT-Tiny item head + rules,"bin,card,jug,towel",12,0.9166666666666666,0.4166666666666667
+dinov2,DINOv2-S 3-way,"bin,card,jug,towel",12,0.9166666666666666,0.5
+dino_food,DINOv2-S item head + leftovers,"bin,card,jug,towel",12,1.0,0.5
+clip_vitl14,CLIP ViT-L/14 zero-shot + rules,"bin,card,jug,towel",4,0.75,0.5

@@ -30,7 +30,10 @@ The first run downloads the pretrained DeiT-Tiny weights (`timm/deit_tiny_patch1
 the machine needs internet access to huggingface.co. Only the trained head and last block are stored in
 `results/runs/*/trainable_state.pt`; the frozen backbone comes from the public weights.
 Scripts are run in isolated mode (`python -I`) because they read downloaded data.
-The optional CLIP comparison also requires `open-clip-torch`.
+The optional CLIP comparison also requires `open-clip-torch`. Version 3 or later of that package requires
+timm>=1.0.30, which conflicts with the timm pin. The campus rating gives the same predictions under timm 1.0.15 and
+1.0.31.
+`python -I src/check_env.py` compares the installed versions with `requirements.txt` and runs `pip check`.
 
 ## Data
 
@@ -39,17 +42,41 @@ The optional CLIP comparison also requires `open-clip-torch`.
 - `data/raw/ood/hf/data/train-00000-of-00001.parquet` from the Hugging Face dataset
   `NeoAivara/Waste_Classification_data` (12-class garbage photos) used as the proxy "new photo" test set.
   The 194 proxy candidates are already included as images.
-- `data/campus/`: 10 real campus photos, see the next section.
+- `data/um_campus_photos/`: 42 real campus photos, 22 of them scored single items (next section).
+- `data/campus/`: 10 earlier campus photos of bins and dumpsters, and the label files for both batches.
 
 ## Campus photos
 
-`data/campus/images/` holds 10 photos taken around campus (`data/campus/scenes.csv` says what each shows).
-**They show bins and dumpsters, not single items**, and the classifier takes a single-item photo, so they are not a
-scored test set as they stand. Only photos 04, 05, 06 and 07 contain items you can crop. Photo 10 shows
-the indoor Recycling and Landfill signs and is used as rule evidence (see the report, Section 3).
-Photos 01, 03, 04 and 07 appear to show City of Ann Arbor carts, whose rules can differ from U-M campus rules.
+**Results on real campus photos (2026-12-05).** The test uses the 22 scored single-item photos in
+`data/um_campus_photos/`. Claude labelled them as a first review in `data/campus/um_photos_review.csv`; a team member
+still needs to check them.
 
-To score DeiT-Tiny on real campus items, label crops (or add close-up photos to `data/campus/images/`):
+| Model | Accuracy (22 photos) | Compost recall (8) |
+| --- | --- | --- |
+| DeiT-Tiny 3-way (main model) | 53.0% | 12.5% |
+| DeiT-Tiny item head + rule table | 56.1% | 12.5% |
+| DINOv2-S 3-way | 63.6% | 12.5% |
+| CLIP ViT-L/14 zero-shot + rule table | 63.6% | 12.5% |
+| Always "recycling" | 54.5% | 0% |
+
+Every model misses the napkin, the paper towels and the compostable plates, which RealWaste has no item class for.
+Abstention flags photos with no item in them but not those unknown items. The full analysis is in
+`results/um_campus/README.md` and in Section 9 of the report.
+
+```bash
+python -I src/make_um_manifest.py     # checks data/campus/um_photos_review.csv -> data/campus/um_photos_manifest.csv
+python -I src/eval_external.py --manifest data/campus/um_photos_manifest.csv --out results/um_campus --models deit_direct deit_twostage dinov2 dino_food clip_vitl14
+python -I src/eval_um_photos.py       # categories, abstention, repeat shots, rotation/brightness, campus item classes
+python -I src/figures_um_campus.py    # results/figures/fig_um_campus_*.png
+python -I src/smoke_test_demo.py      # starts the demo and sends photos through every engine
+```
+
+To score more photos, add them to `data/um_campus_photos/`, give each a row in `data/campus/um_photos_review.csv`
+(the bin is a human decision) and rerun the commands above.
+
+**Earlier photos.** `data/campus/images/` holds 10 earlier photos (`data/campus/scenes.csv` says what each shows).
+They show bins and dumpsters, not single items. Photos 01, 03, 04 and 07 appear to show City of Ann Arbor carts,
+whose rules can differ from U-M campus rules. To score items cropped from them:
 
 ```bash
 # 1. fill data/campus/crop_requests.csv (columns: scene_id,x0,y0,x1,y1,item_type,bin,source_label)
@@ -109,7 +136,11 @@ python -I src/demo.py --engine clip --clip_model ViT-L-14     # zero-shot engine
 ```
 
 - `--target fine` trains a 10-way item head (materials with plastic split into rigid / film) and maps it to bins through
-  the campus rule table in `common.py` (`FINE_TO_BIN`); `--backbone` selects DeiT-Tiny/Small, DINOv2-S or CLIP ViT-B/32.
+  the campus rule table in `common.py` (`FINE_TO_BIN`); `--backbone` selects DeiT-Tiny/Small, DINOv2-S or CLIP ViT-B/32
+  (`clip_b32_quickgelu` runs OpenAI's weights with the QuickGELU activation they were trained with; `clip_b32`, used
+  in the 2026-11-16 runs, uses GELU).
+- CLIP zero-shot forces QuickGELU, because open-clip-torch 3 and later no longer does so for OpenAI weights.
+  The CLIP numbers in `results/` were regenerated with it on 2026-12-05 (report, Section 8.3).
 - `demo.py` fits temperature scaling and an abstention threshold (80% coverage) on the validation split and shows
   "what to check" hints when the model is not confident.
 
@@ -137,13 +168,17 @@ The external photos themselves are not committed; `data/DATA_NOTICE.md` lists th
 | landfill | glass (not accepted on campus), plastic film/bags/foam, wrappers, snack bags, textiles, mixed items | OCSI FAQ; campus waste audit |
 
 Batteries / e-waste / aerosols / construction debris are excluded (not bin items).
-Open question: a campus sign (campus_10) lists paper cups under Landfill, and a poster above the bins is headed
-"Recycle Plastic Bags". Check both against current U-M guidance before freezing labels.
+The Planet Blue signs on the campus sorting stations list paper cups under Landfill and napkins and compostable ware
+under Compost. The campus photo labels follow those signs.
+Open question: a poster above the indoor bins is headed "Recycle Plastic Bags", while the signs list plastic bags
+under Landfill. Check this against current U-M guidance before freezing labels.
 
 ## Layout
 
 - `src/` code, `data/reviewed/` candidate lists, review decisions and `splits.csv`, `data/review_sheets/` contact sheets
-- `data/campus/` campus photos, scene descriptions and the crop/label workflow
+- `data/um_campus_photos/` real campus photos; `data/campus/` earlier campus photos, scene descriptions, the label
+  file for the campus photos (`um_photos_review.csv`) and the crop/label workflow
+- `results/um_campus/` campus photo rating and further tests (README inside)
 - `results/runs/<model>_<aug>_f<frac>_s<seed>/` metrics, predictions, trainable weights; `results/figures/` report figures
 - `report/REPORT.md` final report (Markdown copy); the editable version with interactive charts is the Claude Doc
   https://claude.ai/artifact/8HjAba1VnSQBTZdG66xnuq (export to PDF/Word from there)
