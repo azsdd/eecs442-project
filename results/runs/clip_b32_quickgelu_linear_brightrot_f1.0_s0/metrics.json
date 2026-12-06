@@ -1,0 +1,161 @@
+{
+  "name": "clip_b32_quickgelu_linear_brightrot_f1.0_s0",
+  "config": {
+    "model": "linear",
+    "aug": "brightrot",
+    "frac": 1.0,
+    "seed": 0,
+    "backbone": "clip_b32_quickgelu",
+    "target": "bin",
+    "extra_splits": [],
+    "epochs": 40,
+    "bs": 32,
+    "lr_head": 0.001,
+    "lr_block": 0.0001,
+    "wd": 0.05,
+    "label_smoothing": 0.0,
+    "rot_deg": 45.0,
+    "brightness": 0.4,
+    "workers": 4,
+    "name": "clip_b32_quickgelu_linear_brightrot_f1.0_s0",
+    "verbose": false
+  },
+  "device": "cuda",
+  "n_trainable_params": 2307,
+  "n_train": 461,
+  "n_val": 99,
+  "n_test": 100,
+  "n_ood_test": 142,
+  "best_epoch": 17,
+  "epochs": 40,
+  "train_time_s": 21.32401650000247,
+  "train_time_per_epoch_s": 0.5331004125000618,
+  "preload_time_s": 3.300618099994608,
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "mean": [
+    0.48145466,
+    0.4578275,
+    0.40821073
+  ],
+  "std": [
+    0.26862954,
+    0.26130258,
+    0.27577711
+  ],
+  "val": {
+    "accuracy": 0.9090909090909091,
+    "macro_f1": 0.9083829219913504,
+    "per_class_recall": {
+      "recycling": 0.9032258064516129,
+      "compost": 0.9705882352941176,
+      "landfill": 0.8529411764705882
+    },
+    "per_class_precision": {
+      "recycling": 0.875,
+      "compost": 0.9705882352941176,
+      "landfill": 0.8787878787878788
+    },
+    "per_class_f1": {
+      "recycling": 0.8888888888888888,
+      "compost": 0.9705882352941176,
+      "landfill": 0.8656716417910447
+    },
+    "confusion_matrix": [
+      [
+        28,
+        0,
+        3
+      ],
+      [
+        0,
+        33,
+        1
+      ],
+      [
+        4,
+        1,
+        29
+      ]
+    ],
+    "n": 99
+  },
+  "test": {
+    "accuracy": 0.87,
+    "macro_f1": 0.8655474155474155,
+    "per_class_recall": {
+      "recycling": 0.8709677419354839,
+      "compost": 1.0,
+      "landfill": 0.7352941176470589
+    },
+    "per_class_precision": {
+      "recycling": 0.7941176470588235,
+      "compost": 0.9459459459459459,
+      "landfill": 0.8620689655172413
+    },
+    "per_class_f1": {
+      "recycling": 0.8307692307692308,
+      "compost": 0.9722222222222222,
+      "landfill": 0.7936507936507936
+    },
+    "confusion_matrix": [
+      [
+        27,
+        0,
+        4
+      ],
+      [
+        0,
+        35,
+        0
+      ],
+      [
+        7,
+        2,
+        25
+      ]
+    ],
+    "n": 100
+  },
+  "ood_test": {
+    "accuracy": 0.8732394366197183,
+    "macro_f1": 0.8767801857585139,
+    "per_class_recall": {
+      "recycling": 0.8292682926829268,
+      "compost": 0.9767441860465116,
+      "landfill": 0.8275862068965517
+    },
+    "per_class_precision": {
+      "recycling": 0.7727272727272727,
+      "compost": 1.0,
+      "landfill": 0.8571428571428571
+    },
+    "per_class_f1": {
+      "recycling": 0.8,
+      "compost": 0.9882352941176471,
+      "landfill": 0.8421052631578947
+    },
+    "confusion_matrix": [
+      [
+        34,
+        0,
+        7
+      ],
+      [
+        0,
+        42,
+        1
+      ],
+      [
+        10,
+        0,
+        48
+      ]
+    ],
+    "n": 142
+  },
+  "inference": {
+    "gpu_batch64_ms_per_img": 0.3021576562446171,
+    "cpu_single_ms_per_img": 30.40739999996731,
+    "cpu_threads": 14
+  }
+}

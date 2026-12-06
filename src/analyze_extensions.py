@@ -26,7 +26,7 @@ PAL = dict(blue="#2a78d6", orange="#eb6834", aqua="#1baf7a", muted="#c3c2b7", in
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Segoe UI", "DejaVu Sans"], "savefig.dpi": 200,
                      "axes.titlesize": 11, "axes.titleweight": "bold", "legend.frameon": False})
 BACKBONE_LABEL = {"deit_tiny": "DeiT-Tiny (5.7M)", "deit_small": "DeiT-Small (22M)", "dinov2_small": "DINOv2-S (22M)",
-                  "clip_b32": "CLIP ViT-B/32 (88M)"}
+                  "clip_b32": "CLIP ViT-B/32 (88M)", "clip_b32_quickgelu": "CLIP ViT-B/32 + QuickGELU (88M)"}
 
 
 def style(ax):
@@ -46,6 +46,8 @@ def load_runs() -> pd.DataFrame:
             continue
         r = json.loads(m.read_text())
         c = r["config"]
+        if "frac" not in c:  # train_dino_items.py runs, summarised in results/external_compost_followup
+            continue
         rows.append({"name": r["name"], "model": c["model"], "aug": c["aug"], "frac": c["frac"], "seed": c["seed"],
                      "backbone": c.get("backbone", "deit_tiny"), "target": c.get("target", "bin"),
                      "extra": "+".join(c.get("extra_splits", [])) or "none",
@@ -110,7 +112,7 @@ def main() -> None:
     # ---- 1. backbones (aug, 100%, 3-way head, no extra data)
     bb = df[(df.aug == "brightrot") & (df.frac == 1.0) & (df.target == "bin") & (df.extra == "none")]
     bbs = agg(bb, ["backbone", "model"])
-    order = ["deit_tiny", "deit_small", "dinov2_small", "clip_b32"]
+    order = ["deit_tiny", "deit_small", "dinov2_small", "clip_b32", "clip_b32_quickgelu"]
     bbs["order"] = bbs.backbone.map({b: i for i, b in enumerate(order)})
     bbs = bbs.sort_values(["order", "model"], ascending=[True, False])
     md += ["## Backbone study (last-block FT or linear probe, brightness-rotation augmentation, 100% data, 3 seeds)", "",
@@ -122,8 +124,9 @@ def main() -> None:
                   f"{pm(r.ood_f1_mean, r.ood_f1_std)} | {r.cpu_ms_mean:.0f} |")
     out["backbones"] = bbs.drop(columns="order").to_dict(orient="records")
     if len(bbs):
-        fig, ax = plt.subplots(figsize=(9, 4))
-        labels = [f"{BACKBONE_LABEL[r.backbone].split(' (')[0]}\n{'last-block FT' if r.model == 'lastblock' else 'linear probe'}" for r in bbs.itertuples()]
+        fig, ax = plt.subplots(figsize=(max(9, 1.05 * len(bbs)), 4))
+        labels = [f"{BACKBONE_LABEL[r.backbone].split(' (')[0].replace(' + ', chr(10) + '+ ')}\n"
+                  f"{'last-block FT' if r.model == 'lastblock' else 'linear probe'}" for r in bbs.itertuples()]
         x = np.arange(len(bbs))
         w = 0.36
         for k, (key, color, lab) in enumerate([("test", PAL["blue"], "RealWaste test"), ("ood", PAL["orange"], "Proxy new-photo test")]):

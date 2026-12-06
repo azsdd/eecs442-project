@@ -1,0 +1,43 @@
+id,photo,scene_type,description,scored,item,item_type,bin,subset,object_group,rule_evidence,note
+um_01,20261205_170030.jpg,campus scene,"Street corner at dusk: lawn, bare trees, parked cars, low buildings",no,,,,,,,No disposable item in frame.
+um_02,20261205_170042.jpg,item,Torn printed paper (flyer or newsprint) on concrete with two dry leaves,yes,printed paper,Paper,recycling,close-up,,Planet Blue sign (um_06): paper -> Recycling,
+um_03,20261205_170130.jpg,bins,"Outdoor black litter can and blue recycling can by a building entrance; a napkin and a food scrap at the base",no,,,,,,,Bins dominate; the items at the base are too small to score.
+um_04,20261205_170135.jpg,bins,Same two outdoor cans from another angle,no,,,,,,,No single item.
+um_05,20261205_170222.jpg,item,Paper straw wrapper (and a torn end) on a wood-grain table,no,paper straw wrapper,Paper,,,,,"Excluded, rule unverified: the Planet Blue signs list paper under Recycling and wrappers, straws and lids under Landfill; neither clearly covers a paper straw wrapper."
+um_06,20261205_170231.jpg,bins,"Indoor sorting station (Pierpont Commons): Recycling, Landfill, Compost, Recycling, Landfill bins with Planet Blue signs",no,,,,,,,"Rule evidence. Recycling (mixed): paper, cardboard, plastic containers (gallon jug, bottle, tub icons), metal. Landfill: wrappers, straws and lids, plastic bags, paper cups, foam. Compost ('When in doubt, throw it out'): food waste, compostable ware, coffee grounds and filters, napkins."
+um_07,20261205_170245.jpg,bins,"Same sorting station, closer",no,,,,,,,Rule evidence (same signs as um_06).
+um_08,20261205_170343.jpg,bins,Fireside Cafe: Recycling (mixed) and Landfill bins with Planet Blue signs,no,,,,,,,Rule evidence (same sign designs as um_06).
+um_09,20261205_170352.jpg,campus scene,Indoor staircase and hallway with a wet-paint notice,no,,,,,,,No disposable item in frame.
+um_10,20261205_170412.jpg,item,"One-gallon plastic water jug (HDPE), green cap, on a dark table",yes,plastic gallon jug,Plastic (rigid),recycling,close-up,jug,Planet Blue sign: plastic containers (gallon-jug icon) -> Recycling,
+um_11,20261205_170425.jpg,item,Clear plastic grocery bag on a dark table,yes,plastic bag,Plastic (film),landfill,close-up,,Planet Blue sign: plastic bags -> Landfill,
+um_12,20261205_170441.jpg,item,Rolled paper flyer on a wooden shelf next to a DVD case and pamphlets,yes,paper flyer,Paper,recycling,hard,,Planet Blue sign: paper -> Recycling,Other objects share the frame.
+um_13,20261205_170535.jpg,item,Crumpled white paper napkin on a white table,yes,paper napkin,Napkin (no class),compost,close-up,,Planet Blue sign: napkins -> Compost,No class for napkins in the 10-class item table.
+um_14,20261205_170602.jpg,item,Gallon jug with green cap on a window sill at night (label side turned away),yes,plastic gallon jug,Plastic (rigid),recycling,close-up,jug,Planet Blue sign: plastic containers -> Recycling,Very likely the same jug as um_10.
+um_15,20261205_170755.jpg,sign,Building-closed notice on the floor with a yellow plastic chain,no,,,,,,,"A posted notice, not waste."
+um_16,20261205_170816.jpg,item,Looking into a lined bin: crumpled brown paper towels and a blue wrapper below the plastic liner,yes,paper towels in a lined bin,Paper towel (no class),compost,hard,bin,OCSI composting page: paper towels -> Compost,The plastic liner fills most of the frame; label is for the paper towels.
+um_17,20261205_170818.jpg,item,"Same bin, from a step back",yes,paper towels in a lined bin,Paper towel (no class),compost,hard,bin,OCSI composting page: paper towels -> Compost,The plastic liner fills most of the frame.
+um_18,20261205_170857.jpg,item,PET water bottle with cap on a white cafeteria table,yes,plastic water bottle,Plastic (rigid),recycling,close-up,,Planet Blue sign: plastic containers (bottle icon) -> Recycling,
+um_19,20261205_170914.jpg,item,Crumpled brown paper towel printed '100% recycled' on a white table,yes,brown paper towel,Paper towel (no class),compost,close-up,towel,OCSI composting page: paper towels -> Compost,No class for paper towels in the 10-class item table.
+um_20,20261205_170928.jpg,item,"Same paper towel, second shot",yes,brown paper towel,Paper towel (no class),compost,close-up,towel,OCSI composting page: paper towels -> Compost,
+um_21,20261205_171923.jpg,item,Printed hackathon flyer on a wooden desk,yes,paper flyer,Paper,recycling,close-up,,Planet Blue sign: paper -> Recycling,
+um_22,20261205_171930.jpg,item,Blank white card on a wooden desk,yes,white card,Paper,recycling,close-up,card,Planet Blue sign: paper -> Recycling,
+um_23,20261205_171931.jpg,item,"Same card, strongly out of focus",yes,white card,Paper,recycling,hard,card,Planet Blue sign: paper -> Recycling,Blurred.
+um_24,20261205_171934.jpg,item,"Same card, turned slightly",yes,white card,Paper,recycling,close-up,card,Planet Blue sign: paper -> Recycling,
+um_25,20261205_172634.jpg,campus scene,Wet street crossing at night,no,,,,,,,No disposable item in frame.
+um_26,20261205_172639.jpg,campus scene,Stop sign at a crossing at night,no,,,,,,,No disposable item in frame.
+um_27,20261205_172642.jpg,campus scene,Bus-stop sign and lawn at night,no,,,,,,,No disposable item in frame.
+um_28,20261205_172646.jpg,campus scene,Trees and lawn at night with motion blur,no,,,,,,,No disposable item in frame.
+um_29,20261205_172738.jpg,campus scene,Lit building entrance and lawn at night,no,,,,,,,No disposable item in frame.
+um_30,20261205_172741.jpg,campus scene,Building and lamp post at night,no,,,,,,,No disposable item in frame.
+um_31,20261205_174443.jpg,item,Food-soiled molded-fiber plate stamped 'BPI Compostable' on a dark table,yes,compostable plate,Compostable plate (no class),compost,close-up,,Planet Blue sign: compostable ware -> Compost; BPI mark visible,No class for compostable ware in the 10-class item table.
+um_32,20261205_174450.jpg,item,Lightly soiled molded-fiber plate of the same type,yes,compostable plate,Compostable plate (no class),compost,close-up,,Planet Blue sign: compostable ware -> Compost,Different stains from um_31; treated as a second plate.
+um_33,20261205_175535.jpg,item,Torn cardboard shipping box on a wood floor,yes,cardboard box,Cardboard,recycling,close-up,,Planet Blue sign: cardboard -> Recycling,
+um_34,20261205_175559.jpg,item,Open cardboard box with a plastic bag inside,yes,cardboard box,Cardboard,recycling,close-up,,Planet Blue sign: cardboard -> Recycling,Label is for the box (principal item); the bag inside belongs in Landfill.
+um_35,DSCF6572.jpg,wildlife,Two Canada geese grazing on a lawn,no,,,,,,,No disposable item in frame.
+um_36,DSCF6579.jpg,wildlife,Squirrel on a tree trunk with autumn leaves,no,,,,,,,No disposable item in frame.
+um_37,DSCFE6567.jpg,wildlife,Canada goose on a lawn,no,,,,,,,No disposable item in frame.
+um_38,IMG_0937.jpg,item,Fallen oak leaves on grass,yes,fallen leaves,Vegetation,compost,close-up,,OCSI composting page: plant material -> Compost,
+um_39,IMG_0938.jpg,sign,Building name sign on a lawn (Beyster Building),no,,,,,,,No disposable item in frame.
+um_40,IMG_0939.jpg,sign,Building name sign by a sidewalk (Leinweber Building),no,,,,,,,No disposable item in frame.
+um_41,IMG_0945.jpg,item,Paper cup with a holiday print lying on wet pavement among people's shoes,yes,paper cup,Paper cup (no class),landfill,hard,,Planet Blue sign: paper cups -> Landfill,No class for paper cups in the 10-class item table; shoes share the frame.
+um_42,WhatsApp_Image_2026-12-05_at_17.51.22.jpg,item,Small white sheet of paper on a concrete floor,yes,white paper,Paper,recycling,close-up,,Planet Blue sign: paper -> Recycling,

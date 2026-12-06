@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import numpy as np
 import torch
-from PIL import Image
+from PIL import Image, ImageOps
 
 from common import BINS, FINE_CLASSES, FINE_TO_BIN, RESULTS, RUNS
 from train import build_model, build_transforms, model_norm, pil_to_tensor256, to_bin_probs
@@ -71,6 +71,40 @@ def predict_pil(model, im: Image.Image, device: str = "cpu", target: str = "bin"
     return to_bin_probs(p[None], target)[0], p
 
 
+def fit_temperature(logits: np.ndarray, y: np.ndarray) -> float:
+    grid = np.exp(np.linspace(np.log(0.25), np.log(8.0), 200))
+
+    def nll(T):
+        z = logits / T
+        z = z - z.max(1, keepdims=True)
+        p = np.exp(z) / np.exp(z).sum(1, keepdims=True)
+        return -np.log(np.clip(p[np.arange(len(y)), y], 1e-12, 1)).mean()
+
+    return float(min(grid, key=nll))
+
+
+def calibrate_from_val(run_dir: Path, target: str, coverage: float = 0.8) -> tuple[float, float]:
+    """The demo's abstention rule for one run: (temperature, threshold).
+
+    The temperature is fitted on the run's validation predictions; the threshold is the calibrated bin
+    confidence below which the least confident (1 - coverage) of validation photos fall.
+    """
+    import pandas as pd
+
+    val = pd.read_csv(run_dir / "preds_val.csv")
+    if target == "fine":
+        logits = np.log(np.clip(val[[f"pf_{k}" for k in range(len(FINE_CLASSES))]].to_numpy(float), 1e-12, 1))
+        y = val["fine_true"].map({c: i for i, c in enumerate(FINE_CLASSES)}).to_numpy()
+    else:
+        logits = np.log(np.clip(val[[f"p_{b}" for b in BINS]].to_numpy(float), 1e-12, 1))
+        y = val["true"].map({b: i for i, b in enumerate(BINS)}).to_numpy()
+    temperature = fit_temperature(logits, y)
+    z = logits / temperature
+    z = z - z.max(1, keepdims=True)
+    p = to_bin_probs(np.exp(z) / np.exp(z).sum(1, keepdims=True), target)
+    return temperature, float(np.quantile(p.max(1), 1 - coverage))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--image", required=True)
@@ -80,7 +114,8 @@ def main() -> None:
     run_dir = Path(args.run) if args.run else default_run()
     model, cfg = load_model(run_dir)
     target = cfg.get("target", "bin")
-    im = Image.open(args.image)
+    # Phone cameras store most photos sideways with an EXIF orientation tag; the model must see them upright.
+    im = ImageOps.exif_transpose(Image.open(args.image)).convert("RGB")
     probs, head = predict_pil(model, im, target=target)
     k = int(probs.argmax())
     print(f"model: {run_dir.name}")

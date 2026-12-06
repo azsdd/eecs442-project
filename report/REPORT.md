@@ -6,7 +6,7 @@ Congxian Zhou, Minahil Chaudhry, Wenyan Zhu, Deborah Sonoiki · EECS 442 · 2026
 
 ## Abstract
 
-We ask whether a waste classifier trained on public photos can sort everyday items into the three U-M campus bins (recycling, compost, landfill) and still work on photos from a different source. We relabel 660 reviewed RealWaste images with U-M Where to Throw rules (on campus, glass and plastic film go to landfill), split them 461/99/100 with near-duplicates kept together, and build a 142-image proxy test set of web photos with different backgrounds in place of the planned campus photos. Later additions are a 90-image external set from four other public sources, on which DeiT-Tiny reaches only 0.57 to 0.60 accuracy (Section 8.8), and 10 real campus photos of bins and dumpsters, which are not single-item photos and so serve only as a qualitative check and as rule evidence (Section 3). On a pretrained DeiT-Tiny we compare a linear probe with fine-tuning of the last transformer block, with and without brightness-rotation augmentation, on 25% and 100% of the training data, over three seeds. The best model (last-block fine-tuning, augmentation, all data) reaches 0.80 accuracy and 0.80 macro-F1 on the RealWaste test split and 0.77 accuracy and 0.78 macro-F1 on the proxy set, at 15 ms per image on a CPU. Fine-tuning, augmentation and more data each help the new-photo set more than the original one (+0.03, +0.02 and +0.05 macro-F1 versus +0.01, +0.02 and +0.02). The remaining errors concentrate on items whose campus bin contradicts their material (plastic bags and film, glass bottles), which the model confidently calls recyclable. Beyond the proposal, a DINOv2-S backbone adapted the same way reaches 0.88 and 0.87, CLIP ViT-L/14 used zero-shot as an item recogniser behind the campus rule table reaches 0.87 and 0.95 without any waste training, and abstaining on the least confident 20% of photos lifts accuracy on the answered photos to between 0.88 and 0.95; background-swap augmentation and 19 targeted film annotations did not help. A Gradio demo returns the item type, the bin and calibrated class scores for an uploaded photo, and abstains with a hint when unsure.
+We ask whether a waste classifier trained on public photos can sort everyday items into the three U-M campus bins (recycling, compost, landfill) and still work on photos from a different source. We relabel 660 reviewed RealWaste images with U-M Where to Throw rules (on campus, glass and plastic film go to landfill), split them 461/99/100 with near-duplicates kept together, and build a 142-image proxy test set of web photos with different backgrounds in place of the planned campus photos. Later additions are a 90-image external set from four other public sources, on which DeiT-Tiny reaches only 0.57 to 0.60 accuracy (Section 8.8), and 22 scored photos of single items taken on campus (Section 9). On a pretrained DeiT-Tiny we compare a linear probe with fine-tuning of the last transformer block, with and without brightness-rotation augmentation, on 25% and 100% of the training data, over three seeds. The best model (last-block fine-tuning, augmentation, all data) reaches 0.80 accuracy and 0.80 macro-F1 on the RealWaste test split and 0.77 accuracy and 0.78 macro-F1 on the proxy set, at 15 ms per image on a CPU. Fine-tuning, augmentation and more data each help the new-photo set more than the original one (+0.03, +0.02 and +0.05 macro-F1 versus +0.01, +0.02 and +0.02). The remaining errors concentrate on items whose campus bin contradicts their material (plastic bags and film, glass bottles), which the model confidently calls recyclable. Beyond the proposal, a DINOv2-S backbone adapted the same way reaches 0.88 and 0.87, CLIP ViT-L/14 used zero-shot as an item recogniser behind the campus rule table reaches 0.86 and 0.94 without any waste training, and abstaining on the least confident 20% of photos lifts accuracy on the answered photos to between 0.88 and 0.95; background-swap augmentation and 19 targeted film annotations did not help. On the campus photos, the five systems tested score 0.52 to 0.64, close to the 0.55 of always answering recycling. All of them sort most recyclables, and all of them miss every napkin, paper towel and compostable plate, items with no class in the RealWaste item table. A Gradio demo returns the item type, the bin and calibrated class scores for an uploaded photo, and abstains with a hint when unsure.
 
 ## 1. Introduction
 
@@ -54,7 +54,18 @@ The benchmark is 660 reviewed RealWaste images relabeled into U-M bins, plus a 1
 
 **Second test set (proxy for campus photos).** No campus photos were available for this run, so the second test set is drawn from a different public source: the 12-class garbage classification set of web photos with varied backgrounds and lighting [10]. We sampled 194 candidates over 11 classes (battery excluded as hazardous), mapped them to bins (biological to compost; cardboard, paper, plastic, metal to recycling; glass, trash, clothes, shoes to landfill) and applied the same review. 142 images were kept: 41 recycling, 43 compost, 58 landfill, with 4 relabeled (three plastic bags and wrappers to landfill, one apple core to compost) and 52 excluded (produce still growing, market piles, product sets, 3D renders, hands in frame). These are cleaner, more product-like photos than a phone snapshot on campus, so the gap we measure is a lower bound on the real campus shift.
 
-**Campus photos.** The team photographed 10 scenes around campus (`data/campus/`, one row each in `scenes.csv`). All ten show bins or dumpsters (one is an indoor sorting station with signs) and none is a close-up of a single item, so they cannot be scored against the item classifier as they stand. Four of them (photos 04 to 07) contain items that can be cropped; `src/make_campus_crops.py` turns hand-labeled crops into a manifest that `src/eval_external.py` evaluates with the three DeiT-Tiny seeds. No crops have been labeled yet, so **no campus accuracy is reported here.** Photos 01, 03, 04 and 07 appear to show City of Ann Arbor carts, whose rules can differ from the U-M campus rules used for our labels. The indoor station (photo 10) is useful as rule evidence: its signs, as read from the photo, list paper, cardboard, plastic containers and metal under Recycling, and wrappers, straws and lids, plastic bags, paper cups and foam under Landfill. That matches the rule table above except for paper cups, which the ten-class item table has no class for, and a poster headed "Recycle Plastic Bags" hangs above the bins, so the plastic-film rule should be rechecked against current U-M guidance.
+**Campus photos.** The team took two batches of photos on campus.
+
+- **First batch (10 photos).** These are in `data/campus/`, one row each in `scenes.csv`. They show bins and dumpsters, not single items, so they are not scored. Photos 01, 03, 04 and 07 appear to show City of Ann Arbor carts, whose rules can differ from U-M's.
+- **Second batch (42 photos).** These are in `data/um_campus_photos/`, added 2026-12-05. They include 23 single-item photos, 22 of which are scored in Section 9.
+
+Both batches show Planet Blue signs on the sorting stations at Pierpont Commons and Fireside Cafe:
+
+- Recycling: paper, cardboard, plastic containers and metal.
+- Landfill: wrappers, straws and lids, plastic bags, paper cups and foam.
+- Compost: food waste, compostable ware, coffee grounds and filters, and napkins.
+
+These lists match the rule table above. Napkins, paper towels, compostable ware and paper cups, however, have no class in the ten-class item table. A poster headed "Recycle Plastic Bags" also hangs above the indoor bins in the first batch, so the plastic-film rule should be rechecked against current U-M guidance.
 
 ## 4. Experimental Setup
 
@@ -143,11 +154,13 @@ The demo takes one uploaded photo and returns the item type, the predicted bin, 
 
 Only the trained head and last block are stored per run (about 1.8 MB for DeiT-Tiny); the demo rebuilds the backbone from public weights and loads those parameters on top. Temperature scaling and the abstention threshold are fitted on the validation split when an engine loads. Single-image CPU latency is 15 ms for DeiT-Tiny and about 35 ms for the larger backbones, so the demo runs on a laptop without a GPU.
 
+Phone photos are stored sideways with an EXIF orientation tag. The Gradio page always applied the tag; `predict.py` now does as well. Before this revision, `predict.py` gave a different bin from the corrected path on 10 to 12 of 35 raw campus phone photos (Section 9). `src/smoke_test_demo.py` starts the demo and sends photos through every engine; it passes with gradio 5.50 (inside the range `requirements.txt` allows) and with gradio 6.32.
+
 ![Demo output](../results/figures/demo_example_cli.png)
 
 ## 8. Extensions beyond the proposal
 
-Three changes outside the proposal's frame move accuracy far more than any factor inside it. A stronger pretrained backbone (DINOv2-S, last block fine-tuned the same way) reaches 0.88 on RealWaste and 0.87 on the proxy set; an open-vocabulary model used as an item recogniser behind the campus rule table (CLIP ViT-L/14, zero-shot, no waste training at all) reaches 0.87 and 0.95; and abstaining on the least confident 20% of photos lifts the accuracy of the answered photos to between 0.88 and 0.95. Two other ideas did not help: background-swap augmentation and a batch of 19 targeted plastic-film annotations. Full tables: `results/extensions_summary.md`.
+Three changes outside the proposal's frame move accuracy far more than any factor inside it. A stronger pretrained backbone (DINOv2-S, last block fine-tuned the same way) reaches 0.88 on RealWaste and 0.87 on the proxy set; an open-vocabulary model used as an item recogniser behind the campus rule table (CLIP ViT-L/14, zero-shot, no waste training at all) reaches 0.86 and 0.94; and abstaining on the least confident 20% of photos lifts the accuracy of the answered photos to between 0.88 and 0.95. Two other ideas did not help: background-swap augmentation and a batch of 19 targeted plastic-film annotations. Full tables: `results/extensions_summary.md`.
 
 **8.1 Item classifier + rule table.** A 10-way item head (nine RealWaste materials with plastic split into rigid and film) mapped to bins through the campus rule table gives the same in-distribution accuracy (0.803 ± 0.015) and a small, not significant gain on the proxy set (0.786 ± 0.022, +1.8 points, 95% CI −1.9 to +5.9). The bin decision becomes auditable, the rule table can change without retraining, and confidence ranks errors better (accuracy on the 80% most confident RealWaste photos 0.91 vs 0.88). Item accuracy: 0.72 RealWaste, 0.64 proxy.
 
@@ -163,24 +176,40 @@ Three changes outside the proposal's frame move accuracy far more than any facto
 | DINOv2-S (22M) | last-block FT | 1,777,155 | 0.883 ± 0.012 | 0.880 ± 0.013 | 0.866 ± 0.019 | 0.870 ± 0.017 | 37 |
 | CLIP ViT-B/32 (88M) | linear probe | 2,307 | 0.850 ± 0.010 | 0.845 ± 0.011 | 0.854 ± 0.008 | 0.860 ± 0.007 | 30 |
 | CLIP ViT-B/32 (88M) | last-block FT | 7,091,715 | 0.847 ± 0.012 | 0.844 ± 0.012 | 0.885 ± 0.018 | 0.889 ± 0.017 | 32 |
+| CLIP ViT-B/32 + QuickGELU (88M) | linear probe | 2,307 | 0.867 ± 0.006 | 0.862 ± 0.006 | 0.857 ± 0.028 | 0.862 ± 0.026 | 30 |
+| CLIP ViT-B/32 + QuickGELU (88M) | last-block FT | 7,091,715 | 0.867 ± 0.021 | 0.862 ± 0.021 | 0.859 ± 0.043 | 0.864 ± 0.042 | 31 |
 
 ![Backbones](../results/figures/fig_backbones.png)
 
-DINOv2-S fine-tuned adds +8.0 accuracy points on RealWaste (95% CI +3.3 to +13.3) and +9.9 on the proxy set (+3.3 to +16.2); CLIP ViT-B/32 fine-tuned is the best trained model on the proxy set (+11.7, CI +5.9 to +17.8). The cost is 2 to 2.5x the CPU latency.
+DINOv2-S fine-tuned adds +8.0 accuracy points on RealWaste (95% CI +3.3 to +13.3) and +9.9 on the proxy set (+3.3 to +16.2). The cost is 2 to 2.5x the CPU latency.
+
+The first two CLIP ViT-B/32 rows ran OpenAI's weights with GELU (timm's `vit_base_patch32_clip_224.openai`), but those weights were trained with QuickGELU. The last two rows rerun the same recipe with QuickGELU (`--backbone clip_b32_quickgelu`, 2026-12-05):
+
+- Both adaptations score 0.867 on RealWaste.
+- On the proxy set they score 0.857 and 0.859.
+
+The fine-tuned GELU model's proxy lead (+11.7 over the main model, CI +5.9 to +17.8) therefore depends on the activation. With QuickGELU, CLIP ViT-B/32 is level with DINOv2-S on the proxy set (0.866).
 
 **8.3 CLIP zero-shot with item prompts.** CLIP names the item (4 templates x 4 to 7 phrasings per class) and the rule table assigns the bin; direct bin prompts were tried as a control.
 
 | CLIP model (OpenAI weights) | Prompt design | RealWaste acc / F1 | Proxy acc / F1 | Item accuracy (RW / proxy) |
 | --- | --- | --- | --- | --- |
-| ViT-B/32 | item prompts + rule table | 0.790 / 0.794 | 0.880 / 0.881 | 0.68 / 0.79 |
-| ViT-B/16 | item prompts + rule table | 0.790 / 0.794 | 0.859 / 0.862 | 0.70 / 0.80 |
-| ViT-L/14 | item prompts + rule table | 0.870 / 0.867 | 0.951 / 0.952 | 0.81 / 0.89 |
-| ViT-B/32 | direct bin prompts | 0.540 / 0.453 | 0.585 / 0.542 | - |
-| ViT-L/14 | direct bin prompts | 0.630 / 0.515 | 0.683 / 0.674 | - |
+| ViT-B/32 | item prompts + rule table | 0.770 / 0.775 | 0.887 / 0.890 | 0.66 / 0.80 |
+| ViT-B/16 | item prompts + rule table | 0.840 / 0.842 | 0.887 / 0.889 | 0.75 / 0.83 |
+| ViT-L/14 | item prompts + rule table | 0.860 / 0.860 | 0.944 / 0.945 | 0.81 / 0.88 |
+| ViT-B/32 | direct bin prompts | 0.570 / 0.476 | 0.585 / 0.535 | - |
+| ViT-L/14 | direct bin prompts | 0.630 / 0.516 | 0.655 / 0.653 | - |
 
-ViT-L/14 is +18.3 points over the main model on the proxy set (CI +11.7 to +24.9) and +8.5 over DINOv2-S fine-tuned (CI +3.1 to +14.1), with no significant difference on RealWaste. It sorts every plastic-film item and 89 to 90% of the glass correctly:
+ViT-L/14 is +17.6 points over the main model on the proxy set (CI +10.8 to +24.2) and +7.7 over DINOv2-S fine-tuned (CI +1.9 to +13.6). On RealWaste the difference is not significant (+5.7 over the main model, CI −2.3 to +14.0). It sorts 8 of the 9 plastic-film items (5 of 6 RealWaste, 3 of 3 proxy) and 78 to 85% of the glass correctly:
 
 ![Rule items](../results/figures/fig_rule_items.png)
+
+These zero-shot numbers use QuickGELU, the activation OpenAI's CLIP weights were trained with. open-clip-torch 3 and later no longer switches it on for those weights. The 2026-11-16 version of this table was computed without it:
+
+- ViT-L/14 then scored 0.870 on RealWaste and 0.951 on the proxy set.
+- ViT-B/32 then scored 0.790 and 0.880.
+
+`src/clip_zeroshot.py` now forces QuickGELU. The external-set CLIP result in Section 8.8 was computed with open-clip-torch 2.32, which builds the model correctly.
 
 **8.4 Calibration and abstention.** Temperature scaling (T fitted on validation; 1.4 for the main model) lowers ECE from 0.087 to 0.061 (RealWaste) and 0.076 to 0.064 (proxy). Answering only the 80% most confident photos:
 
@@ -230,19 +259,101 @@ DeiT-Tiny falls 20 to 24 accuracy points from the RealWaste test split (0.80) an
 
 The 90-image set contains FLIC photos from the same source as the added food crops (different trays and files), so that row is not a clean held-out result; the 54-image set is. This head is an extension and not the proposal's DeiT-Tiny model, and DeiT-Tiny has not yet been run on the 54-image set (`python -I src/eval_external.py --manifest data/external_followup/manifest.csv --models deit_direct deit_twostage`, after downloading the images listed in its manifest).
 
-## 9. Limitations and Future Work
+## 9. Real campus photos
 
-- **No scored campus photos.** The proposal's central question is answered with two non-campus sets, the 142-image proxy set and the 90-image external set (Section 8.8), plus 10 campus photos that show bins and dumpsters rather than single items. The measured shift is therefore not the campus shift. `src/make_campus_crops.py` and `src/eval_external.py` are ready to score hand-labeled item crops from those photos or from new close-ups; collecting about 90 labeled campus items, checked by two members, is the first thing to add. Some photos appear to show City of Ann Arbor carts, whose rules can differ from U-M's.
-- **Rules to recheck.** A campus sign photographed beside the indoor bins lists paper cups under Landfill, but the ten-class item table has no paper-cup class, and a poster headed "Recycle Plastic Bags" hangs above the bins. Plastic film is the rule behind the largest errors in this report, so it should be checked against current U-M guidance before the labels are frozen.
+On 22 scored photos of single items taken on campus, the five systems tested score 0.52 to 0.64. Always answering recycling would score 0.55 on this mix, because 12 of the 22 items are recyclable. Every system sorts most recyclables, and every system misses all seven compostable paper items (a napkin, paper towels and compostable plates). None of those items has a class in the RealWaste item table. Details and reproduction: `results/um_campus/README.md`.
+
+**Test set.** The 42 photos in `data/um_campus_photos/` fall into three groups:
+
+- **22 scored single items:** 12 recycling, 8 compost and 2 landfill; 17 close-ups and 5 hard shots (far away, blurred or inside a bin).
+- **19 photos with no item to sort:** bins, campus scenes, signs and wildlife.
+- **1 excluded item:** a paper straw wrapper whose bin the signs do not settle.
+
+Four objects appear in two or three shots, so the 22 photos show 17 distinct objects. Bins follow the Planet Blue signs (Section 3) and the OCSI composting page [5]. Claude made the labels as a first review (`data/campus/um_photos_review.csv`); no team member has checked them yet. The trained systems use their three released seeds; CLIP is one zero-shot run.
+
+| System | Accuracy (22 photos) | Macro-F1 | Recycling recall (12) | Compost recall (8) | Landfill recall (2) |
+| --- | --- | --- | --- | --- | --- |
+| DeiT-Tiny 3-way (main model) | 0.530 ± 0.026 | 0.30 | 0.89 | 0.13 | 0.00 |
+| DeiT-Tiny item head + rule table | 0.561 ± 0.026 | 0.40 | 0.89 | 0.13 | 0.33 |
+| DINOv2-S 3-way | 0.636 ± 0.000 | 0.53 | 1.00 | 0.13 | 0.50 |
+| DINOv2-S item head + leftovers (Section 8.9) | 0.515 ± 0.026 | 0.33 | 0.86 | 0.00 | 0.50 |
+| CLIP ViT-L/14 zero-shot + rule table | 0.636 | 0.46 | 1.00 | 0.13 | 0.50 |
+| Always "recycling" (reference) | 0.545 | 0.24 | 1.00 | 0.00 | 0.00 |
+
+![Every scored campus photo with each system's verdict](../results/figures/fig_um_campus_photos.png)
+
+![Accuracy by item category](../results/figures/fig_um_campus_categories.png)
+
+**Where the errors are.** The item heads show what the models see:
+
+- **Napkin and paper towels.** The DeiT-Tiny item head calls them Paper, so they go to recycling. CLIP calls them Plastic (film), so they go to landfill.
+- **Compostable plates.** Every item head calls both BPI-marked plates Plastic (rigid), so they go to recycling.
+- **Paper cup.** CLIP calls it Plastic (rigid) and the DINOv2-S item head calls it Metal, so both send it to recycling.
+- **Plastic water bottle.** DeiT-Tiny calls it Glass, with 0.92 to 0.97 confidence, so it goes to landfill. This is the confusion of clean proxy-set bottles in Section 6.
+
+On the 14 photos of items that do have a class, the systems score 0.81 to 1.00. Always answering recycling would score 0.86 there, since 12 of the 14 are recyclables. On the 8 photos of items with no class, the systems score 0 to 0.08. The five hard shots score 0.40 to 0.53, against 0.55 to 0.71 for the close-ups.
+
+**Abstention does not catch unknown items.** This test applies the demo's rule to all 41 photos that are not excluded. The rule uses temperature scaling and a threshold that keeps 80% of validation photos; CLIP uses a fixed 0.6.
+
+| System | Item photos answered | Accuracy when answered | No-item photos abstained | AUROC, item vs no-item |
+| --- | --- | --- | --- | --- |
+| DeiT-Tiny 3-way (main model) | 0.83 | 0.56 | 0.61 | 0.83 |
+| DeiT-Tiny item head + rule table | 0.71 | 0.58 | 0.89 | 0.90 |
+| DINOv2-S 3-way | 0.79 | 0.67 | 0.81 | 0.90 |
+| DINOv2-S item head + leftovers | 0.83 | 0.59 | 0.84 | 0.91 |
+| CLIP ViT-L/14 zero-shot + rule table | 0.86 | 0.74 | 0.63 | 0.93 |
+
+Confidence separates photos with no item from item photos, and the rule abstains on 61 to 89% of the photos with no item. It does not flag items the model has no class for. The systems answer 63 to 83% of the 8 no-class photos, and every one of those answers is wrong.
+
+![Confidence on item photos and photos with no item](../results/figures/fig_um_campus_confidence.png)
+
+**Stability.** Rotation, brightness and repeat shots change few answers:
+
+- Turning the photos by 90 or 180 degrees changes 3 of 22 bins or fewer. CLIP's bins do not change at all.
+- Scaling brightness by 0.5 or 1.5 changes 2 bins or fewer.
+- For the trained systems, repeat shots of one object get the same bin in 92 to 100% of (object, seed) pairs. CLIP gives the same bin for 3 of the 4 objects.
+
+The EXIF fix in Section 7 matters more for single answers than for accuracy. On the 35 raw phone originals, the old `predict.py` path changed:
+
+- 10 to 12 bins for each DeiT-Tiny seed;
+- 6 bins for DINOv2-S.
+
+Accuracy on the 20 scored originals moved by at most one photo.
+
+**Adding campus item classes (post hoc).** CLIP's item table is text, so classes can be added without training. This test adds three: "Napkin or paper towel" (compost), "Compostable ware" (compost) and "Paper cup" (landfill).
+
+| Test set | 10 RealWaste item classes | + 3 campus item classes |
+| --- | --- | --- |
+| U-M campus photos (22) | 0.636 (macro-F1 0.46) | 0.773 (0.74) |
+| RealWaste test (100) | 0.860 (0.86) | 0.810 (0.81) |
+| Proxy new-photo test (142) | 0.944 (0.95) | 0.923 (0.92) |
+
+On the campus photos, six are fixed: the napkin, both brown towels, both plates and the paper cup. The three white-card photos break, because CLIP now calls them napkins. On the public sets, some paper, plastic, trash and textile items break: CLIP now calls them cups, napkins or compostable ware (net −5 RealWaste images, −3 proxy). The prompts were written after the photos had been seen, so 0.77 is optimistic. The result shows what the missing classes are worth; it is not a tuned system.
+
+**Reproducibility.** The rating was rerun in a fresh CPU environment built from `requirements.txt` (torch 2.14, timm 1.0.15, gradio 5.50). All 616 bin predictions (28 checkpoints x 22 photos) matched the development environment, with probabilities within 0.004. `src/check_env.py` compares the installed versions with `requirements.txt`:
+
+- The development environment has three packages outside their pins: timm, huggingface_hub and gradio.
+- The optional open-clip-torch 4.2 requires a newer timm than the pin.
+
+## 10. Limitations and Future Work
+
+- **Few campus photos, one reviewer.** The campus test (Section 9) has 22 scored photos, two of them landfill. Claude labelled them as a first review. A 95% interval on its accuracy is about ±20 points, and one photo moves landfill recall by 50 points. The proposal's 90 campus items, checked by two members, are still to collect. Labelled rows in `data/campus/um_photos_review.csv` flow through `src/make_um_manifest.py` and `src/eval_external.py` unchanged.
+- **Campus items the item table lacks.** Napkins, paper towels, compostable ware and paper cups are common on campus and absent from RealWaste's ten item classes, and every model fails on them (Section 9). Adding them needs labelled photos for the trained heads, or prompts fixed before testing for CLIP.
+- **Rules to recheck.** A poster headed "Recycle Plastic Bags" hangs above the indoor bins, while the Planet Blue signs list plastic bags under Landfill. Plastic film is the rule behind the largest errors in this report, so it should be checked against current U-M guidance before the labels are frozen. A paper straw wrapper was excluded because the signs do not settle it, and some photos in the first batch appear to show City of Ann Arbor carts, whose rules can differ from U-M's.
 - **Single reviewer and unverified rules.** One reviewer applied the rules; the proposal planned two independent reviewers. Several item rules could not be confirmed from U-M pages (aluminium foil, aerosol cans, thermal receipts, compostable cutlery) and those items were excluded, so the benchmark under-represents exactly the items people find confusing. Rules also change (glass left campus recycling), so labels need re-checking against the current Where to Throw tool.
 - **Small evaluation sets.** With 100 and 142 test images, a 95% confidence interval on accuracy is roughly ±8 points (Section 8.7 gives bootstrap intervals): differences of a few points between configurations are ties, and the film and glass subgroups hold 3 to 20 images.
 - **Source bias.** RealWaste photos share one landfill-floor background and Australian packaging, so the model partly learns that context. Items whose bin depends on invisible information (a compostability label, how dirty a container is) were excluded from the benchmark; the demo now abstains on low confidence but cannot see such labels either.
-- **Zero-shot prompts were hand-written** by the author with knowledge of the ten item classes and tuned once; a fairer comparison would fix the prompts on the validation split, and the proxy set may be easier for CLIP because it resembles the web images CLIP was trained on. CLIP ViT-L/14 is also 70 times larger than DeiT-Tiny.
+- **Zero-shot prompts were hand-written** by the author with knowledge of the ten item classes and tuned once, and the three campus classes of Section 9 were added after the photos had been seen. A fairer comparison would fix the prompts on the validation split. The proxy set may also be easier for CLIP because it resembles the web images CLIP was trained on. CLIP ViT-L/14 is also 70 times larger than DeiT-Tiny.
 - **Scope.** Full fine-tuning, larger backbones than ViT-L/14, prompt tuning, and a campus-specific training set collected by the team remain open; the extra-annotation experiment used only 19 images per arm and should be repeated with a few hundred.
 
-## 10. Conclusion
+## 11. Conclusion
 
-A compact Vision Transformer adapted on about 460 reviewed public images sorts single items into U-M bins with 0.80 accuracy in distribution and 0.77 on a proxy set of photos from another source, but only 0.57 to 0.60 on a harder 90-image external set (Section 8.8). The transfer question has a two-part answer: changes in lighting and orientation cost at most a few points, but items whose campus bin contradicts their material prior (plastic film, glass) are where the model fails, and those failures are confident. Within the proposal's grid, fine-tuning the last block, augmenting, and using all the data each pay off more on new photos than on the original source, and augmentation is what makes fine-tuning safe with only 115 images. Beyond the grid, the decisive ingredient is item knowledge rather than campus data: a DINOv2-S backbone lifts both test sets by 8 to 10 points, and CLIP ViT-L/14 used zero-shot as an item recogniser behind the campus rule table reaches 0.95 on the new-photo set with no waste training, and sorts 22 of 25 plastic-film photos correctly on the harder external set. The practical recipe for a campus-ready classifier is therefore an item recogniser (zero-shot or a strong fine-tuned backbone), the campus rule table kept outside the model so it can change, calibrated confidence with abstention and a "what to check" hint, and a small set of campus photos to confirm the numbers.
+A compact Vision Transformer adapted on about 460 reviewed public images sorts single items into U-M bins with 0.80 accuracy in distribution and 0.77 on a proxy set of photos from another source, but only 0.57 to 0.60 on a harder 90-image external set (Section 8.8) and 0.53 on 22 photos taken on campus (Section 9). The transfer question has a two-part answer: changes in lighting and orientation cost at most a few points, but items whose campus bin contradicts their material prior (plastic film, glass) are where the model fails, and those failures are confident. Within the proposal's grid, fine-tuning the last block, augmenting, and using all the data each pay off more on new photos than on the original source, and augmentation is what makes fine-tuning safe with only 115 images. Beyond the grid, the decisive ingredient is item knowledge rather than campus data: a DINOv2-S backbone lifts both test sets by 8 to 10 points, and CLIP ViT-L/14 used zero-shot as an item recogniser behind the campus rule table reaches 0.94 on the new-photo set with no waste training, and sorts 22 of 25 plastic-film photos correctly on the harder external set. The campus photos confirm this reading from the other side. Every model fails on the campus items that public datasets lack (napkins, paper towels, compostable ware, paper cups), and confidence does not flag those failures. Adding the missing classes to CLIP's item table fixed six of the eight such photos. It also broke three other campus photos and cost 2 to 5 points on the public test sets. The practical recipe for a campus-ready classifier is therefore:
+
+- an item recogniser (zero-shot or a strong fine-tuned backbone) whose classes include campus items;
+- the campus rule table kept outside the model, so it can change;
+- calibrated confidence with abstention and a "what to check" hint;
+- campus photos labelled by two people, to confirm the numbers.
 
 ## References
 

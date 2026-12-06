@@ -1,0 +1,25 @@
+set,id,orig_class,true,pred_released,pred_campus_classes,item_released,item_campus_classes
+U-M campus photos,um_13,paper napkin,compost,landfill,compost,Plastic (film),Napkin or paper towel
+U-M campus photos,um_17,paper towels in a lined bin,compost,recycling,landfill,Plastic (film),Plastic (film)
+U-M campus photos,um_19,brown paper towel,compost,landfill,compost,Plastic (film),Napkin or paper towel
+U-M campus photos,um_20,brown paper towel,compost,landfill,compost,Plastic (film),Napkin or paper towel
+U-M campus photos,um_22,white card,recycling,recycling,compost,Paper,Napkin or paper towel
+U-M campus photos,um_23,white card,recycling,recycling,compost,Paper,Napkin or paper towel
+U-M campus photos,um_24,white card,recycling,recycling,compost,Paper,Napkin or paper towel
+U-M campus photos,um_31,compostable plate,compost,recycling,compost,Plastic (rigid),Compostable ware
+U-M campus photos,um_32,compostable plate,compost,recycling,compost,Plastic (rigid),Compostable ware
+U-M campus photos,um_41,paper cup,landfill,recycling,landfill,Plastic (rigid),Paper cup
+RealWaste test,R083,Paper,recycling,recycling,landfill,Paper,Paper cup
+RealWaste test,R197,Plastic,landfill,landfill,compost,Plastic (film),Napkin or paper towel
+RealWaste test,R238,Plastic,recycling,recycling,compost,Plastic (rigid),Compostable ware
+RealWaste test,R242,Plastic,recycling,recycling,compost,Plastic (rigid),Compostable ware
+RealWaste test,R345,Miscellaneous Trash,landfill,landfill,compost,Plastic (film),Napkin or paper towel
+RealWaste test,R352,Miscellaneous Trash,landfill,landfill,compost,Plastic (film),Napkin or paper towel
+RealWaste test,R359,Miscellaneous Trash,landfill,recycling,landfill,Plastic (rigid),Plastic (rigid)
+RealWaste test,R441,Textile Trash,landfill,landfill,compost,Paper,Napkin or paper towel
+RealWaste test,R454,Textile Trash,landfill,recycling,compost,Cardboard,Compostable ware
+RealWaste test,R491,Textile Trash,landfill,recycling,compost,Plastic (rigid),Compostable ware
+RealWaste test,R560,Food Organics,compost,landfill,compost,Food Organics,Compostable ware
+Proxy new-photo test,O059,cardboard,recycling,recycling,compost,Cardboard,Napkin or paper towel
+Proxy new-photo test,O062,paper,recycling,recycling,compost,Paper,Compostable ware
+Proxy new-photo test,O067,paper,recycling,recycling,landfill,Paper,Paper

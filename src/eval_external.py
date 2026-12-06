@@ -82,18 +82,29 @@ def checkpoint_predictions(rows, checkpoint, device):
     return result
 
 
-@torch.inference_mode()
-def clip_predictions(rows, device, cache):
-    import open_clip
-    from open_clip.model import build_model_from_openai_state_dict
-    from open_clip.pretrained import download_pretrained_from_url
-    from open_clip.transform import image_transform
+def load_clip_vitl14(device, cache):
+    """OpenAI CLIP ViT-L/14 and its eval transform.
 
-    from clip_zeroshot import ITEM_PROMPTS, TEMPLATES
+    open-clip-torch 2.x reads the original JIT checkpoint (through Python, which also supports non-ASCII
+    checkpoint paths on Windows). Later releases dropped that loader and the checkpoint URL and serve the same
+    weights from the Hugging Face Hub, so they load through clip_zeroshot.create_clip (QuickGELU forced, as in
+    the JIT model).
+    """
+    import open_clip
+
+    from clip_zeroshot import create_clip
 
     cfg = open_clip.get_pretrained_cfg("ViT-L-14", "openai")
+    try:
+        from open_clip.model import build_model_from_openai_state_dict
+        from open_clip.pretrained import download_pretrained_from_url
+        from open_clip.transform import image_transform
+    except ImportError:
+        build_model_from_openai_state_dict = None
+    if build_model_from_openai_state_dict is None or not cfg.get("url"):
+        model, preprocess = create_clip("ViT-L-14", "openai", device, cache)
+        return model.float(), preprocess
     checkpoint = Path(download_pretrained_from_url(cfg["url"], cache_dir=cache))
-    # Reading through Python also supports non-ASCII checkpoint paths on Windows.
     with checkpoint.open("rb") as handle:
         weights = torch.jit.load(handle, map_location="cpu").state_dict()
     model = build_model_from_openai_state_dict(weights).float().eval().to(device)
@@ -102,6 +113,16 @@ def clip_predictions(rows, device, cache):
         mean=cfg["mean"], std=cfg["std"],
         interpolation=cfg["interpolation"], resize_mode=cfg["resize_mode"],
     )
+    return model, preprocess
+
+
+@torch.inference_mode()
+def clip_predictions(rows, device, cache):
+    import open_clip
+
+    from clip_zeroshot import ITEM_PROMPTS, TEMPLATES
+
+    model, preprocess = load_clip_vitl14(device, cache)
     tokenize = open_clip.get_tokenizer("ViT-L-14")
     grouped_prompts = [[tpl.format(p) for p in ITEM_PROMPTS[c] for tpl in TEMPLATES]
                        for c in FINE_CLASSES]

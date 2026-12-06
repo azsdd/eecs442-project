@@ -42,6 +42,21 @@ BIN_PROMPTS = {
 }
 
 
+def create_clip(model_name: str, pretrained: str = "openai", device: str = "cpu", cache_dir=None):
+    """open_clip model in eval mode and its eval transform.
+
+    OpenAI's CLIP weights were trained with QuickGELU. open-clip-torch 3 and later no longer switch it on for
+    pretrained="openai" (they only warn), which silently builds a slightly different network, so it is forced
+    here. The 2026-11-16 zero-shot results were computed without it (REPORT.md Section 8.3).
+    """
+    import open_clip
+
+    kw = {"force_quick_gelu": True} if pretrained == "openai" else {}
+    model, _, preprocess = open_clip.create_model_and_transforms(
+        model_name, pretrained=pretrained, device=device, cache_dir=cache_dir, **kw)
+    return model.eval(), preprocess
+
+
 @torch.no_grad()
 def main() -> None:
     import open_clip
@@ -51,9 +66,8 @@ def main() -> None:
     ap.add_argument("--pretrained", default="openai")
     args = ap.parse_args()
     dev = "cuda" if torch.cuda.is_available() else "cpu"
-    model, _, preprocess = open_clip.create_model_and_transforms(args.model, pretrained=args.pretrained, device=dev)
+    model, preprocess = create_clip(args.model, args.pretrained, dev)
     tok = open_clip.get_tokenizer(args.model)
-    model.eval()
 
     def text_feats(prompts):
         t = tok([tpl.format(p) for p in prompts for tpl in TEMPLATES]).to(dev)
